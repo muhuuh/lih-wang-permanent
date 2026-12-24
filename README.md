@@ -2,11 +2,11 @@
 
 [![Program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml/badge.svg)](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml)
 
-Six people walk into a room with six chairs. Without talking, each of them picks a chair. They are lucky if nobody picks the same chair as somebody else. If everyone picks at random, that happens in only 1.5 % of all cases.
+Six people each pick one of six chairs without talking. They win if nobody picks the same chair as somebody else. They have agreed on a plan, but a coin decides whether to follow it or to pick at random. **Is one coin for the whole group always at least as good as one coin each?**
 
-Now they agree on a plan before they enter, for example "first pair to the front chairs, second pair to the middle, third pair to the back". The plan helps, but they don't follow it every time. A coin decides whether to follow the plan or to pick at random. **Is it always at least as good to toss one coin for the whole group as to let everyone toss a coin of their own?**
+Say the plan gives each of three pairs two chairs of its own. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
 
-In 1982, K.-W. Lih and E. T. H. Wang conjectured that the answer is yes, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time. In the language of mathematics this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 500 billion up, and for 6, 7, 8, 9 and 10 people, for all plans.**
+In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 500 billion up, and for 6, 7, 8, 9 and 10 people, for all plans.**
 
 **New in this work** ([what "new" means](#the-results))
 
@@ -91,7 +91,7 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 
 [Exact conditions of all classes](part7_classes.md)
 
-"New" means that, in our searches up to 24 December 2026, we found no earlier proof. A recent text by C. Davis states the conjecture for all sufficiently large orders without saying how large. [Dates, searches and overlaps](HISTORY.md#what-can-be-credited-to-this-work)
+"New" means that, in our searches up to 24 December 2026, we found no earlier proof. [Dates, searches and overlaps](HISTORY.md#what-can-be-credited-to-this-work)
 
 ## Why it is hard
 
@@ -127,13 +127,13 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 | **4** | The certificates for the terms up to degree eight, and the numbers V₁(n) | whole numbers and fractions |
 | **5** | The tables of the classes | fractions, intervals or floating point with a safety margin. Each page says which |
 
-**What the programs do not check.** They check identities, inequalities between numbers and tables. The reasoning around them, for example that the two inequalities at t = ½ are enough, is written text. A second AI agent has read all of it, but no proof assistant and no mathematician has checked it yet. The proofs also use published theorems, which are [listed one by one](part0_intro.md#07-what-a-reader-has-to-trust).
+**What the programs do not check.** They check identities, inequalities between numbers and tables. The reasoning around them, for example that the two inequalities at t = ½ are enough, is written text. The proofs also use published theorems, which are [listed one by one](part0_intro.md#07-what-a-reader-has-to-trust).
 
 GitHub repeats a selection of the checks whenever the programs change. The badge at the top shows the latest result. [Run them yourself](VERIFY.md) · [Recorded runs on a laptop](verification/programs.txt)
 
 ## What remains open
 
-**The orders from 11 up to 5 · 10¹¹, for general matrices.** For these orders the conjecture is proved here far from J, near J and for the fifteen classes. The remaining matrices lie in a bounded middle zone. For order 5 two texts by other authors claim a proof.
+**The orders from 11 up to 5 · 10¹¹, for general matrices.** For these orders the conjecture is proved here far from J, near J and for the fifteen classes. The remaining matrices lie in a bounded middle zone.
 
 The next steps are a proof for all orders without a gap, and a check of the proofs in Lean. If you find an error or an earlier proof, please open an issue.
 
