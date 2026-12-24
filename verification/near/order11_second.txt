@@ -1,0 +1,15 @@
+$ python order11_second.py
+n 11 prime 1947365821 flags {(0, 0): 23, (0, 1): 30, (1, 1): 51, (2, 2): 29, (3, 3): 9, (4, 4): 1}
+left side ready
+   X row 0 22 s
+   X row 5 121 s
+   X row 10 220 s
+   XT row 0 240 s
+   XT row 5 339 s
+   XT row 10 442 s
+n11_half.json left 495989306 right 495989306 EQUAL
+   controls (all must be False): X alone False | entry [3, 1, 28] +1e-9 False | eps+1e-9 False | order 10 included False | vb+1e-9 False
+n11_curvature.json left 1552446135 right 1552446135 EQUAL
+   controls (all must be False): X alone False | entry [1, 16, 28] +1e-9 False | eps+1e-9 False | order 10 included False | vb+1e-9 False
+BOTH IDENTITIES HOLD AT THIS POINT
+time 445 s

@@ -1,0 +1,13 @@
+$ python small_entries_large.py
+H at most 0.450: coefficient 0.622220
+H at most 0.460: coefficient 0.622102
+H at most 0.480: coefficient 0.621871
+H at most 0.520: coefficient 0.621418
+H at most 0.600: coefficient 0.620552
+H at most 0.750: coefficient 0.619048
+H at most 1.000: coefficient 0.616831
+H at most 1.250: coefficient 0.614893
+H at most 1.460: coefficient 0.613437
+H from .2 to .45: 0.622220 is above .6221
+H from .45 to 1.4600: 44 cells, smallest margin 0.0000026 (the cells are chosen as wide as possible)
+ALL ENTRIES AT MOST 1/67: HOLDS FOR EVERY n >= 1000

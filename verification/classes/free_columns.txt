@@ -1,0 +1,11 @@
+$ python free_columns.py
+every n >= 1000: k1 = 0, k2 <= 0.050 n, share 0.23, d = 300: smallest margin 0.00337 HOLDS 33s
+every n >= 1000: k1 = 0, k2 <= 0.010 n, share 0.09, d = 100: smallest margin 0.00255 HOLDS 36s
+every n >= 1000: k1 = 1, k2 <= 0.030 n, share 0.09, d = 300: smallest margin 0.00103 HOLDS 87s
+every n >= 10000: k1 = 0, k2 <= 0.050 n, share 0.29, d = 1000: smallest margin 0.00518 HOLDS 96s
+every n >= 10000: k1 = 1, k2 <= 0.030 n, share 0.25, d = 1000: smallest margin 0.00176 HOLDS 180s
+every n >= 1000000: k1 = 3, k2 <= 0.001 n, share 0.25, d = 3000: smallest margin 0.00203 HOLDS 246s
+n = 1000: k1 = 0, k2 = 50, share 0.25, d = 300: smallest margin 0.00106 HOLDS 252s
+n = 1000: k1 = 1, k2 = 100, share 0.16, d = 400: smallest margin 0.00175 HOLDS 265s
+n = 1000: k1 = 2, k2 = 200, share 0.10, d = 500: smallest margin 0.00436 HOLDS 280s
+ALL ROWS HOLD

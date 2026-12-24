@@ -1,0 +1,9 @@
+$ python check_exact.py
+s9_curvature.json: eps 1/2, graph sums 394, different coefficients 0, Gram entries 2198 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_a.json: eps 1/100, graph sums 394, different coefficients 0, Gram entries 2927 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_b.json: eps 1/2000, graph sums 395, different coefficients 0, Gram entries 3551 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_c.json: eps 1/500, graph sums 395, different coefficients 0, Gram entries 3551 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_d.json: eps 1/200, graph sums 395, different coefficients 0, Gram entries 3551 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_e.json: eps 1/50, graph sums 395, different coefficients 0, Gram entries 3556 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+s9_f.json: eps 1/10, graph sums 395, different coefficients 0, Gram entries 3553 (not seen by the identity: 0); control eps + 1e-9: 1 different: IDENTITY HOLDS
+ALL IDENTITIES HOLD

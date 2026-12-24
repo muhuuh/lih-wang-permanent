@@ -1,0 +1,12 @@
+$ python order11.py
+half numbers for the degrees 10 and 11, all Gram matrices positive definite: True
+curvature numbers for the degrees 10 and 11, all Gram matrices positive definite: True
+tables for type 00 flags 26 19s
+tables for type 01 flags 31 38s
+tables for type 11 flags 51 110s
+tables for type 22 flags 33 245s
+tables for type 33 flags 9 276s
+tables for type 44 flags 1 280s
+half graph sums 394 different coefficients 0 (with a changed constant: 1 )
+curvature graph sums 394 different coefficients 0 (with a changed constant: 1 )
+ORDER 11 HOLDS

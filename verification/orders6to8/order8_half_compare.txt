@@ -1,0 +1,9 @@
+$ python order8_compare.py
+[   2.3] T functions occurring 662 ; rows/columns only: nonzero coefficients of the difference 596
+[   2.8] relations 16 rank 15 ; after relations 522
+[   3.3] average also over transposition: T functions 394 nonzero before relations 233 rank of relations 8 nonzero after 0 => IDENTITY HOLDS EXACTLY
+[ 135.8] control weights: each weight in turn times (1+1e-9): rejected 384 of 384
+[ 136.2] control b+1e-9 rejected: True
+[ 136.5] control eps*(1+1e-9) rejected: True
+[ 137.0] control w*(1+1e-9) rejected: True
+[ 137.3] control c1+1e-9 rejected: True

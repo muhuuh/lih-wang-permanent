@@ -1,0 +1,31 @@
+$ python orders12to40.py
+order 12 V_1 0.45 b 0.168 L(n) from the files 0.220645 cells 65 bound for the higher terms divided by L(n) v: 0.999966 0s
+order 13 V_1 0.445 b 0.159 L(n) from the files 0.231265 cells 152 bound for the higher terms divided by L(n) v: 0.999875 0s
+order 14 V_1 0.434 b 0.164 L(n) from the files 0.232055 cells 93 bound for the higher terms divided by L(n) v: 0.999853 1s
+order 15 V_1 0.424 b 0.166 L(n) from the files 0.23357 cells 76 bound for the higher terms divided by L(n) v: 0.999613 1s
+order 16 V_1 0.416 b 0.164 L(n) from the files 0.234265 cells 66 bound for the higher terms divided by L(n) v: 0.999826 1s
+order 17 V_1 0.41 b 0.163 L(n) from the files 0.23514 cells 76 bound for the higher terms divided by L(n) v: 0.999929 1s
+order 18 V_1 0.404 b 0.162 L(n) from the files 0.23619 cells 61 bound for the higher terms divided by L(n) v: 0.999679 2s
+order 19 V_1 0.399 b 0.16 L(n) from the files 0.23699 cells 65 bound for the higher terms divided by L(n) v: 0.999662 2s
+order 20 V_1 0.395 b 0.149 L(n) from the files 0.237335 cells 79 bound for the higher terms divided by L(n) v: 0.999629 2s
+order 21 V_1 0.391 b 0.146 L(n) from the files 0.238005 cells 78 bound for the higher terms divided by L(n) v: 0.999718 3s
+order 22 V_1 0.388 b 0.144 L(n) from the files 0.238255 cells 87 bound for the higher terms divided by L(n) v: 0.99979 3s
+order 23 V_1 0.385 b 0.144 L(n) from the files 0.239105 cells 84 bound for the higher terms divided by L(n) v: 0.999161 4s
+order 24 V_1 0.382 b 0.144 L(n) from the files 0.23955 cells 84 bound for the higher terms divided by L(n) v: 0.9999 4s
+order 25 V_1 0.379 b 0.145 L(n) from the files 0.240005 cells 90 bound for the higher terms divided by L(n) v: 0.999381 5s
+order 26 V_1 0.376 b 0.144 L(n) from the files 0.24039 cells 95 bound for the higher terms divided by L(n) v: 0.999981 5s
+order 27 V_1 0.372 b 0.142 L(n) from the files 0.240675 cells 83 bound for the higher terms divided by L(n) v: 0.999561 6s
+order 28 V_1 0.369 b 0.141 L(n) from the files 0.240775 cells 85 bound for the higher terms divided by L(n) v: 0.999092 7s
+order 29 V_1 0.366 b 0.14 L(n) from the files 0.241325 cells 86 bound for the higher terms divided by L(n) v: 0.999155 8s
+order 30 V_1 0.363 b 0.138 L(n) from the files 0.24165 cells 84 bound for the higher terms divided by L(n) v: 0.998868 9s
+order 31 V_1 0.359 b 0.135 L(n) from the files 0.241765 cells 75 bound for the higher terms divided by L(n) v: 0.998801 10s
+order 32 V_1 0.356 b 0.133 L(n) from the files 0.242155 cells 76 bound for the higher terms divided by L(n) v: 0.999312 11s
+order 33 V_1 0.354 b 0.13 L(n) from the files 0.242405 cells 78 bound for the higher terms divided by L(n) v: 0.995606 13s
+order 34 V_1 0.353 b 0.115 L(n) from the files 0.24261 cells 124 bound for the higher terms divided by L(n) v: 0.99755 14s
+order 35 V_1 0.352 b 0.113 L(n) from the files 0.24283 cells 139 bound for the higher terms divided by L(n) v: 0.999124 16s
+order 36 V_1 0.35 b 0.112 L(n) from the files 0.243025 cells 139 bound for the higher terms divided by L(n) v: 0.998924 18s
+order 37 V_1 0.347 b 0.113 L(n) from the files 0.2432 cells 124 bound for the higher terms divided by L(n) v: 0.998512 20s
+order 38 V_1 0.345 b 0.115 L(n) from the files 0.243435 cells 119 bound for the higher terms divided by L(n) v: 0.99969 22s
+order 39 V_1 0.343 b 0.117 L(n) from the files 0.243545 cells 116 bound for the higher terms divided by L(n) v: 0.997545 25s
+order 40 V_1 0.341 b 0.119 L(n) from the files 0.242455 cells 127 bound for the higher terms divided by L(n) v: 0.999475 28s
+ALL ORDERS HOLD

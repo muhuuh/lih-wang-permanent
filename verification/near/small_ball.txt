@@ -1,0 +1,24 @@
+$ python small_ball.py
+coefficient matrices positive definite: (True, 30)
+order 10 graph sums 60 different coefficients 0
+order 11 graph sums 60 different coefficients 0
+order 12 graph sums 60 different coefficients 0
+order 13 graph sums 60 different coefficients 0
+order 14 graph sums 60 different coefficients 0
+order 15 graph sums 60 different coefficients 0
+order 16 graph sums 60 different coefficients 0
+order 17 graph sums 60 different coefficients 0
+order 18 graph sums 60 different coefficients 0
+order 19 graph sums 60 different coefficients 0
+order 20 graph sums 60 different coefficients 0
+order 21 graph sums 60 different coefficients 0
+order 22 graph sums 60 different coefficients 0
+order 23 graph sums 60 different coefficients 0
+order 24 graph sums 60 different coefficients 0
+order 25 graph sums 60 different coefficients 0
+order 26 graph sums 60 different coefficients 0
+order 27 graph sums 60 different coefficients 0
+order 28 graph sums 60 different coefficients 0
+order 29 graph sums 60 different coefficients 0
+degrees from 7 on, v = .1058, all n >= 10: at most 0.7984103455767444 times v, allowed .8
+PROPOSITION 5.11 HOLDS

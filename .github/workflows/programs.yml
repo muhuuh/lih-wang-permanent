@@ -1,0 +1,89 @@
+name: Program check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "programs/**"
+      - SHA256SUMS.txt
+      - .github/workflows/programs.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [orders-6-to-8, order-9, far-from-J, near-J, large-orders, classes]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checksums
+        run: sha256sum --check --quiet SHA256SUMS.txt
+      - name: Install the packages
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install -q numpy scipy mpmath sympy numba
+          echo "$RUNNER_TEMP/py/bin" >> "$GITHUB_PATH"
+
+      - name: Orders 6 to 8
+        if: matrix.part == 'orders-6-to-8'
+        working-directory: programs/orders6to8
+        run: |
+          for c in order6_half order6_curvature order7_half order7_curvature order8_curvature; do
+            python symbolic.py certificates/$c.json 4 | tee result.txt
+            grep -q "RESULT.*IDENTITY HOLDS" result.txt
+          done
+          python order8_one_variable.py
+
+      - name: Order 9
+        if: matrix.part == 'order-9'
+        working-directory: programs/order9
+        run: python check_exact.py | tee result.txt && tail -1 result.txt | grep -qx "ALL IDENTITIES HOLD"
+
+      - name: The certificate for the matching polynomial, two programs
+        if: matrix.part == 'far-from-J'
+        working-directory: programs/far
+        run: |
+          python matching_bound.py matching_bound.json | tee result.txt
+          tail -1 result.txt | grep -q "RESULT True (exact)"
+          python matching_bound_second.py matching_bound.json | tee result.txt
+          tail -1 result.txt | grep -q "ALL OK"
+
+      - name: Near J, the orders 12 to 40 and all orders from 1000 up
+        if: matrix.part == 'near-J'
+        working-directory: programs/near
+        run: |
+          python orders12to40.py | tee result.txt && tail -1 result.txt | grep -q "ALL ORDERS HOLD"
+          python order12_wide.py | tee result.txt && tail -1 result.txt | grep -q "ORDER 12 UP TO .457 HOLDS"
+          python base_constants.py | tee result.txt && tail -1 result.txt | grep -q "BOTH INEQUALITIES HOLD"
+          python zone_all_orders.py | tee result.txt && tail -1 result.txt | grep -q "ALL ORDERS FROM 1000 ON HOLD"
+          python small_ball.py | tee result.txt && tail -1 result.txt | grep -q "PROPOSITION 5.11 HOLDS"
+          python identity.py 12 | tee result.txt && tail -1 result.txt | grep -q "ALL CERTIFICATES HOLD"
+
+      - name: Large orders
+        if: matrix.part == 'large-orders'
+        working-directory: programs/large
+        run: |
+          for f in cuts.py cuts_second.py score_second.py; do
+            python $f | tee result.txt
+            tail -1 result.txt | grep -qx "ALL CHECKS PASSED"
+          done
+
+      - name: Classes in between
+        if: matrix.part == 'classes'
+        working-directory: programs/classes
+        run: |
+          for f in spectral groups spread_rest overlap rough_blocks many_zeros zero_pattern scattered rectangles diagonal free_square free_square_cross; do
+            echo "== $f.py"
+            python $f.py | tee result.txt
+            tail -1 result.txt | grep -qx "ALL CHECKS PASSED"
+          done
+          python entry_floor.py | tee result.txt && tail -1 result.txt | grep -qx "ALL COMPARISONS HOLD"

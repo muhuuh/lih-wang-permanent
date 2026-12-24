@@ -1,0 +1,7 @@
+$ python check_exact.py
+z10c_curv.json: curv, strip 0 to 9, graph sums in the remainder 1117, e 0.901635543, R 0.000348335, certified 901287/1000000 = 0.901287, remainder as published: True, 137s: CORRECT
+z10c_half_a.json: half, strip 0 to 3/2, graph sums in the remainder 1117, e 0.165326585, R 0.006909708, certified 9901/62500 = 0.158416, remainder as published: True, 81s: CORRECT
+z10c_half_b.json: half, strip 3/2 to 2, graph sums in the remainder 1117, e 0.021958297, R 0.000291748, certified 10833/500000 = 0.021666, remainder as published: True, 68s: CORRECT
+z10c_half_c.json: half, strip 2 to 3, graph sums in the remainder 1117, e 0.041401261, R 0.001958705, certified 19721/500000 = 0.039442, remainder as published: True, 79s: CORRECT
+z10c_half_d.json: half, strip 3 to 9, graph sums in the remainder 1117, e 0.225125758, R 0.000134681, certified 224991/1000000 = 0.224991, remainder as published: True, 95s: CORRECT
+ALL CORRECT

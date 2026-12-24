@@ -1,0 +1,43 @@
+$ python identity.py 12
+additional file for order 12: identity and margins True 0 2530 3.9857051017539165e-06 62s
+   control, one entry changed by 1 in block (3, 0, 1) identity False wrong 7 75s
+   control, one entry changed by 1 in block (6, 2, 5) identity False wrong 245 88s
+   control, one entry changed by 1 in block (9, 0, 0) identity False wrong 24 102s
+n 12 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 3/5 | a [0.48755, 0.48294, 0.47804, 0.4733, 0.4688, 0.46375, 0.44129] | L(n) = min d_j 0.220645 198s
+ALL CERTIFICATES HOLD
+
+$ python identity.py 13,14,15,16,17,18,19,20,21
+n 13 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 1/2 | a [0.48847, 0.48409, 0.47976, 0.47538, 0.47105, 0.46675, 0.46253] | L(n) = min d_j 0.231265 219s
+n 14 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.48843, 0.48407, 0.48003, 0.47623, 0.4728, 0.46892, 0.46411] | L(n) = min d_j 0.232055 371s
+n 15 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.48951, 0.48571, 0.48217, 0.47796, 0.4741, 0.47078, 0.46714] | L(n) = min d_j 0.23357 535s
+n 16 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.48986, 0.48632, 0.48288, 0.47912, 0.47563, 0.47247, 0.46853] | L(n) = min d_j 0.234265 682s
+n 17 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49028, 0.48705, 0.48386, 0.48052, 0.4767, 0.47379, 0.47028] | L(n) = min d_j 0.23514 830s
+n 18 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49073, 0.48754, 0.48486, 0.48171, 0.4785, 0.47525, 0.47238] | L(n) = min d_j 0.23619 992s
+n 19 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49142, 0.48868, 0.48559, 0.48262, 0.47961, 0.47647, 0.47398] | L(n) = min d_j 0.23699 1186s
+n 20 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.4919, 0.48893, 0.4863, 0.48327, 0.48054, 0.47779, 0.47467] | L(n) = min d_j 0.237335 1332s
+n 21 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49232, 0.48953, 0.4868, 0.48412, 0.48168, 0.47873, 0.47601] | L(n) = min d_j 0.238005 1468s
+ALL CERTIFICATES HOLD
+
+$ python identity.py 22,23,24,25,26,27,28,29,30
+n 22 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49237, 0.49013, 0.48712, 0.48435, 0.48203, 0.4796, 0.47651] | L(n) = min d_j 0.238255 249s
+n 23 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49279, 0.49019, 0.48771, 0.48525, 0.48285, 0.48049, 0.47821] | L(n) = min d_j 0.239105 414s
+n 24 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49293, 0.49058, 0.48819, 0.48587, 0.48358, 0.48127, 0.4791] | L(n) = min d_j 0.23955 588s
+n 25 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.4932, 0.49091, 0.48886, 0.48645, 0.48435, 0.48183, 0.48001] | L(n) = min d_j 0.240005 747s
+n 26 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49347, 0.49125, 0.48908, 0.48696, 0.48502, 0.48262, 0.48078] | L(n) = min d_j 0.24039 902s
+n 27 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49373, 0.49158, 0.48952, 0.48742, 0.48537, 0.48349, 0.48135] | L(n) = min d_j 0.240675 1094s
+n 28 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49416, 0.49213, 0.49011, 0.48807, 0.48598, 0.48389, 0.48155] | L(n) = min d_j 0.240775 1274s
+n 29 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49429, 0.49235, 0.49046, 0.48849, 0.48655, 0.48449, 0.48265] | L(n) = min d_j 0.241325 1412s
+n 30 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.4945, 0.49261, 0.49071, 0.48867, 0.48697, 0.48511, 0.4833] | L(n) = min d_j 0.24165 1550s
+ALL CERTIFICATES HOLD
+
+$ python identity.py 31,32,33,34,35,36,37,38,39
+n 31 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49467, 0.4929, 0.49088, 0.48884, 0.48741, 0.48551, 0.48353] | L(n) = min d_j 0.241765 223s
+n 32 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49468, 0.49298, 0.49121, 0.48925, 0.48741, 0.48604, 0.48431] | L(n) = min d_j 0.242155 373s
+n 33 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49486, 0.49318, 0.49148, 0.48991, 0.48822, 0.48645, 0.48481] | L(n) = min d_j 0.242405 539s
+n 34 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49498, 0.49343, 0.49177, 0.49011, 0.48841, 0.48688, 0.48522] | L(n) = min d_j 0.24261 684s
+n 35 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.4952, 0.49361, 0.49193, 0.49041, 0.48878, 0.4872, 0.48566] | L(n) = min d_j 0.24283 829s
+n 36 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.4953, 0.49368, 0.4922, 0.49062, 0.48908, 0.48752, 0.48605] | L(n) = min d_j 0.243025 992s
+n 37 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49478, 0.4941, 0.49257, 0.49086, 0.48936, 0.48783, 0.4864] | L(n) = min d_j 0.2432 1187s
+n 38 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49562, 0.49418, 0.4928, 0.49107, 0.48935, 0.48802, 0.48687] | L(n) = min d_j 0.243435 1331s
+n 39 seven files: identity, positive definite, a <= a0-eps, weights: True | v <= 7/10 | a [0.49568, 0.4943, 0.49268, 0.49127, 0.4893, 0.48848, 0.48709] | L(n) = min d_j 0.243545 1466s
+ALL CERTIFICATES HOLD

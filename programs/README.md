@@ -1,0 +1,31 @@
+# The check programs
+
+[Homepage](../README.md) · [How to run them](../VERIFY.md) · [Recorded runs](../verification/programs.txt)
+
+Every program is started inside its own folder. It reads only files of this repository and prints a last line that says whether everything holds. The first lines of every file say what it checks and how it is started. [What you need](../VERIFY.md#what-you-need)
+
+| Folder | Checks | Proof |
+|---|---|---|
+| [orders6to8](orders6to8) | the exact identities for the orders 6, 7 and 8, by two methods for order 6, order 7 and the curvature at order 8 | [Part 1](../part1_orders_6_to_8.md) |
+| [order9](order9) | the seven exact identities for order 9 | [Part 2](../part2_order_9.md) |
+| [order10](order10) | the five exact identities for order 10, and that the names of the graphs are different | [Part 3](../part3_order_10.md) |
+| [far](far) | the certificate for the matching polynomial and the numbers H₁(n), each with two independent programs | [Part 4](../part4_far_from_J.md) |
+| [near](near) | the identities up to degree eight for the orders 12 to 39 and for all orders from 40 up, the numbers V₁(n), order 11 and the convexity close to J | [Part 5](../part5_near_J.md) |
+| [large](large) | all scalar comparisons for the orders from 5 · 10¹¹ up, with two independent programs | [Part 6](../part6_large_orders.md) |
+| [enough](enough) | which lower bound for per A is enough for all t | [Which lower bound is enough](../proofs/enough.md) |
+| [classes](classes) | the tables of the classes in between | [Part 7](../part7_classes.md) |
+| [common](common) | graph sums, used for the orders 9 and 10 | |
+
+## Data files
+
+| File | Content |
+|---|---|
+| `orders6to8/certificates`, `order9/certificates`, `order10/certificates`, `near/certificates` | the certificates: whole numbers and fractions as text. The formats are described at the end of parts 2 and 3 and in the programs |
+| `far/matching_bound.json` | the certificate of Theorem 4.1 |
+| `far/limits.txt` | the numbers H₁(n) of Theorem 3 for the orders 8 to 1000 |
+| `near/limits.txt` | the numbers V₁(n) of Theorem 4 for the orders 11 to 1000 |
+| `near/outer_factor.json`, `enough/outer_factor_second.json` | two tables of the numbers D_k of [part 5](../part5_near_J.md#55-the-orders-from-41-on) |
+| `enough/constants.txt`, `enough/need.txt` | the numbers c(n) and the table for t = ½ of [proofs/enough.md](../proofs/enough.md) |
+| `enough/requirement.json` | what is needed on small cells of H for the orders 60, 80 and 100 to 1000, written by `requirement.py` |
+
+Some programs write a table into their own folder (`*.pkl`) the first time they run, so that the next run is faster. These files can be deleted at any time.

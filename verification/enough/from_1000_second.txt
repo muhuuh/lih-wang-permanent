@@ -1,0 +1,4 @@
+$ python from_1000_second.py
+H from .2 to 0.444: 533 cells, largest L(H2)/H1 = 0.621358
+H from 0.444 to 1.71: 44 cells, largest need(H2)/H1 = 0.622069, the steps in t arrive in every cell
+log P >= .6221 H IS ENOUGH FOR EVERY n >= 1000 AND .2 <= H <= 1.71

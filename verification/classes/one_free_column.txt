@@ -1,0 +1,18 @@
+$ python one_free_column.py
+   H from 0.204 to 0.210: smallest margin 0.000153 40s
+   H from 0.210 to 0.225: smallest margin 0.000685 45s
+   H from 0.225 to 0.260: smallest margin 0.002024 51s
+   H from 0.260 to 0.320: smallest margin 0.004937 57s
+   H from 0.320 to 0.450: smallest margin 0.006477 64s
+   H from 0.450 to 0.700: smallest margin 0.007016 68s
+   H from 0.700 to 1.460: smallest margin 0.031547 74s
+every n >= 1000: one free column, d = 206: smallest margin 0.00015 HOLDS
+   H from 0.204 to 0.210: smallest margin 0.000240 36s
+   H from 0.210 to 0.225: smallest margin 0.000776 41s
+   H from 0.225 to 0.260: smallest margin 0.002084 45s
+   H from 0.260 to 0.320: smallest margin 0.004996 50s
+   H from 0.320 to 0.450: smallest margin 0.005470 57s
+   H from 0.450 to 0.700: smallest margin 0.006605 64s
+   H from 0.700 to 1.460: smallest margin 0.030668 71s
+every n >= 10000: one free column, d = 196: smallest margin 0.00024 HOLDS
+BOTH ROWS HOLD

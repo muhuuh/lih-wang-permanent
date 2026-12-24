@@ -1,0 +1,4 @@
+$ python from_1000.py
+H from .2 to 0.4418: 397 cells, largest L(H2)/H1 = 0.621712
+H from 0.4418 to 1.71: 187 cells, largest need(H2)/H1 = 0.622057, at most 9 steps in t
+log P >= .6221 H IS ENOUGH FOR EVERY n >= 1000 AND .2 <= H <= 1.71

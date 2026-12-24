@@ -1,0 +1,4 @@
+$ python all_orders.py 1000
+c = sup Gmax(eta)/eta <= 0.4216 (at eta 0.554); for eta <= 0.002: 0.3082
+n >= 1000: the simple bound covers H >= 5.15 (margins 0.412, 0.043)
+all n >= 1000: (LW) for every H in [1.451270, 5.15] (cells 34, steps 67), start y1 = 0.3094; B(1.7) = 0.534372, X(n0,1.7) = 0.534713

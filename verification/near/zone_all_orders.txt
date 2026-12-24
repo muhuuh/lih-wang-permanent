@@ -1,0 +1,3 @@
+$ python zone_all_orders.py
+all n >= 1000 : v up to 0.416 higher terms divided by v 0.234906 allowed 0.242455 16 s
+ALL ORDERS FROM 1000 ON HOLD

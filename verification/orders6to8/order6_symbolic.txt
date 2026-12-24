@@ -1,0 +1,36 @@
+$ python order6_symbolic.py
+[   9.9s]   type (0,) (5,) (5,) 86 terms done; monomial patterns 44939
+[  69.8s]   type (0,) (4, 1) (4, 1) 339 terms done; monomial patterns 105621
+[ 134.0s]   type (0,) (4, 1) (4, 1) 340 terms done; monomial patterns 105846
+[ 141.2s]   type (0, 1, 8) (4,) (3,) 107 terms done; monomial patterns 115820
+[ 146.3s]   type (0, 1, 2) (4, 1) (3,) 92 terms done; monomial patterns 120999
+[ 150.4s]   type (0, 1, 6) (4,) (3, 1) 77 terms done; monomial patterns 123578
+[ 172.1s]   type (0,) (5,) (4, 1) 166 terms done; monomial patterns 124703
+[ 190.9s]   type (0,) (5,) (3, 2) 123 terms done; monomial patterns 127098
+[ 192.2s]   type (0, 1, 2) (5,) (3,) 48 terms done; monomial patterns 127550
+[ 195.0s]   type (0, 1, 6) (4,) (4,) 67 terms done; monomial patterns 129157
+[ 196.8s]   type (0, 1, 2) (5,) (2, 1) 51 terms done; monomial patterns 129442
+[ 198.5s]   type (0, 1, 6) (4,) (4,) 54 terms done; monomial patterns 129442
+[ 200.6s]   type (0, 1, 2) (5,) (3,) 58 terms done; monomial patterns 129541
+[ 267.2s]   type (0,) (4, 1) (4, 1) 336 terms done; monomial patterns 129541
+[ 333.2s]   type (0,) (3, 2) (3, 2) 211 terms done; monomial patterns 141007
+[ 333.5s]   type (0, 1, 6, 8, 13) (3,) (3,) 16 terms done; monomial patterns 141302
+[ 340.5s]   type (0, 1, 6) (3, 1) (3, 1) 93 terms done; monomial patterns 141869
+[ 342.4s]   type (0, 1, 2) (3, 2) (3,) 39 terms done; monomial patterns 142140
+[ 343.1s]   type (0, 1, 2) (5,) (2, 1) 30 terms done; monomial patterns 142140
+[ 343.1s] chord graphs on the target side 29 ; nonzero coordinates of the difference before relations 31 ; after removing the 4 relations: 0
+[ 343.1s] chord control (difference disturbed by 1e-9 v): nonzero coordinates 1
+[ 408.0s]   type (0,) (4, 1) (4, 1) 340 terms done; monomial patterns 142140
+[ 410.2s]   type (0, 1, 6) (4,) (4,) 67 terms done; monomial patterns 142140
+[ 411.8s]   type (0, 1, 2) (5,) (3,) 58 terms done; monomial patterns 142140
+[ 429.6s]   type (0,) (5,) (4, 1) 166 terms done; monomial patterns 142140
+[ 435.5s]   type (0,) (5,) (5,) 86 terms done; monomial patterns 142140
+[ 438.9s]   type (0,) (5,) (5,) 62 terms done; monomial patterns 142140
+[ 453.9s]   type (0,) (5,) (3, 2) 123 terms done; monomial patterns 142140
+[ 454.9s]   type (0, 1, 2) (5,) (3,) 48 terms done; monomial patterns 142140
+[ 504.4s]   type (0,) (3, 2) (3, 2) 211 terms done; monomial patterns 142140
+[ 505.8s]   type (0, 1, 6) (4,) (4,) 54 terms done; monomial patterns 142140
+[ 506.4s]   type (0, 1, 2) (5,) (2, 1) 30 terms done; monomial patterns 142140
+[ 506.4s] curv graphs on the target side 29 ; nonzero coordinates of the difference before relations 31 ; after removing the 4 relations: 0
+[ 506.4s] curv control (difference disturbed by 1e-9 v): nonzero coordinates 1
+[ 506.4s] RESULT: BOTH IDENTITIES HOLD

@@ -1,0 +1,12 @@
+$ python score_second.py
+400 810 b lower 0.905653671 needed .9054 True printed .90565 True
+400 9800 b lower 0.983486355 needed .9833 True printed .98348 True
+400 28000 b lower 0.991595369 needed .9914 True printed .99159 True
+400 36000 b lower 0.992816585 needed .9926 True printed .99281 True
+400 25000 b lower 0.990985896 needed .9907 True printed .99098 True
+1000 810 b lower 0.906413979 needed .9054 True printed .90565 
+1000 9800 b lower 0.984234151 needed .9833 True printed .98348 
+1000 28000 b lower 0.992365621 needed .9914 True printed .99159 
+1000 36000 b lower 0.993548554 needed .9926 True printed .99281 
+1000 25000 b lower 0.991757288 needed .9907 True printed .99098 
+ALL CHECKS PASSED

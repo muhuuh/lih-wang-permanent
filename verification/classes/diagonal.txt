@@ -1,0 +1,6 @@
+$ python diagonal.py
+binomial atom <= 6.647617902082568e-05
+theta <= 0.9009744409281235 KL factor <= 0.8278237079459145
+minimum lower bound on G-.6221 H 0.004681125776574689 at 197 0.5
+d 260 N 960 B 10 grid 600 sharp True nonzero choices 552 integral >= 0.79348313814844 c >= 0.79021676212893
+ALL CHECKS PASSED

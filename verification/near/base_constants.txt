@@ -1,0 +1,4 @@
+$ python base_constants.py
+phi/x^2 at 0.46 0.6833650666492431
+cells of [.46,3] fine, smallest relative room (0.004743767617984173, 0.90675)
+BOTH INEQUALITIES HOLD; the true bases are 1.5184423317701812 1.5201191379390577

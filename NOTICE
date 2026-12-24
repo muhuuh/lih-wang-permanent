@@ -1,0 +1,15 @@
+A convexity inequality for permanents of doubly stochastic matrices
+
+Copyright 2026 muhuuh, licensed under the Apache License, Version 2.0.
+https://github.com/muhuuh/lih-wang-permanent
+
+The proofs, the programs and the text are credited to @muhuuh, who directed
+the work. They were written with Claude agents and OpenAI Codex.
+
+The question is due to K.-W. Lih and E. T. H. Wang (1982). The idea to use a
+random matching far from J goes back to a public text of C. Davis
+(https://github.com/1337isnot1337/solved-conjectures). No files of that
+repository are included.
+The papers cited in the text remain credited to their authors.
+
+Python, numpy, scipy, mpmath, sympy and numba are separate dependencies.

@@ -1,0 +1,6 @@
+$ python second_all_orders.py matching_bound.json 1000
+matching_bound.json n0 1000 B(1.6) = 0.503718 X(n0,1.6) = 0.503412
+matching_bound.json every n >= 1000 : H from 1.4532 to 5.15, 24 cells
+matching_bound.json every n >= 1000 H <= 0.5 need 0.305966 c = 0.6119 descent arrives True 12 0.0804
+matching_bound.json every n >= 1000 H <= 1.0 need 0.560055 c = 0.5601 descent arrives True 12 0.0678
+matching_bound.json every n >= 1000 H <= 1.4 need 0.747533 c = 0.5340 descent arrives True 12 0.0184

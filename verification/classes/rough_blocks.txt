@@ -1,0 +1,24 @@
+$ python rough_blocks.py
+block mass 3/10
+largest distance from the floating point matrix 4.555752730212796e-06
+floating point matrix inside the box True
+integer scaling residual <= 1.654136924265775e-14
+v in 1.0692008149148844 1.0692089653409684 C_F >= 0.24584617725199845
+H <= 0.5496590537280658
+r >= 0.6829672546200001 x in 0.12937 9.268
+max pressure <= 0.03681322724558308 reciprocal <= 3.2294383746130033 sum variance <= 0.03446045171535919
+all conditions hold in the whole box
+block mass 3/8
+largest distance from the floating point matrix 4.549873873643925e-06
+floating point matrix inside the box True
+integer scaling residual <= 5.239696971129488e-15
+v in 1.441532849965236 1.4415410007907712 C_F >= 0.37837566374683534
+H <= 0.7495953171316313
+r >= 0.6105811826 x in 0.10885 11.54945
+max pressure <= 0.03925253385855521 reciprocal <= 3.686245540763674 sum variance <= 0.03653889048979605
+all conditions hold in the whole box
+cost <= 0.06635416666666667 margin over .6221 H for the whole class >= 0.0022361407992107962
+d 100 N 900 B 10 grid 600 sharp True nonzero choices 488 integral >= 0.61760396703601 c >= 0.61100682383658
+second class cost <= 0.08711818181818182 margin >= 0.013025840405177585
+d 80 N 900 B 10 grid 600 sharp True nonzero choices 464 integral >= 0.56276898566605 c >= 0.55525410012314
+ALL CHECKS PASSED

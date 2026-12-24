@@ -1,0 +1,7 @@
+$ python groups.py
+12 through 19 f .05 need .943 singleton margin 0.005999874589104369 worst finite k (6, 'swap') 1.0097057212818197 tail starts 10 10.0
+20 through 39 f .05 need .852 singleton margin 0.09080783177854437 worst finite k (10, 'tilt') 0.8577343686764 tail starts 14 0.8817942961306
+40 through 99 f .07 need .808 singleton margin 0.10508351858133196 worst finite k (20, 'simple') 0.83036560341075 tail starts 21 0.8366708572067
+100 through 999 f .09 need .798 singleton margin 0.09341991924614668 worst finite k (50, 'simple') 0.804718956217 tail starts 51 0.8057003108009
+1000 through infinity f .099 need .793 singleton margin 0.09020407383220112 worst finite k (500, 'simple') 0.804718956217 tail starts 501 0.8047289363565
+ALL CHECKS PASSED

@@ -1,0 +1,4 @@
+$ python entry_floor.py
+orders 11 to 1000: smallest excess 0.009953 at order 161
+all orders from 1000 on: excess at least 0.017805
+ALL COMPARISONS HOLD

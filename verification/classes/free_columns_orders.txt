@@ -1,0 +1,90 @@
+$ python free_columns_orders.py single 1 5
+n = 60, k1 = 1, k2 = 0, d = 48: smallest margin 0.01212 HOLDS
+n = 80, k1 = 1, k2 = 0, d = 61: smallest margin 0.00818 HOLDS
+n = 80, k1 = 2, k2 = 0, d = 63: smallest margin 0.00629 HOLDS
+n = 151, k1 = 1, k2 = 0, d = 97: smallest margin 0.01097 HOLDS
+n = 151, k1 = 3, k2 = 0, d = 113: smallest margin 0.00795 HOLDS
+   N = 150, smallest margin so far 0.03813, 1s
+   N = 100, smallest margin so far 0.01869, 6s
+n = 105 to 150, k1 = 0, k2 <= .05 n, share .12, d = 100: 318 pairs (n,k2), smallest margin 0.01869 at H = 0.1914, N = 143 HOLDS 6s
+   N = 150, smallest margin so far 0.00025, 10s
+n = 151 to 200, k1 = 1, k2 <= .03 n, share .026, d = 100: 285 pairs (n,k2), smallest margin 0.00025 at H = 0.4417, N = 198 HOLDS 11s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 2:0/2
+n = 151 to 999, k1 = 0, k2 <= .05 n, share .115, d = 100, part 1 of 2: 12426 pairs (n,k2), smallest margin 0.00090 at H = 0.4453, N = 935 HOLDS 692s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 2:1/2
+n = 151 to 999, k1 = 0, k2 <= .05 n, share .115, d = 100, part 2 of 2: 12426 pairs (n,k2), smallest margin 0.00090 at H = 0.4453, N = 936 HOLDS 758s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 3:0/2
+n = 210 to 999, k1 = 0, k2 <= .05 n, share .224, d = 200, part 1 of 2: 12145 pairs (n,k2), smallest margin 0.00090 at H = 0.4453, N = 931 HOLDS 842s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 3:1/2
+n = 210 to 999, k1 = 0, k2 <= .05 n, share .224, d = 200, part 2 of 2: 12145 pairs (n,k2), smallest margin 0.00090 at H = 0.4453, N = 932 HOLDS 906s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 4:0/4
+n = 315 to 999, k1 = 0, k2 <= .05 n, share .262, d = 300, part 1 of 4: 5715 pairs (n,k2), smallest margin 0.00117 at H = 0.4453, N = 931 HOLDS 377s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 4:1/4
+n = 315 to 999, k1 = 0, k2 <= .05 n, share .262, d = 300, part 2 of 4: 5715 pairs (n,k2), smallest margin 0.00118 at H = 0.4453, N = 934 HOLDS 405s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 4:2/4
+n = 315 to 999, k1 = 0, k2 <= .05 n, share .262, d = 300, part 3 of 4: 5715 pairs (n,k2), smallest margin 0.00117 at H = 0.4453, N = 933 HOLDS 377s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 4:3/4
+n = 315 to 999, k1 = 0, k2 <= .05 n, share .262, d = 300, part 4 of 4: 5715 pairs (n,k2), smallest margin 0.00117 at H = 0.4453, N = 932 HOLDS 380s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 6:0/2
+   N = 900, smallest margin so far 0.00064, 157s
+   N = 800, smallest margin so far 0.00064, 282s
+   N = 700, smallest margin so far 0.00064, 385s
+   N = 600, smallest margin so far 0.00064, 465s
+   N = 500, smallest margin so far 0.00064, 533s
+   N = 400, smallest margin so far 0.00064, 588s
+   N = 300, smallest margin so far 0.00064, 631s
+   N = 200, smallest margin so far 0.00064, 652s
+n = 207 to 999, k1 = 1, k2 <= .03 n, share .100, d = 200, part 1 of 2: 7372 pairs (n,k2), smallest margin 0.00064 at H = 0.4453, N = 968 HOLDS 652s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 6:1/2
+   N = 901, smallest margin so far 0.00063, 145s
+   N = 801, smallest margin so far 0.00063, 292s
+   N = 701, smallest margin so far 0.00063, 409s
+   N = 601, smallest margin so far 0.00063, 492s
+   N = 501, smallest margin so far 0.00063, 578s
+   N = 401, smallest margin so far 0.00063, 642s
+   N = 301, smallest margin so far 0.00063, 680s
+   N = 201, smallest margin so far 0.00063, 701s
+n = 207 to 999, k1 = 1, k2 <= .03 n, share .100, d = 200, part 2 of 2: 7371 pairs (n,k2), smallest margin 0.00063 at H = 0.4453, N = 969 HOLDS 701s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 7:0/2
+   N = 900, smallest margin so far 0.00061, 155s
+   N = 800, smallest margin so far 0.00061, 282s
+   N = 700, smallest margin so far 0.00061, 386s
+   N = 600, smallest margin so far 0.00061, 468s
+   N = 500, smallest margin so far 0.00061, 540s
+   N = 400, smallest margin so far 0.00061, 597s
+   N = 300, smallest margin so far 0.00061, 625s
+n = 310 to 999, k1 = 1, k2 <= .03 n, share .185, d = 300, part 1 of 2: 6946 pairs (n,k2), smallest margin 0.00061 at H = 0.4453, N = 968 HOLDS 625s
+ALL ROWS HOLD
+
+$ python free_columns_orders.py 7:1/2
+   N = 901, smallest margin so far 0.00060, 156s
+   N = 801, smallest margin so far 0.00060, 281s
+   N = 701, smallest margin so far 0.00060, 385s
+   N = 601, smallest margin so far 0.00060, 469s
+   N = 501, smallest margin so far 0.00060, 545s
+   N = 401, smallest margin so far 0.00060, 600s
+   N = 301, smallest margin so far 0.00060, 631s
+n = 310 to 999, k1 = 1, k2 <= .03 n, share .185, d = 300, part 2 of 2: 6947 pairs (n,k2), smallest margin 0.00060 at H = 0.4453, N = 969 HOLDS 631s
+ALL ROWS HOLD

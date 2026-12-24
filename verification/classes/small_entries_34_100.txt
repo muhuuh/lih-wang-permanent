@@ -1,0 +1,78 @@
+$ python small_entries_34_100.py 34 51
+n = 34, all entries at most 1/25: A* >= 0.514543, needed at most 0.509788, 7 cells HOLDS 4s
+n = 35, all entries at most 1/26: A* >= 0.525597, needed at most 0.508336, 0 cells HOLDS 4s
+n = 36, all entries at most 1/26: A* >= 0.521227, needed at most 0.511776, 15 cells HOLDS 4s
+n = 37, all entries at most 1/26: A* >= 0.517237, needed at most 0.515507, 99 cells HOLDS 10s
+n = 38, all entries at most 1/27: A* >= 0.527881, needed at most 0.513600, 15 cells HOLDS 5s
+n = 39, all entries at most 1/27: A* >= 0.524350, needed at most 0.517110, 45 cells HOLDS 6s
+n = 40, all entries at most 1/27: A* >= 0.521114, needed at most 0.520711, 303 cells HOLDS 12s
+n = 41, all entries at most 1/28: A* >= 0.531208, needed at most 0.518458, 31 cells HOLDS 6s
+n = 42, all entries at most 1/28: A* >= 0.528122, needed at most 0.521798, 73 cells HOLDS 6s
+n = 43, all entries at most 1/28: A* >= 0.525740, needed at most 0.525280, 341 cells HOLDS 14s
+n = 44, all entries at most 1/29: A* >= 0.535328, needed at most 0.522803, 41 cells HOLDS 7s
+n = 45, all entries at most 1/29: A* >= 0.532965, needed at most 0.526193, 81 cells HOLDS 8s
+n = 46, all entries at most 1/29: A* >= 0.530232, needed at most 0.529742, 383 cells HOLDS 16s
+n = 47, all entries at most 1/30: A* >= 0.539771, needed at most 0.527045, 49 cells HOLDS 8s
+n = 48, all entries at most 1/30: A* >= 0.537575, needed at most 0.530537, 87 cells HOLDS 8s
+n = 49, all entries at most 1/30: A* >= 0.535726, needed at most 0.534164, 251 cells HOLDS 8s
+n = 50, all entries at most 1/31: A* >= 0.544812, needed at most 0.531254, 53 cells HOLDS 8s
+ALL ORDERS HOLD
+
+$ python small_entries_34_100.py 51 68
+n = 51, all entries at most 1/31: A* >= 0.542686, needed at most 0.534793, 89 cells HOLDS 10s
+n = 52, all entries at most 1/31: A* >= 0.540794, needed at most 0.538529, 239 cells HOLDS 10s
+n = 53, all entries at most 1/32: A* >= 0.549440, needed at most 0.535412, 63 cells HOLDS 10s
+n = 54, all entries at most 1/32: A* >= 0.547857, needed at most 0.539029, 89 cells HOLDS 11s
+n = 55, all entries at most 1/32: A* >= 0.546283, needed at most 0.542842, 203 cells HOLDS 10s
+n = 56, all entries at most 1/33: A* >= 0.554623, needed at most 0.539527, 65 cells HOLDS 12s
+n = 57, all entries at most 1/33: A* >= 0.553125, needed at most 0.543382, 87 cells HOLDS 11s
+n = 58, all entries at most 1/33: A* >= 0.551541, needed at most 0.548302, 189 cells HOLDS 11s
+n = 59, all entries at most 1/34: A* >= 0.559647, needed at most 0.544093, 67 cells HOLDS 13s
+n = 60, all entries at most 1/34: A* >= 0.558219, needed at most 0.548910, 87 cells HOLDS 12s
+n = 61, all entries at most 1/34: A* >= 0.556913, needed at most 0.554032, 175 cells HOLDS 12s
+n = 62, all entries at most 1/35: A* >= 0.564692, needed at most 0.549487, 67 cells HOLDS 13s
+n = 63, all entries at most 1/35: A* >= 0.563470, needed at most 0.554492, 89 cells HOLDS 11s
+n = 64, all entries at most 1/35: A* >= 0.562287, needed at most 0.559790, 169 cells HOLDS 26s
+n = 65, all entries at most 1/36: A* >= 0.569755, needed at most 0.554929, 67 cells HOLDS 14s
+n = 66, all entries at most 1/36: A* >= 0.568567, needed at most 0.560099, 89 cells HOLDS 13s
+n = 67, all entries at most 1/37: A* >= 0.575816, needed at most 0.555347, 47 cells HOLDS 15s
+ALL ORDERS HOLD
+
+$ python small_entries_34_100.py 68 85
+n = 68, all entries at most 1/37: A* >= 0.574663, needed at most 0.560395, 69 cells HOLDS 16s
+n = 69, all entries at most 1/37: A* >= 0.573574, needed at most 0.565710, 91 cells HOLDS 15s
+n = 70, all entries at most 1/38: A* >= 0.580555, needed at most 0.560676, 49 cells HOLDS 17s
+n = 71, all entries at most 1/38: A* >= 0.579538, needed at most 0.565860, 69 cells HOLDS 15s
+n = 72, all entries at most 1/38: A* >= 0.578580, needed at most 0.571302, 91 cells HOLDS 15s
+n = 73, all entries at most 1/39: A* >= 0.585288, needed at most 0.566002, 53 cells HOLDS 18s
+n = 74, all entries at most 1/39: A* >= 0.584391, needed at most 0.571306, 69 cells HOLDS 16s
+n = 75, all entries at most 1/39: A* >= 0.583435, needed at most 0.576859, 91 cells HOLDS 16s
+n = 76, all entries at most 1/40: A* >= 0.589994, needed at most 0.571310, 55 cells HOLDS 17s
+n = 77, all entries at most 1/40: A* >= 0.589086, needed at most 0.576718, 69 cells HOLDS 16s
+n = 78, all entries at most 1/40: A* >= 0.588174, needed at most 0.582367, 91 cells HOLDS 16s
+n = 79, all entries at most 1/41: A* >= 0.594535, needed at most 0.576585, 61 cells HOLDS 19s
+n = 80, all entries at most 1/41: A* >= 0.593659, needed at most 0.582084, 69 cells HOLDS 17s
+n = 81, all entries at most 1/41: A* >= 0.592898, needed at most 0.587816, 93 cells HOLDS 18s
+n = 82, all entries at most 1/42: A* >= 0.598980, needed at most 0.581817, 63 cells HOLDS 20s
+n = 83, all entries at most 1/42: A* >= 0.598233, needed at most 0.587394, 71 cells HOLDS 18s
+n = 84, all entries at most 1/42: A* >= 0.597497, needed at most 0.593196, 95 cells HOLDS 18s
+ALL ORDERS HOLD
+
+$ python small_entries_34_100.py 85 101
+n = 85, all entries at most 1/43: A* >= 0.603409, needed at most 0.586994, 63 cells HOLDS 23s
+n = 86, all entries at most 1/43: A* >= 0.602683, needed at most 0.592639, 75 cells HOLDS 20s
+n = 87, all entries at most 1/43: A* >= 0.601975, needed at most 0.598566, 99 cells HOLDS 22s
+n = 88, all entries at most 1/44: A* >= 0.607711, needed at most 0.592111, 65 cells HOLDS 24s
+n = 89, all entries at most 1/44: A* >= 0.607016, needed at most 0.597876, 75 cells HOLDS 22s
+n = 90, all entries at most 1/44: A* >= 0.606344, needed at most 0.603852, 105 cells HOLDS 22s
+n = 91, all entries at most 1/45: A* >= 0.611908, needed at most 0.597221, 65 cells HOLDS 23s
+n = 92, all entries at most 1/45: A* >= 0.611257, needed at most 0.603033, 77 cells HOLDS 22s
+n = 93, all entries at most 1/46: A* >= 0.616648, needed at most 0.596598, 51 cells HOLDS 25s
+n = 94, all entries at most 1/46: A* >= 0.616022, needed at most 0.602255, 65 cells HOLDS 24s
+n = 95, all entries at most 1/46: A* >= 0.615435, needed at most 0.608105, 77 cells HOLDS 24s
+n = 96, all entries at most 1/47: A* >= 0.620638, needed at most 0.601514, 51 cells HOLDS 25s
+n = 97, all entries at most 1/47: A* >= 0.620074, needed at most 0.607213, 67 cells HOLDS 23s
+n = 98, all entries at most 1/47: A* >= 0.619510, needed at most 0.613100, 81 cells HOLDS 25s
+n = 99, all entries at most 1/48: A* >= 0.624574, needed at most 0.606369, 51 cells HOLDS 37s
+n = 100, all entries at most 1/48: A* >= 0.624029, needed at most 0.612100, 69 cells HOLDS 35s
+ALL ORDERS HOLD

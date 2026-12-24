@@ -1,0 +1,84 @@
+# Dates, credit and how the proofs were found
+
+[Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verification](VERIFY.md)
+
+## Dates of our own work
+
+All times are in UTC and come from our own work log. "Read" is the time when a second agent, which had not written the proof, had derived every step again and recomputed its main numbers.
+
+| Result | Proved | Read |
+|---|---|---|
+| The work begins | 22 December 2026, 10:02 | |
+| **Order 6** | 22 December, by 16:00 | 22 December, 16:05 |
+| **Order 7** | 22 December, 16:19 | 22 December, 16:31 |
+| **Order 8** | 23 December, 00:22 | 23 December, 01:16 |
+| **Order 9** | 23 December, by 09:41 | 23 December, 10:08 |
+| **Order 10** | 23 December, 14:26 | 23 December, 15:22 |
+| **Far from J**, every order from 8 up | 23 December, morning | 23 December, 09:59 |
+| **Near J**, every order from 11 up | 23 December, and 24 December for the final values from order 12 to 40 | 24 December, 07:40 |
+| **Every order above 2^999999**, the first explicit size | 23 December | 23 December, 22:22 |
+| **Every order from 10¹² up** | 24 December, 06:54 | 24 December, 07:30 |
+| **Every order from 5 · 10¹¹ up** | 24 December, 07:30 | 24 December, 07:33. The complete text was read once more, by 10:38 |
+| **Class (b)**, no small entries | 23 December, 22:52 | 23 December, 23:17 |
+| **Class (c)**, two kinds of rows | 23 December, 22:13 | 23 December, 23:17 |
+| **Class (d)**, small singular value | 23 December, 23:37 | 24 December, 00:20 |
+| **Class (a)**, no large entries | 24 December | 24 December, 05:16, and 09:27 for the orders 34 to 100 |
+| **Class (e)**, nearly separate groups | 24 December, 07:22 | 24 December, 08:49 |
+| **Classes (f) to (i)**, arbitrary columns | 23 December to 24 December, 07:12 | 24 December, 00:20 to 08:42 |
+| **Class (j)**, selected columns and a rough rest | 24 December | 24 December, 07:57 and 09:47 |
+| **Classes (k) to (m)**, large entries in many places | 24 December, 07:58 | 24 December, 09:05 |
+| **Classes (n), (o)**, an arbitrary square block | 24 December | 24 December, 10:02 |
+
+## What this work builds on
+
+| Date | Event | Evidence |
+|---|---|---|
+| 1982 | K.-W. Lih and E. T. H. Wang state the conjecture and prove it for order 3. | Congr. Numer. 36, 189–198 |
+| 1996 | K. A. Kopotun proves it for positive semidefinite matrices and more generally for normal matrices with eigenvalues in a small sector. | [Paper](https://doi.org/10.1016/0024-3795%2894%2900228-2) |
+| 1998 to 2015 | A. Schrijver, L. Gurvits and M. Lelarge prove the lower bound for permanents that we use most, the square Bethe bound. | [References](part0_intro.md#references) |
+| 2023 | A text on order 6. Its abstract says that the conjecture is proved for order 6. Theorem 2.2 in the text has extra conditions on A and covers only t ≤ .2164. | [arXiv 2312.00464](https://arxiv.org/abs/2312.00464) |
+| 2024, 2026 | Order 4 is settled by K. Udayan and K. Somasundaram, by Y. Lavi, and in Lean by K. Nikula-Gill. | [Paper](https://doi.org/10.1515/spma-2024-0006) · [Lavi](https://yair-lavi.com/mincs-list/conjecture-34) · [Lean](https://github.com/KalleNikula-Gill/math-results) |
+| 7 October 2026 | A text on matrices with per A ≥ 2^(2−n). | [Zenodo 23209046](https://zenodo.org/records/23209046) |
+| 21 November 2026 | C. Davis states the conjecture for all sufficiently large orders, without a value for "large". | [Repository](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/minc) |
+| 29 November 2026 | Two texts claim order 5, with computer certificates. | [2611.01331](https://hexagonmath.org/pdf/2611.01331v1) · [2611.01376](https://hexagonmath.org/pdf/2611.01376v1) |
+| 1 December 2026 | W. Li has the matrices with at most two nonzero entries in every row and column. | [Repository](https://github.com/VictorLiwentao/math) |
+| 12 December 2026 | C. Davis states the inequality for all orders and 0 ≤ t ≤ 1/32. | The same repository |
+
+We have not checked the texts from October to December 2026.
+
+## What can be credited to this work?
+
+"New" means that, in our searches up to 24 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
+
+**Result 1, every order from 5 · 10¹¹ up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+
+**Result 2, the orders 6 to 10.** New for each of these five orders, and also the lower bound for the difference of the two sides, which shows that for 0 < t ≤ ½ equality holds only for A = J.
+
+**Result 3, far from J.** New for every order from 8 up. The text of October 2026 has the matrices with per A ≥ 2^(2−n), which are much farther from J. The lower bound for per A in section 0.5 is known in substance and is not claimed as new. The idea to use a random matching model for this question goes back to a public text of C. Davis.
+
+**Result 4, near J.** New for every order from 11 up and the whole range 0 ≤ t ≤ ½.
+
+**Result 5, the classes in between.** New as results on this conjecture. Some of the general tools on the pages of the classes may be known. We have not searched for them one by one, and we mark none of them as new.
+
+## Contributors
+
+- K.-W. Lih and E. T. H. Wang asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
+- [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work.
+- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 10, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too. It uses the far part, the certificates near J and some lemmas by Claude agents. The explicit size 5 · 10¹¹ is by both. The part near J is joint work.
+- Claude agents read every proof as second readers, and wrote the check programs in this form and these pages.
+
+## How the proofs were found
+
+| When | Step |
+|---|---|
+| 22 December | Order 6. The two inequalities at t = ½ are written as an average of squares, and a computer finds the squares. The same method gives order 7 a few minutes later. |
+| 23 December, night | Order 8. From here on the squares alone are not enough. A lower bound for the permanent of A helps for matrices far from J. |
+| 23 December, morning | The part far from J, with a random matching. It works for every order from 8 up. Order 9 follows with a new form of the identity on six ranges. |
+| 23 December, afternoon | Order 10, with marked cells in some of the squares. |
+| 23 December, evening | The part near J for all orders from 40 up at once, the first classes in between, and a first proof for all large orders. It needed a size with 300,000 digits. |
+| 24 December, morning | Treating single large entries separately, and cutting the list of rows and columns at several places, brought the size down to 10¹⁸, then to 10¹² and to 5 · 10¹¹. |
+| 24 December | More classes in between, and the second reading of the whole proof for the large orders in one piece. |
+
+## How to cite
+
+Use the [citation file](CITATION.cff). For the conjecture, cite Lih and Wang. For the known cases, cite the papers in the table above.

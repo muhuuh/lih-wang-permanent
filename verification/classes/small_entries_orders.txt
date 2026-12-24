@@ -1,0 +1,53 @@
+$ python small_entries_orders.py 0/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 6 orders, smallest margin over c(n) for H <= .6: 0.00120 11s
+n = 101 to 151, all entries at most 1/60: 9 orders, smallest margin over c(n) for H <= .6: 0.00282 24s
+n = 152 to 250, all entries at most 1/64: 17 orders, smallest margin over c(n) for H <= .6: 0.00501 40s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00369 63s
+n = 68 to 1000, all entries at most 1/67: 156 orders, smallest margin over c(n) for H <= .6: 0.00235, smallest coefficient for H <= 1.46: 0.61779 278s
+ALL ORDERS HOLD
+
+$ python small_entries_orders.py 1/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 6 orders, smallest margin over c(n) for H <= .6: 0.00074 11s
+n = 101 to 151, all entries at most 1/60: 9 orders, smallest margin over c(n) for H <= .6: 0.00258 24s
+n = 152 to 250, all entries at most 1/64: 17 orders, smallest margin over c(n) for H <= .6: 0.00491 40s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00366 64s
+n = 68 to 1000, all entries at most 1/67: 156 orders, smallest margin over c(n) for H <= .6: 0.00234, smallest coefficient for H <= 1.46: 0.61779 267s
+ALL ORDERS HOLD
+
+$ python small_entries_orders.py 2/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 6 orders, smallest margin over c(n) for H <= .6: 0.00247 11s
+n = 101 to 151, all entries at most 1/60: 9 orders, smallest margin over c(n) for H <= .6: 0.00384 23s
+n = 152 to 250, all entries at most 1/64: 17 orders, smallest margin over c(n) for H <= .6: 0.00481 40s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00364 63s
+n = 68 to 1000, all entries at most 1/67: 156 orders, smallest margin over c(n) for H <= .6: 0.00236, smallest coefficient for H <= 1.46: 0.61778 280s
+ALL ORDERS HOLD
+
+$ python small_entries_orders.py 3/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 5 orders, smallest margin over c(n) for H <= .6: 0.00289 11s
+n = 101 to 151, all entries at most 1/60: 8 orders, smallest margin over c(n) for H <= .6: 0.00357 23s
+n = 152 to 250, all entries at most 1/64: 16 orders, smallest margin over c(n) for H <= .6: 0.00535 39s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00361 63s
+n = 68 to 1000, all entries at most 1/67: 155 orders, smallest margin over c(n) for H <= .6: 0.00236, smallest coefficient for H <= 1.46: 0.61781 264s
+ALL ORDERS HOLD
+
+$ python small_entries_orders.py 4/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 5 orders, smallest margin over c(n) for H <= .6: 0.00225 11s
+n = 101 to 151, all entries at most 1/60: 8 orders, smallest margin over c(n) for H <= .6: 0.00329 23s
+n = 152 to 250, all entries at most 1/64: 16 orders, smallest margin over c(n) for H <= .6: 0.00525 39s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00358 63s
+n = 68 to 1000, all entries at most 1/67: 155 orders, smallest margin over c(n) for H <= .6: 0.00235, smallest coefficient for H <= 1.46: 0.61776 280s
+ALL ORDERS HOLD
+
+$ python small_entries_orders.py 5/6
+for every n >= 526 and .6 <= H <= 1.46 at most 0.60625 H is needed
+n = 68 to 100, all entries at most 1/56: 5 orders, smallest margin over c(n) for H <= .6: 0.00183 11s
+n = 101 to 151, all entries at most 1/60: 8 orders, smallest margin over c(n) for H <= .6: 0.00307 23s
+n = 152 to 250, all entries at most 1/64: 16 orders, smallest margin over c(n) for H <= .6: 0.00512 39s
+n = 251 to 400, all entries at most 1/66: 25 orders, smallest margin over c(n) for H <= .6: 0.00356 63s
+n = 68 to 1000, all entries at most 1/67: 155 orders, smallest margin over c(n) for H <= .6: 0.00235, smallest coefficient for H <= 1.46: 0.61780 265s
+ALL ORDERS HOLD

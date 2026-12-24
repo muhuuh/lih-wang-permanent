@@ -1,0 +1,110 @@
+$ python family.py 0 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 40 identities of the seven files and definiteness: True 268s
+order 47 identities of the seven files and definiteness: True 443s
+order 54 identities of the seven files and definiteness: True 632s
+order 61 identities of the seven files and definiteness: True 847s
+PART 0 OF 7 HOLDS
+
+$ python family.py 1 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 41 identities of the seven files and definiteness: True 262s
+order 48 identities of the seven files and definiteness: True 432s
+order 55 identities of the seven files and definiteness: True 612s
+order 62 identities of the seven files and definiteness: True 830s
+PART 1 OF 7 HOLDS
+
+$ python family.py 2 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 42 identities of the seven files and definiteness: True 273s
+order 49 identities of the seven files and definiteness: True 449s
+order 56 identities of the seven files and definiteness: True 637s
+order 63 identities of the seven files and definiteness: True 855s
+PART 2 OF 7 HOLDS
+
+$ python family.py 3 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 43 identities of the seven files and definiteness: True 254s
+order 50 identities of the seven files and definiteness: True 422s
+order 57 identities of the seven files and definiteness: True 604s
+order 64 identities of the seven files and definiteness: True 821s
+PART 3 OF 7 HOLDS
+
+$ python family.py 4 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 44 identities of the seven files and definiteness: True 268s
+order 51 identities of the seven files and definiteness: True 446s
+order 58 identities of the seven files and definiteness: True 632s
+order 65 identities of the seven files and definiteness: True 848s
+PART 4 OF 7 HOLDS
+
+$ python family.py 5 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 45 identities of the seven files and definiteness: True 256s
+order 52 identities of the seven files and definiteness: True 426s
+order 59 identities of the seven files and definiteness: True 604s
+order 66 identities of the seven files and definiteness: True 822s
+PART 5 OF 7 HOLDS
+
+$ python family.py 6 7
+file 0 remainder on the whole interval at most 0.000732 allowed 0.000762 True
+file 1 remainder on the whole interval at most 0.001532 allowed 0.001578 True
+file 2 remainder on the whole interval at most 0.001155 allowed 0.001192 True
+file 3 remainder on the whole interval at most 0.003226 allowed 0.003287 True
+file 4 remainder on the whole interval at most 0.001441 allowed 0.001472 True
+file 5 remainder on the whole interval at most 0.002018 allowed 0.002067 True
+file 6 remainder on the whole interval at most 0.001918 allowed 0.001969 True
+weights, signs and v <= .7: True , L(n) = min d_j = 0.242455
+degree in x at most 26 , orders checked: 40 to 66
+order 46 identities of the seven files and definiteness: True 274s
+order 53 identities of the seven files and definiteness: True 449s
+order 60 identities of the seven files and definiteness: True 637s
+PART 6 OF 7 HOLDS

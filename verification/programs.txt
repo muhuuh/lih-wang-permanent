@@ -1,0 +1,218 @@
+The Lih-Wang permanent conjecture, 24 December 2026
+The result line of every recorded run. Windows 11, Python 3.13, a laptop with 24 threads.
+SHA256SUMS.txt lists the checksums of the programs and data.
+
+
+programs/orders6to8
+
+symbolic.py <the five certificates in turn> 8
+    [ 123.4s] RESULT curv: coordinates of (target - eps v - sum of squares): 0 nonzero before the relations, 0 after IDENTITY HOLDS
+order8_symbolic.py 8
+    [ 370.3] saved 384
+order8_compare.py
+    [   3.3] average also over transposition: T functions 394 nonzero before relations 233 rank of relations 8 nonzero after 0 => IDENTITY HOLDS EXACTLY
+order8_one_variable.py
+    (B) max_k R_k e^{kx/8} >= 1+b x^2 on [0,h_8]: (True, 0.20903010033444816, 6.56703979078212e-06, 990)
+order6_points.py
+    [1351.2s] RESULT: BOTH IDENTITIES HOLD
+order6_symbolic.py
+    [ 506.4s] RESULT: BOTH IDENTITIES HOLD
+points.py certificates/order7_curvature.json 2 75
+    [  47.9s] RESULT curv : the identity fails at 0 of 75 points: IDENTITY HOLDS
+points.py certificates/order7_half.json 2 170
+    [ 454.7s] RESULT chord : the identity fails at 0 of 170 points: IDENTITY HOLDS
+
+programs/order9
+
+check_exact.py
+    ALL IDENTITIES HOLD
+
+programs/order10
+
+check_exact.py
+    ALL CORRECT
+names.py
+    LEMMA N HOLDS
+
+programs/far
+
+matching_bound.py matching_bound.json
+    cover [0,22/25] gap False RESULT True (exact)
+matching_bound_second.py matching_bound.json 0 17
+    ALL OK 0 17
+matching_bound_second.py matching_bound.json 17 34
+    ALL OK 17 34
+orders.py 8:1001:6
+    {"n": 998, "H1": 1.452, "raw": 1.4517372134889683, "Hmax": 997.4998, "cells": 50, "steps": 70, "evals": 1179, "sec": 1.2}
+orders.py 9:1001:6
+    {"n": 999, "H1": 1.452, "raw": 1.4517373808243974, "Hmax": 998.4998, "cells": 50, "steps": 68, "evals": 1178, "sec": 1.1}
+orders.py 10:1001:6
+    {"n": 1000, "H1": 1.452, "raw": 1.451737547824905, "Hmax": 999.4998, "cells": 50, "steps": 67, "evals": 1173, "sec": 1.0}
+orders.py 11:1001:6
+    {"n": 995, "H1": 1.452, "raw": 1.451736709463603, "Hmax": 994.4998, "cells": 50, "steps": 67, "evals": 1177, "sec": 0.9}
+orders.py 12:1001:6
+    {"n": 996, "H1": 1.452, "raw": 1.4517368778095943, "Hmax": 995.4998, "cells": 50, "steps": 66, "evals": 1172, "sec": 1.3}
+orders.py 13:1001:6
+    {"n": 997, "H1": 1.452, "raw": 1.4517370458177083, "Hmax": 996.4998, "cells": 50, "steps": 67, "evals": 1176, "sec": 1.1}
+second_orders.py matching_bound.json 2e-4 8 1000 1 .001
+    1000 1.4535 42 44 3528s
+second_orders.py matching_bound.json 2e-4 <order> <order> 1 .0001     (the ten orders at which the run with the cell .001 stops above the list)
+    934 1.4499 47 69 9s
+all_orders.py 1000
+    all n >= 1000: (LW) for every H in [1.451270, 5.15] (cells 34, steps 67), start y1 = 0.3094; B(1.7) = 0.534372, X(n0,1.7) = 0.534713
+second_all_orders.py matching_bound.json 1000
+    matching_bound.json every n >= 1000 H <= 1.4 need 0.747533 c = 0.5340 descent arrives True 12 0.0184
+need_all_orders.py 1000
+    {"n0": 1000, "need": [0.05107, 0.0809, 0.11031, 0.13931, 0.16793, 0.19618, 0.22408, 0.25164, 0.27886, 0.30578, 0.33239, 0.35871, 0.38475, 0.41051, 0.43602, 0.46127, 0.48629, 0.51106, 0.53561, 0.55994, 0.58406, 0.60797, 0.63169, 0.
+
+programs/near
+
+identity.py 12
+    ALL CERTIFICATES HOLD
+identity.py 13,14,15,16,17,18,19,20,21
+    ALL CERTIFICATES HOLD
+identity.py 22,23,24,25,26,27,28,29,30
+    ALL CERTIFICATES HOLD
+identity.py 31,32,33,34,35,36,37,38,39
+    ALL CERTIFICATES HOLD
+family.py 0 7
+    PART 0 OF 7 HOLDS
+family.py 1 7
+    PART 1 OF 7 HOLDS
+family.py 2 7
+    PART 2 OF 7 HOLDS
+family.py 3 7
+    PART 3 OF 7 HOLDS
+family.py 4 7
+    PART 4 OF 7 HOLDS
+family.py 5 7
+    PART 5 OF 7 HOLDS
+family.py 6 7
+    PART 6 OF 7 HOLDS
+orders12to40.py
+    ALL ORDERS HOLD
+order12_wide.py
+    ORDER 12 UP TO .457 HOLDS
+zone.py 41 60
+    ALL ORDERS HOLD
+zone.py 990 1000
+    ALL ORDERS HOLD
+zone.py 61 989
+    ALL ORDERS HOLD
+zone_all_orders.py
+    ALL ORDERS FROM 1000 ON HOLD
+base_constants.py
+    BOTH INEQUALITIES HOLD; the true bases are 1.5184423317701812 1.5201191379390577
+order11.py
+    ORDER 11 HOLDS
+order11_second.py
+    BOTH IDENTITIES HOLD AT THIS POINT
+small_ball.py
+    PROPOSITION 5.11 HOLDS
+
+programs/large
+
+cuts.py
+    ALL CHECKS PASSED
+cuts_second.py
+    ALL CHECKS PASSED
+score_second.py
+    ALL CHECKS PASSED
+
+programs/enough
+
+from_1000.py
+    log P >= .6221 H IS ENOUGH FOR EVERY n >= 1000 AND .2 <= H <= 1.71
+from_1000_second.py
+    log P >= .6221 H IS ENOUGH FOR EVERY n >= 1000 AND .2 <= H <= 1.71
+half.py
+    EVERY PRINTED CONSTANT IS ENOUGH
+single_orders.py 11 340
+    ALL CONSTANTS CONFIRMED
+single_orders.py 341 670
+    ALL CONSTANTS CONFIRMED
+single_orders.py 671 1000
+    ALL CONSTANTS CONFIRMED
+requirement.py
+    written requirement.json 903 orders
+
+programs/classes
+
+small_entries_large.py
+    ALL ENTRIES AT MOST 1/67: HOLDS FOR EVERY n >= 1000
+small_entries_orders.py 0/6
+    ALL ORDERS HOLD
+small_entries_orders.py 1/6
+    ALL ORDERS HOLD
+small_entries_orders.py 2/6
+    ALL ORDERS HOLD
+small_entries_orders.py 3/6
+    ALL ORDERS HOLD
+small_entries_orders.py 4/6
+    ALL ORDERS HOLD
+small_entries_orders.py 5/6
+    ALL ORDERS HOLD
+small_entries_34_100.py 34 51
+    ALL ORDERS HOLD
+small_entries_34_100.py 51 68
+    ALL ORDERS HOLD
+small_entries_34_100.py 68 85
+    ALL ORDERS HOLD
+small_entries_34_100.py 85 101
+    ALL ORDERS HOLD
+free_columns.py
+    ALL ROWS HOLD
+one_free_column.py
+    BOTH ROWS HOLD
+free_columns_orders.py single 1 5
+    ALL ROWS HOLD
+free_columns_orders.py 2:0/2
+    ALL ROWS HOLD
+free_columns_orders.py 2:1/2
+    ALL ROWS HOLD
+free_columns_orders.py 3:0/2
+    ALL ROWS HOLD
+free_columns_orders.py 3:1/2
+    ALL ROWS HOLD
+free_columns_orders.py 4:0/4
+    ALL ROWS HOLD
+free_columns_orders.py 4:1/4
+    ALL ROWS HOLD
+free_columns_orders.py 4:2/4
+    ALL ROWS HOLD
+free_columns_orders.py 4:3/4
+    ALL ROWS HOLD
+free_columns_orders.py 6:0/2
+    ALL ROWS HOLD
+free_columns_orders.py 6:1/2
+    ALL ROWS HOLD
+free_columns_orders.py 7:0/2
+    ALL ROWS HOLD
+free_columns_orders.py 7:1/2
+    ALL ROWS HOLD
+entry_floor.py
+    ALL COMPARISONS HOLD
+spectral.py
+    ALL CHECKS PASSED
+groups.py
+    ALL CHECKS PASSED
+spread_rest.py
+    ALL CHECKS PASSED
+overlap.py
+    ALL CHECKS PASSED
+rough_blocks.py
+    ALL CHECKS PASSED
+many_zeros.py
+    ALL CHECKS PASSED
+zero_pattern.py
+    ALL CHECKS PASSED
+scattered.py
+    ALL CHECKS PASSED
+rectangles.py
+    ALL CHECKS PASSED
+diagonal.py
+    ALL CHECKS PASSED
+free_square.py
+    ALL CHECKS PASSED
+free_square_cross.py
+    ALL CHECKS PASSED

@@ -1,0 +1,159 @@
+$ python symbolic.py <the five certificates in turn> 8
+certificates/order6_half.json n 6 target chord squares 55 types 19 eps 0.008580000830616686 graphs 61 relations 4
+[   4.2s] type (0, 1, 8) (4,) (3,) 107 terms 3 squares: patterns 21621, normal forms 2649, 2.2s
+[   4.7s] type (0, 1, 6) (3, 1) (3, 1) 93 terms 1 squares: patterns 9830, normal forms 1779, 0.4s
+[   5.0s] type (0, 1, 2) (4, 1) (3,) 92 terms 2 squares: patterns 10050, normal forms 1302, 0.3s
+[   5.3s] type (0,) (3, 2) (3, 2) 211 terms 3 squares: patterns 48853, normal forms 3031, 3.3s
+[   5.7s] type (0, 1, 6) (4,) (3, 1) 77 terms 3 squares: patterns 11521, normal forms 1960, 0.4s
+[   6.2s] type (0, 1, 6) (4,) (4,) 67 terms 3 squares: patterns 15545, normal forms 2356, 0.4s
+[   6.5s] type (0,) (4, 1) (4, 1) 336 terms 1 squares: patterns 102430, normal forms 4486, 4.5s
+[   6.5s] type (0,) (4, 1) (4, 1) 339 terms 1 squares: patterns 102254, normal forms 4503, 4.6s
+[   6.7s] type (0,) (4, 1) (4, 1) 340 terms 10 squares: patterns 102530, normal forms 4503, 4.7s
+[   6.7s] type (0,) (5,) (4, 1) 166 terms 7 squares: patterns 63869, normal forms 4433, 1.7s
+[   6.8s] type (0, 1, 2) (5,) (3,) 58 terms 1 squares: patterns 7803, normal forms 1282, 0.3s
+[   6.8s] type (0, 1, 2) (5,) (2, 1) 51 terms 2 squares: patterns 3792, normal forms 826, 0.2s
+[   6.9s] type (0, 1, 6) (4,) (4,) 54 terms 1 squares: patterns 11460, normal forms 1897, 0.3s
+[   6.9s] type (0, 1, 2) (5,) (3,) 48 terms 2 squares: patterns 5943, normal forms 997, 0.2s
+[   7.0s] type (0, 1, 6, 8, 13) (3,) (3,) 16 terms 2 squares: patterns 1999, normal forms 580, 0.1s
+[   7.0s] type (0, 1, 2) (3, 2) (3,) 39 terms 1 squares: patterns 2322, normal forms 488, 0.1s
+[   7.0s] type (0, 1, 2) (5,) (2, 1) 30 terms 1 squares: patterns 1631, normal forms 469, 0.1s
+[   7.3s] type (0,) (5,) (3, 2) 123 terms 4 squares: patterns 42489, normal forms 3498, 1.2s
+[   7.9s] type (0,) (5,) (5,) 86 terms 7 squares: patterns 44939, normal forms 4306, 1.1s
+[   7.9s] RESULT chord: coordinates of (target - eps v - sum of squares): 31 nonzero before the relations, 0 after IDENTITY HOLDS
+control: multiplier j times (1+1e-6), rejected for 55 of 55 choices of j
+control: eps times (1+1e-6): nonzero coordinates 1
+control: one coefficient changed by 1 (8 random choices): nonzero coordinates [26, 45, 24, 50, 54, 55, 31, 50]
+[  14.6s] DONE
+certificates/order6_curvature.json n 6 target curv squares 55 types 11 eps 0.7329714429595162 graphs 61 relations 4
+[   3.4s] type (0, 1, 6) (4,) (4,) 67 terms 7 squares: patterns 15545, normal forms 2356, 1.3s
+[   3.6s] type (0, 1, 2) (5,) (3,) 58 terms 3 squares: patterns 7803, normal forms 1282, 0.2s
+[   4.0s] type (0, 1, 6) (4,) (4,) 54 terms 2 squares: patterns 11460, normal forms 1897, 0.3s
+[   4.2s] type (0,) (5,) (3, 2) 123 terms 5 squares: patterns 42489, normal forms 3498, 2.2s
+[   4.2s] type (0, 1, 2) (5,) (3,) 48 terms 1 squares: patterns 5943, normal forms 997, 0.3s
+[   4.6s] type (0,) (5,) (4, 1) 166 terms 7 squares: patterns 63869, normal forms 4433, 2.6s
+[   4.8s] type (0, 1, 2) (5,) (2, 1) 30 terms 2 squares: patterns 1631, normal forms 469, 0.2s
+[   5.0s] type (0,) (5,) (5,) 62 terms 3 squares: patterns 29155, normal forms 3402, 0.7s
+[   5.1s] type (0,) (3, 2) (3, 2) 211 terms 5 squares: patterns 48853, normal forms 3031, 3.1s
+[   5.4s] type (0,) (5,) (5,) 86 terms 10 squares: patterns 44939, normal forms 4306, 1.2s
+[   6.1s] type (0,) (4, 1) (4, 1) 340 terms 10 squares: patterns 102530, normal forms 4503, 4.1s
+[   6.3s] RESULT curv: coordinates of (target - eps v - sum of squares): 31 nonzero before the relations, 0 after IDENTITY HOLDS
+control: multiplier j times (1+1e-6), rejected for 55 of 55 choices of j
+control: eps times (1+1e-6): nonzero coordinates 1
+control: one coefficient changed by 1 (8 random choices): nonzero coordinates [26, 22, 52, 30, 38, 38, 44, 50]
+[  12.3s] DONE
+certificates/order7_half.json n 7 target chord squares 153 types 35 eps 0.00620764514656901 graphs 162 relations 7
+[  12.4s] type (0, 8) (3, 2) (3, 2) 379 terms 2 squares: patterns 156857, normal forms 7394, 10.1s
+[  15.2s] type (0, 1) (4, 2) (4, 1) 463 terms 2 squares: patterns 278448, normal forms 13325, 13.0s
+[  17.7s] type (0, 1) (5, 1) (5,) 361 terms 17 squares: patterns 334389, normal forms 16347, 15.3s
+[  18.1s] type (0, 1, 9, 16) (4,) (4,) 173 terms 3 squares: patterns 78267, normal forms 7769, 2.9s
+[  19.0s] type (0, 8) (5,) (4, 1) 562 terms 6 squares: patterns 464025, normal forms 15618, 16.8s
+[  19.8s] type (0, 8) (5,) (5,) 385 terms 16 squares: patterns 506032, normal forms 18512, 17.5s
+[  21.6s] type (0, 1, 7, 16) (4,) (4,) 173 terms 3 squares: patterns 106326, normal forms 10098, 3.8s
+[  22.4s] type (0, 1, 2, 10) (5,) (3,) 157 terms 5 squares: patterns 55470, normal forms 5346, 2.6s
+[  23.7s] type (0, 1, 9, 10) (5,) (3,) 157 terms 6 squares: patterns 60671, normal forms 5077, 2.1s
+[  24.4s] type (0, 1) (5, 1) (5,) 359 terms 1 squares: patterns 331342, normal forms 16342, 12.0s
+[  25.4s] type (0, 1, 2, 3) (5, 1) (3,) 122 terms 2 squares: patterns 20571, normal forms 1682, 1.0s
+[  25.6s] type (0, 1, 7, 9) (4, 1) (4,) 126 terms 7 squares: patterns 48753, normal forms 5029, 1.9s
+[  27.1s] type (0, 1, 2, 7) (5,) (4,) 107 terms 2 squares: patterns 47870, normal forms 5491, 1.7s
+[  29.4s] type (0, 8) (5,) (5,) 328 terms 13 squares: patterns 381411, normal forms 16803, 11.2s
+[  29.4s] type (0, 1) (5, 1) (5,) 282 terms 11 squares: patterns 197980, normal forms 12233, 7.0s
+[  29.6s] type (0, 8) (5,) (5,) 324 terms 1 squares: patterns 373771, normal forms 16772, 10.5s
+[  30.3s] type (0, 1, 2, 3) (6,) (3,) 84 terms 4 squares: patterns 17832, normal forms 1987, 0.9s
+[  30.5s] type (0, 1, 2, 3) (6,) (3,) 74 terms 3 squares: patterns 15169, normal forms 1672, 0.9s
+[  31.2s] type (0, 1) (6,) (4, 1) 172 terms 2 squares: patterns 92766, normal forms 8689, 4.0s
+[  31.2s] type (0, 1, 2, 7) (5,) (4,) 66 terms 6 squares: patterns 21748, normal forms 3102, 0.9s
+[  31.7s] type (0, 1, 2, 3) (5, 1) (3,) 54 terms 2 squares: patterns 6119, normal forms 693, 0.5s
+[  32.1s] type (0, 1, 9, 10) (5,) (3,) 40 terms 2 squares: patterns 6973, normal forms 1227, 0.4s
+[  32.4s] type (0, 1) (6,) (5,) 179 terms 6 squares: patterns 191662, normal forms 14472, 6.7s
+[  32.5s] type (0, 1, 7, 8) (4, 1) (5,) 40 terms 2 squares: patterns 6656, normal forms 1174, 0.4s
+[  32.8s] type (0, 1, 2, 3) (6,) (2, 1) 40 terms 1 squares: patterns 3231, normal forms 720, 0.3s
+[  33.0s] type (0, 1, 7, 8) (4, 1) (4, 1) 32 terms 2 squares: patterns 2034, normal forms 510, 0.2s
+[  33.3s] type (0, 1, 2, 3) (6,) (3,) 30 terms 1 squares: patterns 4392, normal forms 718, 0.3s
+[  33.5s] type (0, 1, 2, 7, 8, 9) (5,) (4,) 9 terms 1 squares: patterns 1497, normal forms 222, 0.2s
+[  34.0s] type (0, 1) (6,) (2, 2, 1) 33 terms 1 squares: patterns 3541, normal forms 940, 0.5s
+[  34.1s] type (0, 1) (6,) (3, 2) 160 terms 8 squares: patterns 93857, normal forms 8490, 4.7s
+[  34.1s] type (0, 1) (3, 3) (3, 2) 80 terms 1 squares: patterns 20248, normal forms 2446, 1.7s
+[  34.1s] type (0, 1) (6,) (5,) 130 terms 11 squares: patterns 102387, normal forms 9811, 3.6s
+[  34.3s] type (0, 1, 7, 8) (3, 2) (5,) 14 terms 1 squares: patterns 1648, normal forms 460, 0.3s
+[  34.3s] type (0, 1, 7, 9, 15, 16) (4,) (4,) 6 terms 1 squares: patterns 906, normal forms 168, 0.2s
+[  34.5s] type (0, 0) (6,) (6,) 86 terms 1 squares: patterns 81934, normal forms 12523, 3.2s
+[  34.7s] RESULT chord: coordinates of (target - eps v - sum of squares): 101 nonzero before the relations, 0 after IDENTITY HOLDS
+control: multiplier j times (1+1e-6), rejected for 153 of 153 choices of j
+control: eps times (1+1e-6): nonzero coordinates 1
+control: one coefficient changed by 1 (8 random choices): nonzero coordinates [47, 143, 45, 110, 77, 70, 54, 39]
+[  52.9s] DONE
+certificates/order7_curvature.json n 7 target curv squares 59 types 13 eps 0.5600543595731786 graphs 61 relations 0
+[   3.3s] type (0, 1, 9) (4, 1) (4,) 126 terms 4 squares: patterns 19020, normal forms 2419, 1.4s
+[   3.8s] type (0, 1, 7) (5,) (5,) 67 terms 8 squares: patterns 15545, normal forms 2356, 0.5s
+[   3.9s] type (0, 1, 2) (5, 1) (3, 1) 85 terms 2 squares: patterns 5134, normal forms 909, 1.4s
+[   4.4s] type (0, 1, 7) (5,) (5,) 54 terms 3 squares: patterns 11460, normal forms 1897, 0.4s
+[   4.6s] type (0, 1, 2) (6,) (3, 1) 51 terms 3 squares: patterns 3926, normal forms 870, 0.3s
+[   4.9s] type (0, 1, 2) (6,) (4,) 48 terms 1 squares: patterns 5943, normal forms 997, 0.3s
+[   5.3s] type (0,) (6,) (4, 2) 123 terms 3 squares: patterns 42937, normal forms 3597, 1.5s
+[   5.4s] type (0, 1, 7, 9, 15) (4,) (4,) 16 terms 2 squares: patterns 1999, normal forms 580, 0.1s
+[   5.5s] type (0, 1, 2) (5, 1) (4,) 18 terms 1 squares: patterns 600, normal forms 189, 0.0s
+[   6.1s] type (0,) (6,) (5, 1) 166 terms 15 squares: patterns 64641, normal forms 4547, 3.5s
+[   6.6s] type (0,) (6,) (6,) 86 terms 6 squares: patterns 45978, normal forms 4484, 1.7s
+[   7.4s] type (0,) (4, 2) (4, 2) 211 terms 4 squares: patterns 49871, normal forms 3107, 4.9s
+[   7.6s] type (0,) (5, 1) (5, 1) 340 terms 7 squares: patterns 104638, normal forms 4618, 5.7s
+[   7.7s] RESULT curv: coordinates of (target - eps v - sum of squares): 0 nonzero before the relations, 0 after IDENTITY HOLDS
+control: multiplier j times (1+1e-6), rejected for 59 of 59 choices of j
+control: eps times (1+1e-6): nonzero coordinates 1
+control: one coefficient changed by 1 (8 random choices): nonzero coordinates [18, 22, 55, 31, 33, 35, 54, 47]
+[  13.0s] DONE
+certificates/order8_curvature.json n 8 target curv squares 160 types 50 eps 0.87865450755383 graphs 162 relations 0
+[  33.3s] type (0, 9) (6,) (5, 1) 617 terms 1 squares: patterns 578292, normal forms 17706, 30.3s
+[  40.0s] type (0, 9) (5, 1) (5, 1) 1033 terms 1 squares: patterns 767099, normal forms 17682, 37.6s
+[  42.9s] type (0, 9) (5, 1) (5, 1) 1034 terms 7 squares: patterns 767481, normal forms 17682, 40.5s
+[  47.9s] type (0, 9) (5, 1) (5, 1) 1029 terms 1 squares: patterns 764411, normal forms 17682, 45.0s
+[  52.7s] type (0, 9) (5, 1) (5, 1) 1033 terms 1 squares: patterns 766970, normal forms 17682, 49.7s
+[  56.3s] type (0, 1) (6, 1) (5, 1) 586 terms 5 squares: patterns 367411, normal forms 15405, 22.9s
+[  60.3s] type (0, 9) (6,) (5, 1) 562 terms 10 squares: patterns 467312, normal forms 15713, 20.2s
+[  61.1s] type (0, 9) (6,) (5, 1) 560 terms 1 squares: patterns 465349, normal forms 15662, 18.1s
+[  70.0s] type (0, 9) (6,) (5, 1) 560 terms 1 squares: patterns 465593, normal forms 15713, 22.0s
+[  73.6s] type (0, 1) (6, 1) (5, 1) 552 terms 1 squares: patterns 349879, normal forms 15329, 20.8s
+[  75.2s] type (0, 1) (6, 1) (5, 1) 526 terms 1 squares: patterns 330158, normal forms 14842, 14.0s
+[  75.2s] type (0, 1) (6, 1) (5, 1) 536 terms 1 squares: patterns 337227, normal forms 15087, 14.9s
+[  76.8s] type (0, 1) (6, 1) (5, 1) 544 terms 1 squares: patterns 345553, normal forms 15270, 20.5s
+[  86.2s] type (0, 9) (4, 2) (4, 2) 379 terms 4 squares: patterns 159065, normal forms 7493, 11.0s
+[  87.6s] type (0, 1) (6, 1) (6,) 361 terms 11 squares: patterns 334819, normal forms 16426, 12.3s
+[  90.4s] type (0, 1, 10, 18) (5,) (5,) 173 terms 1 squares: patterns 78267, normal forms 7769, 2.8s
+[  91.1s] type (0, 9) (6,) (6,) 385 terms 7 squares: patterns 508208, normal forms 18759, 21.0s
+[  92.8s] type (0, 1) (6, 1) (6,) 360 terms 1 squares: patterns 333173, normal forms 16424, 15.9s
+[  94.0s] type (0, 9) (6,) (6,) 383 terms 1 squares: patterns 504702, normal forms 18737, 20.3s
+[  95.7s] type (0, 1, 8, 18) (5,) (5,) 173 terms 1 squares: patterns 106326, normal forms 10098, 4.5s
+[  96.4s] type (0, 9) (6,) (4, 2) 349 terms 1 squares: patterns 234283, normal forms 10707, 10.2s
+[  98.9s] type (0, 1) (6, 1) (4, 2) 346 terms 1 squares: patterns 153020, normal forms 9208, 8.5s
+[ 103.4s] type (0, 1) (6, 1) (6,) 282 terms 9 squares: patterns 198034, normal forms 12233, 6.9s
+[ 108.0s] type (0, 9) (6,) (6,) 328 terms 9 squares: patterns 381934, normal forms 16898, 15.1s
+[ 108.2s] type (0, 1) (7,) (5, 1) 276 terms 12 squares: patterns 212740, normal forms 13973, 9.2s
+[ 108.7s] type (0, 9) (6,) (6,) 328 terms 4 squares: patterns 381126, normal forms 16361, 14.7s
+[ 110.1s] type (0, 9) (6,) (6,) 324 terms 1 squares: patterns 377734, normal forms 16330, 14.4s
+[ 111.2s] type (0, 1, 8, 10) (6,) (5,) 107 terms 8 squares: patterns 57531, normal forms 5792, 2.4s
+[ 112.3s] type (0, 1, 2, 8) (6,) (5,) 107 terms 3 squares: patterns 47870, normal forms 5491, 2.2s
+[ 112.9s] type (0, 1, 8, 10) (6,) (5,) 90 terms 1 squares: patterns 42063, normal forms 4539, 1.7s
+[ 113.4s] type (0, 1) (5, 2) (6,) 275 terms 2 squares: patterns 248328, normal forms 14071, 9.9s
+[ 114.3s] type (0, 1, 2, 3) (7,) (4,) 84 terms 1 squares: patterns 17962, normal forms 2015, 0.9s
+[ 117.6s] type (0, 1) (5, 2) (6,) 260 terms 1 squares: patterns 235506, normal forms 13983, 9.3s
+[ 118.2s] type (0, 1) (7,) (5, 1) 172 terms 8 squares: patterns 92795, normal forms 8689, 5.2s
+[ 118.3s] type (0, 1, 10, 18) (5,) (5,) 74 terms 1 squares: patterns 18114, normal forms 2744, 0.7s
+[ 119.0s] type (0, 1) (7,) (4, 2) 160 terms 3 squares: patterns 95196, normal forms 8625, 4.6s
+[ 119.1s] type (0, 1, 2, 3) (7,) (4,) 74 terms 1 squares: patterns 15169, normal forms 1672, 0.9s
+[ 119.4s] type (0, 1, 8, 9) (6,) (6,) 67 terms 1 squares: patterns 34634, normal forms 3404, 1.1s
+[ 119.8s] type (0, 1, 2, 8) (6,) (5,) 66 terms 1 squares: patterns 21748, normal forms 3102, 0.8s
+[ 120.0s] type (0, 1, 2, 3) (7,) (3, 1) 61 terms 1 squares: patterns 6559, normal forms 1220, 0.5s
+[ 120.1s] type (0, 1, 10, 11) (6,) (4,) 40 terms 2 squares: patterns 6973, normal forms 1227, 0.4s
+[ 120.4s] type (0, 1, 8, 9) (6,) (5, 1) 40 terms 1 squares: patterns 7425, normal forms 1176, 0.4s
+[ 120.6s] type (0, 1, 8, 9) (5, 1) (6,) 40 terms 1 squares: patterns 6656, normal forms 1174, 0.4s
+[ 120.7s] type (0, 1, 8, 9) (6,) (6,) 34 terms 3 squares: patterns 8019, normal forms 1313, 0.4s
+[ 120.8s] type (0, 1) (5, 2) (6,) 265 terms 2 squares: patterns 241091, normal forms 14052, 12.8s
+[ 120.9s] type (0, 1, 8, 9) (5, 1) (6,) 32 terms 2 squares: patterns 3772, normal forms 795, 0.3s
+[ 120.9s] type (0, 1) (7,) (6,) 179 terms 6 squares: patterns 192415, normal forms 14648, 8.5s
+[ 121.0s] type (0, 1, 8, 9) (5, 1) (5, 1) 32 terms 1 squares: patterns 2034, normal forms 510, 0.3s
+[ 122.9s] type (0,) (7,) (7,) 86 terms 3 squares: patterns 45978, normal forms 4484, 2.0s
+[ 123.2s] type (0, 1) (7,) (6,) 130 terms 12 squares: patterns 102387, normal forms 9811, 4.1s
+[ 123.4s] RESULT curv: coordinates of (target - eps v - sum of squares): 0 nonzero before the relations, 0 after IDENTITY HOLDS
+control: multiplier j times (1+1e-6), rejected for 160 of 160 choices of j
+control: eps times (1+1e-6): nonzero coordinates 1
+control: one coefficient changed by 1 (8 random choices): nonzero coordinates [99, 90, 70, 31, 85, 121, 79, 51]
+[ 136.1s] DONE

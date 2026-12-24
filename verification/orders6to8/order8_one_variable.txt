@@ -1,0 +1,7 @@
+$ python order8_one_variable.py
+c [Fraction(111, 12500), Fraction(1, 2500), Fraction(1, 20000)] b 299/500 h_8 <= 7.477757986973267
+R_k [1.0, 1.0, 0.9902323470418999, 0.9676085792017693, 0.9276755993971167, 0.8635126706207272, 0.76297024937976, 0.599230583271938, 0.23531539546943744] R_1 == 1: True R_0 == 1: True
+(A) polynomial bound for G - 56(...) > 0 on [-1/7,1]: True 7.798697326680899e-05 pieces 1 ; c0+c1X+c2X^2 > 0 on [-1,7]: True 0.00853
+(B) max_k R_k e^{kx/8} >= 1+b x^2 on [0,h_8]: (True, 0.20903010033444816, 6.56703979078212e-06, 990)
+controls: (A) with c0 = 9/1000: False ; with c2 doubled: False ; (B) with b*1.01: (False, 1.9422509013435938, -1.933890207975711e-08, 255) ; b*1.001: (True, 0.20882127905539277, 9.404912950213107e-07, 2846)
+float check from the definitions: min (A) 0.000e+00, min of (exp(ell)-1)/x^2 - b 6.8843e-04

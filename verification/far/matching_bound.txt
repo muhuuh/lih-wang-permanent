@@ -1,0 +1,36 @@
+$ python matching_bound.py matching_bound.json
+0.0 0.05 EXACT OK [('e>0', 'OK', 9), ('W0>=0', 'OK', 31), ('float', 'OK', 97), ('exact', 'OK', 97)] 0.9s
+0.05 0.1 EXACT OK [('e>0', 'OK', 7), ('W0>=0', 'OK', 25), ('float', 'OK', 205), ('exact', 'OK', 205)] 1.5s
+0.1 0.15 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 781), ('exact', 'OK', 781)] 8.2s
+0.15 0.175 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 19), ('float', 'OK', 1419), ('exact', 'OK', 1419)] 14.8s
+0.175 0.2 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 939), ('exact', 'OK', 939)] 9.9s
+0.2 0.225 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 3291), ('exact', 'OK', 3291)] 36.6s
+0.225 0.25 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 717), ('exact', 'OK', 717)] 7.8s
+0.25 0.275 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 347), ('exact', 'OK', 347)] 5.3s
+0.275 0.3 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 651), ('exact', 'OK', 651)] 9.9s
+0.3 0.325 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 645), ('exact', 'OK', 645)] 10.1s
+0.325 0.35 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 287), ('exact', 'OK', 287)] 4.3s
+0.35 0.375 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 355), ('exact', 'OK', 355)] 5.6s
+0.375 0.4 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 527), ('exact', 'OK', 527)] 8.4s
+0.4 0.425 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 793), ('exact', 'OK', 793)] 12.3s
+0.425 0.45 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 603), ('exact', 'OK', 603)] 9.0s
+0.45 0.475 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 633), ('exact', 'OK', 633)] 9.4s
+0.475 0.5 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 705), ('exact', 'OK', 705)] 10.6s
+0.5 0.525 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 771), ('exact', 'OK', 771)] 12.2s
+0.525 0.55 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 509), ('exact', 'OK', 509)] 7.8s
+0.55 0.575 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 3), ('float', 'OK', 523), ('exact', 'OK', 523)] 8.2s
+0.575 0.6 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 17), ('float', 'OK', 557), ('exact', 'OK', 557)] 8.7s
+0.6 0.62 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 1), ('float', 'OK', 1291), ('exact', 'OK', 1291)] 20.3s
+0.62 0.64 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 5), ('float', 'OK', 793), ('exact', 'OK', 793)] 12.2s
+0.64 0.67 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 817), ('exact', 'OK', 817)] 12.9s
+0.67 0.7 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 721), ('exact', 'OK', 721)] 11.1s
+0.7 0.73 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 7), ('float', 'OK', 675), ('exact', 'OK', 675)] 10.6s
+0.73 0.76 EXACT OK [('e>0', 'OK', 1), ('W0>=0', 'OK', 11), ('float', 'OK', 527), ('exact', 'OK', 527)] 8.9s
+0.76 0.79 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 23), ('float', 'OK', 647), ('exact', 'OK', 647)] 19.8s
+0.79 0.805 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 21), ('float', 'OK', 471), ('exact', 'OK', 471)] 16.0s
+0.805 0.82 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 27), ('float', 'OK', 531), ('exact', 'OK', 531)] 18.7s
+0.82 0.835 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 27), ('float', 'OK', 619), ('exact', 'OK', 619)] 17.7s
+0.835 0.85 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 33), ('float', 'OK', 615), ('exact', 'OK', 615)] 15.2s
+0.85 0.865 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 29), ('float', 'OK', 701), ('exact', 'OK', 701)] 16.2s
+0.865 0.88 EXACT OK [('e>0', 'OK', 3), ('W0>=0', 'OK', 29), ('float', 'OK', 639), ('exact', 'OK', 639)] 16.3s
+cover [0,22/25] gap False RESULT True (exact)
