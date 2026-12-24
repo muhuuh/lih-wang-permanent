@@ -1,0 +1,16 @@
+$ python points.py certificates/order8_curvature.json 2 180
+[  34.6s] certificates/order8_curvature.json n 8 target curv squares 160 eps 0.87865450755383 ; graphs 162 dimension <= 162 , rank at 180 points: 162
+[ 431.5s] points done 20
+[ 785.5s] points done 40
+[1245.9s] points done 60
+[1507.0s] points done 80
+[1764.6s] points done 100
+[2024.4s] points done 120
+[2334.0s] points done 140
+[2599.7s] points done 160
+[2877.6s] points done 180
+[2878.2s] RESULT curv : the identity fails at 0 of 180 points: IDENTITY HOLDS
+[2879.1s] control: multiplier j times (1+1e-6): smallest number of rejecting points over all j: 180
+[2879.1s] control: eps times (1+1e-6): rejecting points 180
+[2886.1s] control: one coefficient changed by 1 (6 random choices): rejecting points out of 10: [10, 10, 10, 10, 10, 10]
+[2886.1s] DONE
