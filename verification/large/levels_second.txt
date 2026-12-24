@@ -1,0 +1,35 @@
+$ python levels_second.py
+H from 0.204 to 0.2145  k = 4  G/H >= 0.633465  needed 0.599
+H from 0.2145 to 0.225  k = 5  G/H >= 0.638778  needed 0.599
+H from 0.225 to 0.2375  k = 5  G/H >= 0.638453  needed 0.607
+H from 0.2375 to 0.25  k = 5  G/H >= 0.638323  needed 0.607
+H from 0.25 to 0.2625  k = 5  G/H >= 0.638115  needed 0.615
+H from 0.2625 to 0.275  k = 5  G/H >= 0.637837  needed 0.615
+H from 0.275 to 0.29  k = 6  G/H >= 0.641607  needed 0.6221
+H from 0.29 to 0.305  k = 6  G/H >= 0.641308  needed 0.6221
+H from 0.305 to 0.32  k = 6  G/H >= 0.640941  needed 0.6221
+H from 0.32 to 0.34  k = 6  G/H >= 0.639995  needed 0.6221
+H from 0.34 to 0.36  k = 7  G/H >= 0.642965  needed 0.6221
+H from 0.36 to 0.385  k = 7  G/H >= 0.641827  needed 0.6221
+H from 0.385 to 0.41  k = 8  G/H >= 0.643986  needed 0.6221
+H from 0.41 to 0.44  k = 8  G/H >= 0.642717  needed 0.6221
+H from 0.44 to 0.47  k = 8  G/H >= 0.641639  needed 0.6221
+H from 0.47 to 0.505  k = 9  G/H >= 0.642852  needed 0.6221
+H from 0.505 to 0.54  k = 10  G/H >= 0.643823  needed 0.6221
+H from 0.54 to 0.58  k = 10  G/H >= 0.642227  needed 0.6221
+H from 0.58 to 0.62  k = 11  G/H >= 0.642705  needed 0.6221
+H from 0.62 to 0.665  k = 12  G/H >= 0.642636  needed 0.6221
+H from 0.665 to 0.71  k = 12  G/H >= 0.641084  needed 0.6221
+H from 0.71 to 0.76  k = 13  G/H >= 0.640770  needed 0.6221
+H from 0.76 to 0.815  k = 14  G/H >= 0.640238  needed 0.6221
+H from 0.815 to 0.87  k = 15  G/H >= 0.639644  needed 0.6221
+H from 0.87 to 0.93  k = 16  G/H >= 0.638776  needed 0.6221
+H from 0.93 to 1  k = 17  G/H >= 0.637536  needed 0.6221
+H from 1 to 1.07  k = 18  G/H >= 0.636311  needed 0.6221
+H from 1.07 to 1.145  k = 19  G/H >= 0.634922  needed 0.6221
+H from 1.145 to 1.225  k = 20  G/H >= 0.633506  needed 0.6221
+H from 1.225 to 1.31  k = 22  G/H >= 0.632438  needed 0.6221
+H from 1.31 to 1.4  k = 23  G/H >= 0.630828  needed 0.6221
+H from 1.4 to 1.455  k = 25  G/H >= 0.630495  needed 0.6221
+smallest room 0.008395
+ALL CHECKS PASSED

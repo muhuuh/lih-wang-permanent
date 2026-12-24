@@ -12,19 +12,19 @@
 | Repeat the orders 6 to 10 | [Orders 6 to 8](#the-orders-6-to-8), from 2 minutes · [order 9](#order-9), 4 minutes · [order 10](#order-10), 10 minutes |
 | Repeat the part far from J | [Far from J](#far-from-j) |
 | Repeat the part near J | [Near J](#near-j) |
-| Repeat the large orders | [Large orders](#large-orders), 30 seconds |
+| Repeat the large orders | [Large orders](#large-orders), 40 seconds |
 | Repeat the classes in between | [The classes](#the-classes-in-between), most of them in seconds |
 | See what comes next | [Still to do](#still-to-do) |
 
 ## What was checked
 
-**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The whole chain of the proof for the large orders was then read in one piece once more. In that last pass the published theorems and the large certificate files were not checked again. Their own readers had checked the files earlier. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
+**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read by two agents: one read the bound for a single step (sections 5 and 6), the other the start, the sum over all steps and the programs (sections 4 and 7 to 9). Both derived Lemma 9. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
 
 **What the programs check.** They check identities between polynomials, inequalities between numbers, and tables. The reasoning around them is written text.
 
 **What nobody has checked yet.** The proofs are not checked in Lean or another proof assistant, and no mathematician has reviewed them.
 
-**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The scalar comparisons for the large orders use intervals that are rounded outward. Three places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, the numbers that are [enough for all t](proofs/enough.md), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
+**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The scalar comparisons for the large orders use whole numbers and decimal numbers, and every step is rounded in the safe direction. Three places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, the numbers that are [enough for all t](proofs/enough.md), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
 
 ## What you need
 
@@ -143,16 +143,15 @@ Everything here is computed with whole numbers and fractions, with roots and tab
 
 ## Large orders
 
-[Part 6](part6_large_orders.md). 30 seconds. Each program must end with `ALL CHECKS PASSED`.
+[Part 6](part6_large_orders.md). 40 seconds. Each program must end with `ALL CHECKS PASSED`.
 
 ```
 cd programs/large
-python cuts.py
-python cuts_second.py
-python score_second.py
+python levels.py
+python levels_second.py
 ```
 
-`cuts.py` computes all comparisons of sections 4, 6 and 7 and the five numbers of Proposition 7 with 50 digits, every operation rounded outward. The other two programs were written from the text only and use intervals with 200 and 170 bits. The proof also uses the parts far from J and near J and the constant .6221 from the next section.
+`levels.py` computes the table of section 9 with whole numbers, and every step is rounded in the safe direction. `levels_second.py` was written from the formulas of the page only. It uses decimal numbers that are rounded up or down, and other cells. The proof also uses the parts far from J and near J and the constant .6221 from the next section.
 
 ## Which lower bound is enough
 
@@ -201,4 +200,4 @@ The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflo
 
 - A proof in Lean.
 - A review by a mathematician.
-- The orders from 11 up to 5 · 10¹¹ for general matrices.
+- The orders from 11 up to 99,999 for general matrices.

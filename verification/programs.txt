@@ -122,11 +122,9 @@ small_ball.py
 
 programs/large
 
-cuts.py
+levels.py
     ALL CHECKS PASSED
-cuts_second.py
-    ALL CHECKS PASSED
-score_second.py
+levels_second.py
     ALL CHECKS PASSED
 
 programs/enough

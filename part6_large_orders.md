@@ -1,4 +1,4 @@
-# Part 6. Every order from 5·10^11 up
+# Part 6. Every order from 100,000 up
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
@@ -7,43 +7,39 @@
 Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be doubly stochastic of order $`n`$. As in the [introduction](part0_intro.md), (LW) is the inequality
 
 ```math
-\mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\qquad\text{(LW)}
+\mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\,\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\qquad\text{(LW)}
 ```
 
-**Theorem 1.** (LW) holds for every $`n\ge5\cdot10^{11}`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
+**Theorem 1.** (LW) holds for every $`n\ge100000`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
 
-Zero entries are allowed. The proof is computer-assisted. Section 8 says which parts are computed and with which rounding. For general matrices of the orders from 11 up to $`5\cdot10^{11}`$ the inequality remains open.
+There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. For general matrices of the orders from 11 up to 99,999 the inequality remains open.
 
-**Plan.** Matrices close to $`J`$ and matrices far from $`J`$ are covered by Propositions 1 and 2. In between it is enough to prove $`\log(\mathrm{per}\,A/\mathrm{per}\,J)\ge .6221 H(A)`$, where $`H`$ is a relative entropy defined below (Proposition 3). Either a few rows or a few columns carry most of $`H`$, and then a known bound suffices (section 4). Or we use a list of lines, sorted by their share of $`H`$, and cut it at five places. Each cut gives a lower bound for the same quantity. If all five were too small, the lines of the list would carry more of $`H`$ than section 4 allows (sections 5 to 7).
+**Plan.** Matrices close to $`J`$ and matrices far from $`J`$ are covered by Propositions 1 and 2. In between it is enough to prove $`\log(\mathrm{per}\,A/\mathrm{per}\,J)\ge .6221\,H(A)`$, where $`H`$ is a relative entropy defined below (Proposition 3). The left side is at least the *score* $`G(A)`$, which is computed from the random permutation with the largest entropy whose probabilities are $`A`$.
+
+Put a few columns with the largest shares of $`H`$ first and replace all other columns by their average. For this matrix the score is at least the share of the first columns (section 4). Now undo the averaging one column after the other, in random order. The score never falls. Section 5 bounds the covariance of the unused rows, section 6 bounds the gain of one step and the part of the first columns in its errors, and section 7 averages this gain over the random order. The errors are small unless the number of the columns that are still averaged is a small part of $`n`$. So only the last steps are lost, and for $`n\ge100000`$ the sum of all gains is large enough (sections 8 and 9).
 
 ## 2. Notation
 
-$`A=(a_{ij})`$ is doubly stochastic of order $`n\ge2`$. A *line* is a row or a column. Put $`d_m=m!/m^m`$, $`d_0=1`$, so $`\mathrm{per}\,J=d_n`$, and
+$`A=(a_{ij})`$ is doubly stochastic of order $`n\ge2`$ with the columns $`a_1,\dots,a_n`$. Put $`d_m=m!/m^m`$, so $`\mathrm{per}\,J=d_n`$, and
 
 ```math
-v=\sum_{i,j}(a_{ij}-\tfrac1n)^2=\sum a_{ij}^2-1,\qquad h(x)=x+(1-x)\log(1-x)=\sum_{k\ge2}\frac{x^k}{k(k-1)}\quad(0\le x\le1),
+v=\sum_{i,j}(a_{ij}-\tfrac1n)^2,\qquad h(x)=x+(1-x)\log(1-x)=\sum_{m\ge2}\frac{x^m}{m(m-1)}\quad(0\le x\le1),
 ```
 
 ```math
 \beta_n(x)=h(x)-h(\tfrac1n)-h'(\tfrac1n)(x-\tfrac1n),\qquad H(A)=\sum_{i,j}h(a_{ij})-n^2h(\tfrac1n).
 ```
 
-Conventions: $`0\log0=0`$, $`h(1)=1`$. Since $`h''(x)=1/(1-x)\ge1`$,
+Conventions: $`0\log0=0`$, $`h(1)=1`$. All column sums are 1, so the linear terms cancel and
 
 ```math
-\beta_n(x)\ge\tfrac12(x-\tfrac1n)^2 .\qquad\text{(2.1)}
+H(A)=\sum_jH_j,\qquad H_j=\sum_i\beta_n(a_{ij})\ge0 .\qquad\text{(2.1)}
 ```
 
-All line sums of $`A`$ are 1, so the linear terms cancel and
+For a column $`j`$ let $`b_j=a_j-\frac1n\mathbf 1`$ and $`v_j=\|b_j\|^2=\|a_j\|^2-\frac1n`$, where $`\mathbf 1`$ is the vector of ones and $`\|\cdot\|`$ the Euclidean norm. Then $`\sum_jv_j=v`$. Since $`h''(x)=\frac1{1-x}\ge1`$,
 
 ```math
-H(A)=\sum_{i,j}\beta_n(a_{ij})=\sum_{\text{rows}}H_i=\sum_{\text{columns}}H_j,\qquad H(A)\ge v/2,\qquad\text{(2.2)}
-```
-
-where $`H_i\ge0`$ is the sum of $`\beta_n`$ over the line $`i`$. For one line, (2.1) gives
-
-```math
-\sum_{\text{line }i}a^2\le 2H_i+\tfrac1n.\qquad\text{(2.3)}
+v_j\le2H_j,\qquad v\le2H(A).\qquad\text{(2.2)}
 ```
 
 **The score.** For a random permutation $`\sigma`$ with $`\Pr(\sigma(i)=j)=a_{ij}`$ for all $`i,j`$ we say that its law has marginals $`A`$. Let $`\mathcal H`$ denote Shannon entropy and
@@ -52,409 +48,333 @@ where $`H_i\ge0`$ is the sum of $`\beta_n`$ over the line $`i`$. For one line, (
 G(A)=\max_{\text{laws with marginals }A}\mathcal H(\sigma)+\sum a_{ij}\log a_{ij}-\log d_n .
 ```
 
-We write $`P(A)=\mathrm{per}\,A/d_n`$.
+We write $`P(A)=\mathrm{per}\,A/d_n`$. For a vector $`x`$ let $`D_x`$ be the diagonal matrix with the entries of $`x`$. For a symmetric matrix $`M`$ write $`M[x]=x^\top Mx`$, and $`M\preceq M'`$ if $`M'-M`$ is positive semidefinite.
 
 ## 3. The inputs
 
-Each proposition is stated with all its hypotheses. Proofs are in the files listed in section 9. Zero entries are allowed in all of them.
+**Proposition 1 (near $`J`$).** Let $`n\ge1000`$ and $`v\le .408`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Part 5](part5_near_J.md)
 
-**Proposition 1 (near $`J`$).** Let $`n\ge1000`$ and $`v\le .408`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [F1]
-
-*Method.* Write $`\mathrm{per}(J+t(A-J))/d_n=1+\sum_{k\ge2}\gamma_kt^k`$. The orders $`2\le k\le8`$ contribute at least $`.242455 v`$ to the difference of the two sides of (LW), divided by $`t d_n`$, uniformly in $`t`$. This is a sum-of-squares certificate for all $`n\ge40`$ and $`v\le.7`$. The orders $`k\ge9`$ contribute at most $`.241727 v`$ in absolute value for $`v\le.408`$, by Banach's theorem on symmetric multilinear forms and the permanent inequality of Carlen, Lieb and Loss.
-
-**Proposition 2 (far from $`J`$).** Let $`n\ge1000`$ and $`H(A)\ge1.4532`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [F2]
+**Proposition 2 (far from $`J`$).** Let $`n\ge1000`$ and $`H(A)\ge1.4532`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Part 4](part4_far_from_J.md)
 
 **Proposition 3 (sufficient lower bounds).** Let $`n\ge1000`$ and let one of the following hold:
 
-* $`v\le.45`$ and $`\log P(A)\ge.599 H(A)`$;
-* $`v\le.50`$ and $`\log P(A)\ge.607 H(A)`$;
-* $`v\le.55`$ and $`\log P(A)\ge.615 H(A)`$;
-* $`.2\le H(A)\le1.71`$ and $`\log P(A)\ge.6221 H(A)`$.
+* $`v\le.45`$ and $`\log P(A)\ge.599\,H(A)`$;
+* $`v\le.50`$ and $`\log P(A)\ge.607\,H(A)`$;
+* $`v\le.55`$ and $`\log P(A)\ge.615\,H(A)`$;
+* $`.2\le H(A)\le1.71`$ and $`\log P(A)\ge.6221\,H(A)`$.
 
-Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [F3]
+Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Which lower bound is enough](proofs/enough.md)
 
-**Proposition 4 (few lines).** Let $`0\le k\le n-1`$ and let $`S`$ be a set of $`k`$ rows or a set of $`k`$ columns. Then
+**Proposition 4 (score).** $`G(A)\le\log P(A)`$. [The entropy score](proofs/score.md)
+
+**Reduction.** If $`v\le.408`$, Proposition 1 applies. If $`v\gt.408`$, then $`H(A)\gt.204`$ by (2.2). If $`H(A)\ge1.4532`$, Proposition 2 applies. So let
 
 ```math
-\log P(A)\ge\sum_{i\in S}H_i-\frac{k^2}{4n(n-k)} .
+.204\lt H(A)\lt1.455 .\qquad\text{(3.1)}
 ```
 
-[F4] This is a form of the multicolumn bound $`\mathrm{per}\,A\ge d_{n-k}\prod_{i}\prod_{j\in S}(1-a_{ij})^{1-a_{ij}}`$, which rests on Gurvits' capacity bound and on the square Bethe bound of Schrijver and Gurvits. It is known in substance (Gurvits, Lelarge, Davis).
+We may assume that all entries of $`A`$ are positive. Indeed $`A_\varepsilon=(1-\varepsilon)A+\varepsilon J`$ is positive and satisfies (3.1) for small $`\varepsilon\gt0`$, because $`H`$ is continuous. If (LW) holds for all these $`A_\varepsilon`$, it holds for $`A`$ by letting $`\varepsilon\to0`$. We write $`H=H(A)`$.
 
-**Proposition 5 (score and averaging).** (a) $`G(A)\le\log P(A)`$. (b) Let $`\bar A`$ arise from $`A`$ by replacing a set of columns by their average, or a set of rows by their average. Then $`G(A)\ge G(\bar A)`$. [F5]
+## 4. The first columns
 
-**Proposition 6 (partial matchings).** Let $`x=(x_{ij})\ge0`$ have row sums $`1-r_i\le1`$ and column sums $`1-c_j\le1`$. Among the laws of random partial matchings $`\omega`$ with $`\Pr((i,j)\in\omega)=x_{ij}`$, contained in the support of $`x`$, let $`\nu`$ have the largest entropy. Then
+Let $`1\le k\lt n`$, and let $`S`$ be a set of $`k`$ columns with the largest $`H_j`$. They are called *first*. Put $`N=n-k`$ and let $`bH=\sum_{j\in S}H_j`$, $`q=1-b`$. For a set $`F`$ of columns let $`A^F`$ arise from $`A`$ by replacing every column in $`F`$ by the average of the columns in $`F`$.
+
+**Lemma 5.** Let $`F`$ consist of the $`N`$ columns that are not first. Then
 
 ```math
-\mathcal H(\nu)+\sum x_{ij}\log x_{ij}\ \ge\ \sum(1-x_{ij})\log(1-x_{ij})-\sum r_i\log r_i-\sum c_j\log c_j .
+G(A^F)\ge bH-\frac{k^2}{4nN}.\qquad\text{(4.1)}
 ```
 
-[F6]
-
-**Proposition 7 (matrices with small entries).** Let $`D`$ be doubly stochastic of order $`N'\ge10^6`$ with all entries at most $`1/d`$ and $`\sum D_{ij}^2\le10`$. Then $`G(D)\ge b H(D)`$ for each of the pairs
-
-| $`d`$ | 810 | 9800 | 28000 | 36000 | 25000 |
-|---|---|---|---|---|---|
-| $`b`$ | .9054 | .9833 | .9914 | .9926 | .9907 |
-
-[F7]
-
-*Where the numbers come from.* Put $`N=10^6`$. For $`0 \lt p \lt 1`$ and an integer $`4\le r\le d-2`$ with $`\hat q=(r+1)/d \lt p`$ let $`\rho=r/d`$, $`\beta=1/r`$,
+*Proof.* Let $`r_i`$ be the mass of row $`i`$ outside $`S`$, and let $`\nu`$ be the law of largest entropy among the injections of $`S`$ into the rows with the marginals $`a_{ij}`$, $`j\in S`$. By step 1 on the page of the [entropy score](proofs/score.md)
 
 ```math
-g=\frac{2(1-\rho)\beta}{\sqrt{\rho(1-7\beta/2)}},\quad \lambda=\Big(\sqrt{1+g^2/4}-g/2\Big)^2,\quad c=\Big(\frac1{\lambda(1-2\beta/3)}+\frac{(1+\beta)^2}d\Big)^{-1},
+G(A^F)=\mathcal H(\nu)+\sum_i\sum_{j\in S}a_{ij}\log a_{ij}+\sum_ir_i\log r_i+\log d_N-\log d_n .
 ```
 
+Add $`N`$ columns of zeros, so that the row deficits $`r_i`$ and the column deficits, 0 in $`S`$ and 1 in the added columns, have the same sum $`N`$. The [theorem on random partial matchings](proofs/matching.md) then bounds the first two terms from below by $`\sum_{i}\sum_{j\in S}(1-a_{ij})\log(1-a_{ij})-\sum_ir_i\log r_i`$. So $`G(A^F)`$ is at least $`\log d_N-\log d_n+\sum_i\sum_{j\in S}(1-a_{ij})\log(1-a_{ij})`$. By the computation in the proof of Proposition 2 on the page [a few rows or columns](proofs/few_lines.md) this number is at least $`\sum_{j\in S}H_j-\frac{k^2}{4nN}`$. $`\square`$
+
+**The other columns.** Put
+
 ```math
-\tau=d\Big(\hat q\log\frac{\hat q}p+(1-\hat q)\log\frac{1-\hat q}{1-p}\Big),\qquad \epsilon'=\frac{20p}{(p-\hat q)^2} \tau e^{-\tau}\quad(\tau\ge1).
+a=\sqrt{\frac{2bH}k},\qquad u=\frac{na}{n-1},\qquad \kappa(a)=\frac n{n-1}\Big(1+\frac u3+\frac{u^2}6+\frac{u^3}2\Big),\qquad v_{\ast}=\sum_{j\notin S}v_j ,
 ```
 
-Let $`\psi(p)`$ be the largest value of $`c \frac{Np}{1+Np}(1-2\epsilon')`$ over the integers $`r`$ as above with $`\tau\ge1`$, or 0 if there is none or the value is negative, and $`I=\int_0^1\sup_{p'\le p}\psi(p') dp`$. Then $`G(D)\ge(1-\frac1d)\frac{NI-1}{N-1}H(D)`$.
-
-## 4. Reduction to a middle range, and the stopping test
-
-From here on $`n\ge n_{\ast}:=5\cdot10^{11}`$.
-
-**Reduction.** If $`v\le.408`$, Proposition 1 applies. If $`v \gt .408`$, then $`H(A) \gt .204`$ by (2.2). If $`H(A)\ge1.455`$, Proposition 2 applies. So let
+and assume $`u\lt1`$. Every column $`j\notin S`$ has $`H_j\le bH/k`$, so by (2.2) $`v_j\le a^2`$ and all its entries differ from $`\frac1n`$ by at most $`a`$. Also $`v_{\ast}\le2qH`$ and $`\sum_{j\in S}v_j\le2bH`$. In the other direction
 
 ```math
-.204 \lt H(A) \lt 1.455 .\qquad\text{(4.1)}
+v_{\ast}\ge\frac{2qH}{\kappa(a)}.\qquad\text{(4.2)}
 ```
 
-We may assume that all entries of $`A`$ are positive. Indeed $`A_\varepsilon=(1-\varepsilon)A+\varepsilon J`$ is positive and satisfies (4.1) for small $`\varepsilon \gt 0`$, because $`H`$ is continuous. If (LW) holds for all these $`A_\varepsilon`$, it holds for $`A`$ by letting $`\varepsilon\to0`$.
-
-We write $`H=H(A)`$. By (2.2), $`\sum a_{ij}^2=1+v\le1+2H \lt 4`$.
-
-**Lemma 8 (stopping test).** Let $`A`$ satisfy (4.1), and suppose that at most $`.0625 nH`$ lines of one side (all rows, or all columns) carry together at least $`\rho H`$, where $`\rho=.592`$. Then (LW) holds for $`A`$.
-
-*Proof.* Choose $`x`$ and the needed coefficient $`\kappa`$ from this table.
-
-| $`H`$ | $`x`$ | $`\kappa`$ | smallest value of (4.2) at the ends, $`n=n_{\ast}`$ |
-|---|---|---|---|
-| .204 to .225 | .060 | .599 | .60648 |
-| .225 to .25 | .064 | .607 | .60736 |
-| .25 to .275 | .100 | .615 | .61531 |
-| .275 to 1.455 | .182 | .6221 | .62219 |
-
-Let $`k_0\le.0625nH`$ be the number of the given lines, $`s_0\ge\rho`$ their share of $`H`$, and $`k=\lfloor xn\rfloor`$. In every range $`.0625H \lt x-1/n`$, so $`k_0\le k`$. Add the $`k-k_0`$ lines of the same side with the largest $`H_i`$ among the others. The $`k`$ lines carry at least the share
+*Proof of (4.2).* Let $`|\eta|\le a`$. By Taylor's formula $`\beta_n(\frac1n+\eta)=\eta^2\int_0^1\frac{1-x}{1-\frac1n-x\eta}\,dx`$, and $`1-\frac1n-x\eta\ge\frac{n-1}n(1-ux)`$. Hence
 
 ```math
-s_0+(1-s_0)\frac{k-k_0}{n-k_0}\ \ge\ \rho+(1-\rho)\big(x-\tfrac1n-.0625H\big).
+\beta_n(\tfrac1n+\eta)\le\eta^2\,\frac n{n-1}\sum_{m\ge0}\frac{u^m}{(m+1)(m+2)}\le\frac{\eta^2}2\,\frac n{n-1}\Big(1+\frac u3+\frac{u^2}6+\frac{u^3}2\Big),
 ```
 
-Since $`k\le xn`$, the loss in Proposition 4 is at most $`x^2/(4(1-x))`$. Hence
+because $`\sum_{m\ge3}\frac1{(m+1)(m+2)}=\frac14`$. Sum over all entries of the columns outside $`S`$. $`\square`$
+
+## 5. The unused rows
+
+**Setting.** Let $`A`$ be positive. Fix a nonempty set $`T`$ of columns. The other columns form $`F`$, with $`l=|F|\ge1`$. Let $`z=\sum_{j\in F}a_j`$, so $`0\lt z_i\lt1`$ and $`\sum_iz_i=l`$. Take the random injection of $`T`$ into the rows with the marginals $`a_{ij}`$, $`j\in T`$, and the largest entropy. Let $`X_i`$ be 1 if row $`i`$ is not used, and 0 otherwise. Then $`EX=z`$. Put
 
 ```math
-\frac{\log P(A)}H\ \ge\ \rho+(1-\rho)\big(x-\tfrac1n-.0625H\big)-\frac{x^2}{4(1-x)H}.\qquad\text{(4.2)}
+C=D_z-\mathrm{Cov}(X).
 ```
 
-The right side is concave in $`H`$ and increases with $`n`$, so it suffices to check the ends of each range at $`n=n_{\ast}`$. The table shows that it exceeds $`\kappa`$. By $`v\le2H`$ we have $`v\le.45,.50,.55`$ in the first three ranges. Proposition 3 gives (LW). $`\square`$
-
-## 5. Splitting off lines and single cells
-
-Let $`A`$ be positive and doubly stochastic with $`\sum a_{ij}^2\le4`$.
-
-**Setting.** Divide the rows into three sets $`R,I,U`$ and the columns into $`C,I',V`$. The lines in $`R\cup C`$ are called *first*, those in $`I\cup I'`$ *visible*, those in $`U\cup V`$ *reserve*. Let $`Q\subset I\times I'`$ be any set of cells, $`W=(I\times I')\setminus Q`$, and let $`E`$ consist of $`Q`$ and of all cells in a first line. (In front of a random variable $`E`$ denotes the expectation.) Put
+The law has product weights. For $`j\in T`$ delete the column $`j`$ from these weights. This gives a law of injections of $`T\setminus j`$ with $`l+1`$ unused rows. Let $`s^j`$ be the vector of the probabilities that a row is unused in it, and $`C_j=D_{s^j}-\mathrm{Cov}`$ the matrix built in the same way. Let $`t^j`$ be proportional to the deleted weights, with $`\sum_is^j_it^j_i=1`$. Put
 
 ```math
-K=|R|+|C|,\qquad m=|Q|,\qquad s=\sum_Qa_{ij},\qquad N_0=n-K-m .
+h_j=s^j-z,\qquad\Delta_j=C_j-C,\qquad w_j=C_j[t^j],\qquad M_j=D_{a_j}-a_ja_j^\top .
 ```
 
-Replace the columns in $`V`$ by their average and then the rows in $`U`$ by their average, and call the result $`B=(b_{ij})`$. It agrees with $`A`$ on all cells without a reserve line. For a line $`i`$ that is not first let $`u_i`$ be the mass of $`B`$ on the cells of $`E`$ in this line. Write $`r_i=1-u_i`$ for rows and $`c_j=1-u_j`$ for columns. A first line of the other side contributes at most 1 to $`\sum u_i`$, and a cell of $`Q`$ counts twice, so
+The following facts are proved in sections 1 to 3 of the page [a common lower bound for the backward steps](proofs/common_curvature.md), in the parts that need no condition on the entries.
+
+1. $`a_{ij}=s^j_it^j_i`$, $`h_j=C_jt^j\ge0`$ and $`\sum_ih_{ij}=1`$.
+2. $`C`$ and $`C_j`$ are positive semidefinite with nonnegative entries. Their row sums are $`C\mathbf 1=z`$ and $`C_j\mathbf 1=s^j`$. The diagonal entries of $`C_j`$ are $`(s^j_i)^2`$.
+3. For every $`j\in T`$ there is a symmetric trilinear form $`\mathcal B_j(x,y,y')`$ with $`\mathcal B_j(\mathbf 1,y,y')=y^\top C_jy'`$, with $`0\le \mathcal B_j(x,y,y)\le\beta\,C_j[y]`$ for $`0\le x\le\beta\mathbf 1`$, and with
 
 ```math
-\sum_{\text{not first}}u_i\le K+2s .\qquad\text{(5.1)}
+\Delta_j[y]=2\mathcal B_j(t^j,y,y)-(h_j^\top y)^2\ \ge\ \mathcal B_j(t^j,y,y)\ \ge\ 0 .\qquad\text{(5.1)}
 ```
 
-Put $`f_i=\sum_{j\in V}b_{ij}`$ $`(i\in I)`$, $`g_j=\sum_{i\in U}b_{ij}`$ $`(j\in I')`$ and $`L=\sum_{U\times V}b_{ij}=\sum_{U\times V}a_{ij}`$.
+4. $`\displaystyle D_z=C+\sum_{j\in T}M_jD_{s^j}^{-1}C_j .`$
 
-**Hypotheses.** There are $`0 \lt \delta \lt q \lt 1`$, $`M \gt 0`$ and $`0\le b\le1`$ such that
+In fact $`\mathcal B_j(x,y,y')`$ is half the third derivative of the logarithm of the generating polynomial of the unused rows at $`\mathbf 1`$, in the directions $`x,y,y'`$.
 
-1. $`u_i\le\delta`$ on all visible lines;
-2. $`f_i\ge q r_i`$ for $`i\in I`$ and $`g_j\ge q c_j`$ for $`j\in I'`$;
-3. $`a_{ij}\le M`$ on $`W`$;
-4. $`L \gt 0`$, $`L\ge K+m+s`$, $`|U| \gt K`$, $`|V| \gt K`$ and $`N_0\ge2`$;
-5. $`G(D)\ge b H(D)`$ for every doubly stochastic $`D`$ of an order between $`N_0`$ and $`n`$ whose entries are at most $`\max\lbrace \frac M{(1-\delta)^2},\frac1{|U|-K},\frac1{|V|-K}\rbrace`$ and whose sum of squares is at most $`\frac4{(1-\delta)^4}+3`$.
-
-Put
+**Lemma 6.** Let $`x\in\mathbb R^n`$ with $`|x_i|\le L`$ for all $`i`$, and let all $`x_i`$ lie in an interval of length $`2L'`$. Then
 
 ```math
-\ell=\frac{q-\delta}{1-\delta},\qquad B_{\ast}=\frac{q-\ell+\ell\log(\ell/q)}{(q-\ell)^2(1-\delta)^3},\qquad H_{\rm keep}=\sum_{(i,j): i\notin U,\ j\notin V}\beta_n(a_{ij}).
+C[x]\ \ge\ \sum_iz_i^2x_i^2-8LL'\sum_{j\in T}w_j .\qquad\text{(5.2)}
 ```
 
-**Proposition 9.** Under these hypotheses
+*Proof.* Put $`y=D_z^{-1}Cx`$, $`\zeta=D_zx`$ and $`R=\sum_{j\in T}a_ja_j^\top`$. Insert $`C_j=C+\Delta_j`$, $`Cx=D_zy`$ and $`D_z=D_{s^j}-D_{h_j}`$ into fact 4 applied to $`x`$. Since $`D_z+\sum_jD_{a_j}`$ is the identity matrix $`I`$, this gives
 
 ```math
-G(A)\ \ge\ b H_{\rm keep}+(1-b)\sum_Eh(b_{ij})-B_{\ast}T-\frac{K+2s}{2L}-\frac{K+s}{2N_0}-\frac1{6(N_0-1)},\qquad\text{(5.2)}
+\zeta=(I-R)y+e,\qquad e=\sum_{j\in T}M_jD_{s^j}^{-1}\big(\Delta_jx-D_{h_j}y\big).\qquad\text{(5.3)}
 ```
 
+*The error e.* If a constant is added to $`x`$, the same constant is added to $`y`$, and $`e`$ does not change because $`\Delta_j\mathbf 1=s^j-z=h_j`$. So for the estimate of $`e`$ we may assume $`|x_i|\le L'`$. Then $`|y_i|\le L'`$, because $`C`$ has nonnegative entries and row sums $`z_i`$. For a vector $`g`$ the entries of $`M_jD_{s^j}^{-1}g`$ are $`t^j_ig_i-a_{ij}\sum_mt^j_mg_m`$, and $`\sum_ia_{ij}=1`$. So the sum of their absolute values is at most $`2\sum_it^j_i|g_i|`$. Here
+
 ```math
-T=\sum_Wa_{ij}^2(u_i+u_j)\ \le\ 2\sum_{\text{visible}}u_iH_i+\frac{K+2s}n .\qquad\text{(5.3)}
+\sum_it^j_ih_{ij}|y_i|\le L'w_j,\qquad\sum_it^j_i|(\Delta_jx)_i|=r^\top\Delta_jx ,
 ```
 
-The bound (5.3) follows from (2.3), used on whole lines, and (5.1). The proof of (5.2) has seven steps. By Proposition 5(b), used for columns and then for rows, $`G(A)\ge G(B)`$, so we bound $`G(B)`$.
-
-**Step 1: a random matching on $`E`$.** Let $`\nu`$ be the law of largest entropy among the laws of random matchings $`\omega\subset E`$ with $`\Pr(e\in\omega)=b_e`$ for $`e\in E`$. Such laws exist by Birkhoff's theorem for matrices with line sums at most 1. A first line has all its mass on $`E`$, so $`\omega`$ covers every first line. Let $`\Omega`$ be the set of all matchings in $`E`$ which cover all first lines.
-
-We claim that $`\nu`$ gives positive weight to every $`\omega\in\Omega`$ and has the form $`\nu(\omega)=\text{const}\cdot\prod_{e\in\omega}w_e`$ with $`w_e \gt 0`$. A line that is not first has mass less than 1 on $`E`$: for visible lines $`f_i\ge qr_i \gt 0`$ or $`g_j\ge qc_j \gt 0`$, and reserve lines have positive mass on $`U\times V`$ because $`A \gt 0`$. Let $`y`$ be the vector of edge probabilities of the uniform law on $`\Omega`$. For small $`\varepsilon \gt 0`$ the vector $`(b_E-\varepsilon y)/(1-\varepsilon)`$ is nonnegative, has sum 1 on the first lines and at most 1 on the others. So it is a mixture of matchings, all of them in $`\Omega`$. Hence some law with full support on $`\Omega`$ has the marginals $`b_E`$. Entropy has infinite slope at the boundary, so the maximizer has full support, and the Lagrange equations give the product form. The maximizer is unique by strict concavity.
-
-Let $`X_i=1`$ if the row $`i\notin R`$ is not used by $`\omega`$, and $`X_i=0`$ otherwise. Define $`Y_j`$ in the same way for the columns $`j\notin C`$. Then $`EX_i=r_i`$ and $`EY_j=c_j`$.
-
-**Step 2: signs of the covariances.** Take two independent copies $`\omega,\omega'`$ and colour their edges with two colours. The union consists of double edges, cycles and paths. First lines are covered in both copies, so all ends of paths are lines that are not first. Exchanging the two colours on one component keeps both matchings in $`\Omega`$ and keeps the product of the weights. So, given the union without colours, the colourings of the components are independent fair coins. A line that is not first has different indicators in the two copies exactly if it is an end of a path. In twice the covariance of two indicators, $`E(\chi_x-\chi_x')(\chi_y-\chi_y')`$, ends of different paths contribute 0. The two ends of one path have opposite signs if they lie on the same side (even number of edges), and equal signs if they lie on opposite sides (odd number). Hence
+where $`r`$ is the vector $`t^j`$ with suitable signs. From fact 3 with $`x+L'\mathbf 1`$ in place of $`x`$ we get $`|\mathcal B_j(x,y',y')|\le L'C_j[y']`$ for all $`y'`$. By Cauchy's inequality and the symmetry of $`\mathcal B_j`$
 
 ```math
-\mathrm{Cov}(X_i,X_{i'})\le0,\qquad\mathrm{Cov}(Y_j,Y_{j'})\le0,\qquad w_{ij}:=E[X_iY_j]\ge r_ic_j .\qquad\text{(5.4)}
+|\mathcal B_j(t^j,r,x)|=|\mathcal B_j(x,r,t^j)|\le L'\sqrt{C_j[r]\,C_j[t^j]}\le L'w_j ,
 ```
 
-**Step 3: completing the matching.** Put $`p_{ij}=a_{ij}/w_{ij}`$ on $`W`$ and $`p_{ij}=0`$ on $`Q`$. For $`i\in I`$ and $`j\in I'`$ let
+because $`C_j`$ has nonnegative entries and so $`C_j[r]\le C_j[t^j]`$. Further $`|h_j^\top r|\le h_j^\top t^j=w_j`$ and $`|h_j^\top x|\le L'`$. By (5.1) $`|r^\top\Delta_jx|\le3L'w_j`$. Altogether $`\sum_i|e_i|\le8L'\sum_{j\in T}w_j`$.
+
+*The main term.* Now let $`x`$ be the given vector again. By (5.3)
 
 ```math
-R_i=1-\sum_{j\in I'}Y_jp_{ij},\qquad C_j=1-\sum_{i\in I}X_ip_{ij}.
+C[x]-\|\zeta\|^2=\zeta^\top(y-\zeta)=\zeta^\top(Ry-e)=y^\top(R-R^2)y+e^\top(Ry-\zeta).
 ```
 
-The mass of row $`i`$ on $`W`$ is $`r_i-f_i`$. By (5.4) and hypotheses 1 and 2, $`\sum_jp_{ij}\le\frac{r_i-f_i}{r_i(1-\delta)}\le\frac{1-q}{1-\delta}`$. The same holds for columns. So
+The matrix $`R`$ is positive semidefinite, has nonnegative entries and the row sums $`1-z_i`$. So $`0\preceq R\preceq I`$, and the first term is nonnegative. Also $`|(Ry)_i-\zeta_i|\le(1-z_i)L+z_iL=L`$. This proves (5.2). $`\square`$
+
+## 6. One step
+
+Keep the setting of section 5 and let $`j\in T`$. We compare $`A^F`$ with $`A^{F\cup j}`$. Put $`p=\frac ln`$, $`\sigma=\|z-p\mathbf 1\|^2`$, $`W=\sum_{m\in T}w_m`$ and $`Q_j=w_j-\frac1{l+1}`$.
+
+**Lemma 7.** $`0\le Q_j\lt1`$ and $`w_j\le1`$, and the gain $`g_j=G(A^F)-G(A^{F\cup j})`$ satisfies
 
 ```math
-\ell\le R_i\le1,\qquad\ell\le C_j\le1\qquad\text{for all 0/1 values of the }X_i,Y_j .\qquad\text{(5.5)}
+g_j\ge.3\,Q_j,\qquad g_j\ge\tfrac12\lambda(a)\min(Q_j,v_j)\quad\text{if }v_j\le a^2\lt1,\qquad\lambda(a)=1-\frac{2a}3+\frac{a^2}2-\frac{2a^3}5 .\qquad\text{(6.1)}
 ```
 
-Let $`x=\sum_UX_i`$, $`y=\sum_VY_j`$ and
+*Proof.* By the page on the [backward step](proofs/reverse_step.md), in its second use, there are numbers $`\lambda_1,\dots,\lambda_{l+1}\ge0`$ with sum 1 such that $`\sum_m\lambda_m^2=w_j`$ and, with $`y_m=\lambda_m-\frac1{l+1}`$,
 
 ```math
-Z=y-\sum_{i\in I}X_i+\sum_WX_iY_jp_{ij}=y-\sum_IX_iR_i=x-\sum_{I'}Y_jC_j .
+g_j\ \ge\ -\sum_m\log(1+y_m)=\sum_m\big(y_m-\log(1+y_m)\big),\qquad\sum_my_m=0,\qquad\sum_my_m^2=Q_j .
 ```
 
-The last equality holds since equally many rows and columns that are not first are unused. The mean is $`EZ=\sum_Vc_j-\sum_Ir_i+\sum_Wa_{ij}=L`$, because $`\sum_Vc_j=\sum_If_i+L`$ and $`\sum_Ir_i=\sum_Wa_{ij}+\sum_If_i`$.
+Put $`\Lambda(y)=\frac{y-\log(1+y)}{y^2}=\int_0^1\frac x{1+xy}\,dx`$. This function decreases, and $`y_m\le\sqrt{Q_j}`$. So $`g_j\ge \Lambda(\sqrt{Q_j})\,Q_j`$. As $`\Lambda(1)=1-\log2\gt.3`$, the first bound follows. The function $`y^2\Lambda(y)=y-\log(1+y)`$ increases for $`y\ge0`$. So $`Q_j`$ may be replaced by the smaller number $`Q=\min(Q_j,v_j)\le a^2`$, and $`g_j\ge \Lambda(a)\,Q`$. The series $`2\Lambda(a)=1-\frac{2a}3+\frac{2a^2}4-\frac{2a^3}5+\cdots`$ is alternating with decreasing terms, so $`2\Lambda(a)\ge\lambda(a)`$. $`\square`$
 
-View $`Z`$ as a function on all 0/1 vectors $`(X,Y)`$. Raising one $`X_i`$ from 0 to 1 changes $`Z`$ by a number in $`[-1,0]`$, namely $`-R_i`$ or 0. Raising one $`Y_j`$ changes it by a number in $`[0,1]`$, namely $`1-C_j`$ or 1. At $`X=Y=1`$,
+**Lemma 8.** For every real $`B\ge2`$ we have $`Q_j\ge v_j-\mathcal E_j(w_j,W)`$ with
 
 ```math
-Z(1,1)=|V|-|I|+\sum_Wp_{ij}\ \ge\ L-\sum_Iu_i\ \ge\ L-(|C|+s),
+\begin{aligned}
+\mathcal E_j(w,W)={}&\frac{2(1-p)}l\Big[w+\frac n{4(B-1)}\Big\|b_j-\frac Bl(z-p\mathbf 1)\Big\|^2\Big]+\frac2l\sqrt{\sigma\Big(v_j+\frac1n\Big)}\\
+&+\frac{2B}l\,w+\frac{4B(B-1)}{l^2}\,W .
+\end{aligned}\qquad\text{(6.2)}
 ```
 
-since $`p_{ij}\ge a_{ij}`$ and $`L\le|V|-|I|+\sum_Iu_i+\sum_Wa_{ij}`$. In an outcome $`\omega`$ at most $`|R|+m`$ columns that are not first are used, each lowers $`Z`$ by at most 1, and used rows do not lower $`Z`$. Hence $`Z\ge L-(K+m+s)\ge0`$ for every outcome. Also $`Z\le\min(x,y)`$ by (5.5). Cells of $`Q`$ use no reserve line, so $`x\ge|U|-|C| \gt 0`$ and $`y\ge|V|-|R| \gt 0`$.
+*Proof.* Write $`t=t^j`$, $`s=s^j`$, $`h=h_j`$ and cut off large entries: $`x_i=\min(t_i,\frac Bl)`$.
 
-On the unused rows and columns define the matrix $`D`$ with the entries
+*Step 1.* The entries of $`C_j`$ are nonnegative and its diagonal entries are $`s_i^2`$. We replace $`t`$ by $`x`$ only outside the diagonal. As $`s_it_i=a_{ij}`$ and $`C_j\succeq C`$,
 
 ```math
-D_{ij}=p_{ij}\ (I\times I'),\qquad \frac{R_i}y\ (I\times V),\qquad\frac{C_j}x\ (U\times I'),\qquad\frac Z{xy}\ (U\times V).
+w_j=C_j[t]\ \ge\ \|a_j\|^2+C_j[x]-\sum_is_i^2x_i^2\ \ge\ \|a_j\|^2+C[x]-\sum_is_i^2x_i^2 .
 ```
 
-It is nonnegative and all its line sums are 1. For instance a row in $`U`$ has the sum $`\frac{x-Z}x+\frac Zx`$. Its entries respect the cap in hypothesis 5, since $`p_{ij}\le M/(1-\delta)^2`$ and $`Z\le\min(x,y)`$. Its sum of squares is at most $`4/(1-\delta)^4+3`$: each of the last three rectangles contributes at most 1, for instance $`\sum_IX_iR_i^2/y\le(y-Z)/y`$. Its order is $`N=n-|\omega|\in[N_0,n]`$.
-
-**Step 4: the marginals.** We show $`E[D_{ij};\ i,j\text{ unused}]=b_{ij}`$ for all cells outside $`E`$. On $`W`$ this is the definition of $`p_{ij}`$. The law $`\nu`$ is unique and $`B`$, $`E`$ do not change under permutations of $`U`$ or of $`V`$, so $`\nu`$ is invariant under them. For $`i\in I`$ the $`|V|`$ means on $`\lbrace i\rbrace \times V`$ are therefore equal, with the sum $`E[X_iR_i]=r_i-\sum_{j:(i,j)\in W}a_{ij}=f_i`$. The same argument applies to $`U\times I'`$. On $`U\times V`$ all means are equal with the sum $`EZ=L`$.
-
-Draw $`\omega`$ from $`\nu`$, and then on the unused lines a permutation whose law has marginals $`D`$ and the largest entropy. The union is a random permutation $`\sigma`$ of order $`n`$ with marginals $`B`$. Moreover $`\omega=\sigma\cap E`$, because $`D=0`$ on $`Q`$ and no unused line is first. So $`\mathcal H(\sigma)=\mathcal H(\nu)+E[G(D)-\sum D_{ij}\log D_{ij}+\log d_N]`$. We bound $`\mathcal H(\nu)`$ by Proposition 6 with $`x=b`$ on $`E`$. The deficits are $`r_i,c_j`$, and 0 on first lines. This gives
+*Step 2.* Apply Lemma 6 to $`x-\frac1l\mathbf 1`$. Its entries lie in $`[-\frac1l,\frac{B-1}l]`$, so $`L=\frac{B-1}l`$ and $`L'=\frac B{2l}`$. Since $`C\mathbf 1=z`$ and $`\sum z_i=l`$, we have $`C[x]=C[x-\frac1l\mathbf 1]+\frac2l\sum z_ix_i-\frac1l`$. Together
 
 ```math
-G(B)\ \ge\ \sum_E(1-b_{ij})\log(1-b_{ij})+E\log\frac{d_N}{d_n}+E G(D)-\mathcal D,\qquad
-\mathcal D=E\sum_{i,j\text{ unused}}D_{ij}\log\frac{D_{ij} r_ic_j}{b_{ij}} .\qquad\text{(5.6)}
+w_j\ge\|a_j\|^2+\frac2l\sum_iz_i(1-z_i)x_i-\frac1{l^2}\sum_iz_i(1-z_i)-\sum_i(s_i^2-z_i^2)x_i^2-\frac{4B(B-1)}{l^2}W .
 ```
 
-Here we used that the rows and columns of $`D`$ sum to 1 and $`EX_i=r_i`$, $`EY_j=c_j`$.
+By Cauchy's inequality $`\sum z_i^2\ge\frac{l^2}n`$, so $`\sum z_i(1-z_i)\le l(1-p)`$. Further $`s_i^2-z_i^2=h_i(s_i+z_i)\le2h_i`$ and $`x_i^2\le\frac Bl\,t_i`$. So the sum with $`s_i^2-z_i^2`$ is at most $`\frac{2B}l\sum h_it_i=\frac{2B}l\,w_j`$.
 
-**Step 5: the cost $`\mathcal D`$.** The part on $`W`$ is $`\sum_Wa_{ij}\log(r_ic_j/w_{ij})\le0`$ by (5.4). Put $`\mu_i=f_i/r_i`$, $`\lambda_j=g_j/c_j`$, $`\bar x=Ex`$, $`\bar y=Ey`$. The $`c_j`$ are equal on $`V`$, the $`r_i`$ are equal on $`U`$. So the ratio in (5.6) is $`\frac{R_i}{\mu_i}\frac{\bar y}y`$ on $`I\times V`$, $`\frac{C_j}{\lambda_j}\frac{\bar x}x`$ on $`U\times I'`$, and $`\frac ZL\frac{\bar x}x\frac{\bar y}y`$ on $`U\times V`$. Using $`\sum_IX_iR_i+Z=y`$ and $`\sum_{I'}Y_jC_j+Z=x`$ we get
+*Step 3.* As $`\frac{1-p}l=\frac1l-\frac1n`$ and $`\frac1{l+1}\le\frac1l`$, Step 2 gives
 
 ```math
-\mathcal D\le\sum_IE\Big[X_iR_i\log\frac{R_i}{\mu_i}\Big]+\sum_{I'}E\Big[Y_jC_j\log\frac{C_j}{\lambda_j}\Big]+E\Big[Z\log\frac ZL\Big]-E\Big[x\log\frac x{\bar x}\Big]-E\Big[y\log\frac y{\bar y}\Big].
+Q_j\ \ge\ v_j-\frac2l\Big[(1-p)-\sum_iz_i(1-z_i)x_i\Big]-\frac{2B}l\,w_j-\frac{4B(B-1)}{l^2}W .
 ```
 
-The last two terms are at most 0 by Jensen's inequality.
-
-*First two sums.* For $`z,\mu \gt 0`$
+*Step 4.* Let $`\tau=1-\sum z_ix_i`$. Since $`0\le z_ix_i\le s_it_i=a_{ij}`$, Cauchy's inequality gives
 
 ```math
-z\log\frac z\mu-z+\mu=(z-\mu)^2\int_0^1\frac{1-\theta}{(1-\theta)\mu+\theta z} d\theta .
+\sum_iz_i(1-z_i)x_i=(1-p)(1-\tau)-\sum_iz_ix_i(z_i-p)\ \ge\ (1-p)(1-\tau)-\sqrt{\sigma\big(v_j+\tfrac1n\big)} .
 ```
 
-The integral decreases in $`z`$ and in $`\mu`$. For $`z\ge\ell`$, $`\mu\ge q`$ it is at most its value at $`(\ell,q)`$, which is $`(1-\delta)^3B_{\ast}`$. Since $`E[X_iR_i]=f_i=\mu_iE X_i`$, the linear terms cancel and
+*Step 5.* From $`1=\sum s_it_i`$ and $`s=z+h`$ we get $`\tau=\sum h_ix_i+\sum s_i(t_i-x_i)`$. The first sum is at most $`\sum h_it_i=w_j`$. In the second one, $`s_i(t_i-x_i)=(a_{ij}-\frac Bls_i)_+\le(a_{ij}-\frac Blz_i)_+`$, and $`a_{ij}-\frac Blz_i=\xi_i-\frac{B-1}n`$, where $`\xi=b_j-\frac Bl(z-p\mathbf 1)`$. For $`c\gt0`$ we have $`(\xi-c)_+\le\frac{\xi^2}{4c}`$. Hence $`\tau\le w_j+\frac n{4(B-1)}\|\xi\|^2`$. Insert this and Step 4 into Step 3. $`\square`$
+
+**Lemma 9 (the first columns).** Let $`S\subset T`$ consist of $`k`$ columns. Put $`W_S=\sum_{j\in S}w_j`$ and $`\omega=\sum_{j\in S}\|a_j\|^2`$. Then $`W_S\le k`$ and
 
 ```math
-E\Big[X_iR_i\log\frac{R_i}{\mu_i}\Big]\le(1-\delta)^3B_{\ast} E[X_i(R_i-\mu_i)^2]\le(1-\delta)^3B_{\ast}\mathrm{Var}\,R_i .
+W_S\ \le\ \sqrt{\frac\omega p}\,\sqrt{W_S}+\frac{\sqrt{k\,\omega\,\sigma}}p .\qquad\text{(6.3)}
 ```
 
-The last step holds because $`\mu_i`$ is the mean of $`R_i`$ given $`X_i=1`$, so replacing it by $`ER_i`$ can only increase the square, and then $`X_i\le1`$. By (5.4) and $`p_{ij}\ge0`$, $`\mathrm{Var}\,R_i\le\sum_jp_{ij}^2c_j(1-c_j)`$, and $`p_{ij}^2c_j\le a_{ij}^2/(r_i^2c_j)\le a_{ij}^2/(1-\delta)^3`$. With $`1-c_j=u_j`$ the first sum is at most $`B_{\ast}\sum_Wa_{ij}^2u_j`$. By symmetry the second is at most $`B_{\ast}\sum_Wa_{ij}^2u_i`$. Together they are at most $`B_{\ast}T`$.
-
-*Third term.* By $`\log z\le z-1`$ it is at most $`\mathrm{Var}(Z)/L`$. We show
+*Proof.* The first bound follows from $`w_j\le1`$. For $`j\in S`$ put $`\theta_{ij}=h_{ij}/s^j_i`$. Since $`0\le h_j=s^j-z\le s^j`$, we have $`0\le\theta_{ij}\le1`$. By fact 1 $`w_j=\sum_ih_{ij}t^j_i=\sum_ia_{ij}\theta_{ij}`$. As $`0\preceq C_j\preceq D_{s^j}`$,
 
 ```math
-\mathrm{Var}\,Z\le\tfrac12(K+2s).\qquad\text{(5.7)}
+\sum_iz_i\theta_{ij}^2\ \le\ \sum_is^j_i\theta_{ij}^2=(C_jt^j)^\top D_{s^j}^{-1}C_jt^j\ \le\ C_j[t^j]=w_j .
 ```
 
-Take two independent copies as in Step 2 and let $`\Delta=Z-Z'`$. Given the union without colours, $`\Delta`$ is a function of independent fair coins, one for each component, and its conditional mean is 0, because exchanging all colours changes its sign. Only paths matter. Exchanging the colours of one path changes two indicators in each copy. If the two ends are on the same side, one indicator goes up and the other down. If they are on opposite sides, both go up or both go down. In each case the bounds of Step 3 on single changes, applied one after the other, show that $`Z`$ changes by a number in $`[-1,1]`$. The same is true for $`Z'`$, so $`\Delta`$ changes by at most 2. Reveal the coins one by one. Each martingale difference is at most 1 in absolute value, so the conditional variance of $`\Delta`$ is at most the number of paths. Every path has two ends, and a line is an end with probability $`2r_i(1-r_i)`$ or $`2c_j(1-c_j)`$. Hence
+We compare $`\sqrt p\,\theta_{ij}`$ with $`\sqrt{z_i}\,\theta_{ij}`$. Since $`|\sqrt p-\sqrt{z_i}|\le|p-z_i|/\sqrt p`$, the triangle inequality for the array of all $`i`$ and all $`j\in S`$ gives
 
 ```math
-2\mathrm{Var}\,Z=E\Delta^2\le E(\text{number of paths})=\sum r_i(1-r_i)+\sum c_j(1-c_j)\le K+2s
+\Big(p\sum_{j\in S}\sum_i\theta_{ij}^2\Big)^{1/2}\ \le\ \sqrt{W_S}+\sqrt{\frac{k\,\sigma}p} .
 ```
 
-by (5.1). So the third term is at most $`(K+2s)/(2L)`$.
+By Cauchy's inequality $`W_S=\sum_{j\in S}\sum_ia_{ij}\theta_{ij}\le\sqrt\omega\,\big(\sum_{j\in S}\sum_i\theta_{ij}^2\big)^{1/2}`$. This proves (6.3). $`\square`$
 
-**Step 6: the factorials.** For $`j\ge2`$ we have $`\log(d_{j-1}/d_j)=(j-1)\log(1+\frac1{j-1})\ge1-\frac1{2(j-1)}`$. Summing over $`N \lt j\le n`$ and using $`E(n-N)=E|\omega|=\sum_Eb_{ij}\le K+s`$,
+## 7. The average over the order of the columns
 
-```math
-\sum_E(1-b_{ij})\log(1-b_{ij})+E\log\frac{d_N}{d_n}\ \ge\ \sum_Eh(b_{ij})-\frac{K+s}{2N_0}.
-```
-
-**Step 7: the entropy of $`D`$.** By hypothesis 5, $`G(D)\ge bH(D)`$. Put $`D_{ij}=0`$ on used lines. Then $`D`$ has the mean $`b_{ij}`$ outside $`E`$, and Jensen's inequality for the convex function $`h`$ with $`h(0)=0`$ gives $`E\sum h(D_{ij})\ge\sum_{E^c}h(b_{ij})`$. With $`u(j)=j^2h(1/j)`$,
+Let $`A`$ satisfy (3.1), and let $`S,k,N,b,q,a,v_{\ast}`$ be as in section 4. Put the $`N`$ columns outside $`S`$ into a random order. For $`1\le l\lt N`$ let $`F`$ consist of the last $`l`$ of them and let $`j`$ be the one before. All columns outside $`F`$, the first ones included, form $`T`$. Put
 
 ```math
-\sum_Eh(b_{ij})+b E H(D)\ \ge\ (1-b)\sum_Eh(b_{ij})+b H(B)-b E[u(N)-u(n)] .
-```
-
-The series of $`h`$ gives $`u(j)=\frac12+\sum_{k\ge1}\frac{j^{-k}}{(k+1)(k+2)}`$, so $`0\le u(N)-u(n)\le\frac16\sum_{k\ge1}N_0^{-k}=\frac1{6(N_0-1)}`$. Finally $`H(B)\ge H_{\rm keep}`$, because $`\beta_n\ge0`$ and $`B=A`$ on the cells without a reserve line. Collecting Steps 4 to 7 proves (5.2). $`\square`$
-
-## 6. One cut
-
-Let $`A`$ be positive and satisfy (4.1), $`n\ge n_{\ast}`$. Let a set of $`K`$ first lines be given, on both sides together. Fix numbers $`d`$, $`b`$ from Proposition 7 and $`0 \lt \delta \lt q \lt p \lt 1`$, and put
-
-```math
-M=\frac{(1-\delta)^2}d,\qquad f=.95 p^2,\qquad\varepsilon=\exp\Big(-\frac{1-\delta}M\Big(p-q+q\log\frac qp\Big)\Big),\qquad\eta=.00002 .
-```
-
-A cell is *large* if $`a_{ij} \gt M`$. Let $`S`$ be the sum of all large entries and $`m_0`$ their number.
-
-**Preliminary pressure and forced lines.** For a line $`i`$ that is not first let $`u_i^0`$ be its mass on first lines plus its large entries on lines that are not first. Then
-
-```math
-\sum_{\text{not first}}u_i^0\le K+2S.\qquad\text{(6.1)}
-```
-
-Call the line *forced* if $`u_i^0 \gt \delta`$. Let $`F`$ be the sum of $`H_i`$ over the forced lines, and $`\Pi`$ the sum of $`H_i`$ over the first lines.
-
-**Lemma 10.** Suppose
-
-```math
-fn\ge K+m_0+S,\qquad fn \gt K+d,\qquad n-K-m_0\ge10^6,\qquad \frac4{(1-\delta)^4}+3\le10,\qquad\text{(6.2)}
+t=\frac lN,\qquad p=\frac{tN}n,\qquad V=2H,\qquad\Phi=kb+\frac{qN(1-t)}{(N-1)t},\qquad\Psi=\frac1{tV}+\frac{5q}3,
 ```
 
 ```math
-\frac{2p^3n+4p^2}{(p^2(n-K)-fn)^2}\le\eta,\qquad p^2(n-K) \gt fn .\qquad\text{(6.3)}
+\Omega=b+\frac k{nV},\qquad\alpha=\frac\Omega p,\qquad\mu=\frac nN\sqrt{k\,\Omega\,\Phi},\qquad\mathcal K=\min\Big(\frac kV,\ \frac14\big(\sqrt\alpha+\sqrt{\alpha+4\mu}\big)^2\Big).\qquad\text{(7.1)}
 ```
 
-Put $`C=b [(1-p)^2-2\varepsilon-\eta]`$ (a number; the set $`C`$ of section 5 does not occur any more), suppose $`C\ge0`$, and let $`\Theta`$ be any number with $`0\le\Theta\le\min\lbrace \frac{1-\eta-C}2,\ 1-p-\varepsilon-\eta-C\rbrace`$. Then there is a choice of visible lines, none of them first or forced, such that with $`N_0=n-K-m_0`$
+**Lemma 10.** For every $`B\ge2`$ the mean gain of this step satisfies
 
 ```math
-G(A)\ge C(H-F)+\Theta(\Pi-F)-2B_{\ast}\sum_{\text{visible}}u_i^0H_i-(K+2S)\Big(\frac{B_{\ast}}n+\frac1{2fn}+\frac1{2N_0}\Big)-\frac{(1-b)K}n-\frac1{6(N_0-1)}.\qquad\text{(6.4)}
+N\,E\,g_j\ \ge\ H\,\lambda(a)\,\max\Big(0,\ \frac q{\kappa(a)}-\mathcal D(t,B)\Big),\qquad\text{(7.2)}
 ```
-
-*Proof.* **The sample.** Mark every line that is not first, independently, with probability $`p`$. Let $`r_i^0=1-u_i^0`$. This is the mass of the *light* entries (at most $`M`$) of line $`i`$ on lines that are not first. Call a line that is neither first nor forced *deficient* if its light mass on marked lines of the other side is less than $`q r_i^0`$. The reserves $`U,V`$ consist of the rows and of the columns that are forced, marked or deficient. All other lines that are not first are visible. Let $`Q`$ be the set of the large cells in $`I\times I'`$.
-
-**Deficient lines are rare.** Let $`\xi_j`$ be the marks and let the sum run over the light entries of the line $`i`$. For $`\theta=\frac1M\log\frac pq`$ convexity gives $`e^{-\theta a}-1\le\frac aM(\frac qp-1)`$ for $`0\le a\le M`$. So
 
 ```math
-\Pr\Big(\sum a_{ij}\xi_j \lt qr_i^0\Big)\le e^{\theta qr_i^0}\prod\big(1+p(e^{-\theta a_{ij}}-1)\big)\le\exp\Big(-\frac{r_i^0}M\Big(p-q+q\log\frac qp\Big)\Big)\le\varepsilon,
+\begin{aligned}
+\mathcal D(t,B)={}&2\sqrt{\frac{\Phi(1/V+q)}N}+\frac{2(1-p)\Psi}{Nt}+\frac{2B\Psi}{Nt}+\frac{4B(B-1)}{Nt^2}\big(\mathcal K+(1-t)\Psi\big)\\
+&+\frac{(1-p)n}{2Nt(B-1)}\Big(q+\frac{2Bq}{N-1}+\frac{B^2\Phi}N\Big).
+\end{aligned}\qquad\text{(7.3)}
 ```
 
-because $`r_i^0\ge1-\delta`$.
-
-**The marked rectangle is heavy.** Let $`Y^{\ast}`$ be the mass of $`A`$ on marked rows times marked columns. Its mean is at least $`p^2(n-K)`$. Write each mark as $`p`$ plus a centred variable. Then $`Y^{\ast}-EY^{\ast}`$ is a sum of a part linear in the row marks, a part linear in the column marks and a bilinear part. They are pairwise orthogonal. The line sums are at most 1 and $`\sum a_{ij}^2 \lt 4`$, so $`\mathrm{Var}\,Y^{\ast}\le2p^3n+4p^2`$. By Chebyshev's inequality and (6.3) the event $`\lbrace Y^{\ast}\ge fn\rbrace`$, called *good*, fails with probability at most $`\eta`$.
-
-**The hypotheses of Proposition 9 hold in every good outcome.** The pressures of section 5 satisfy $`u_i\le u_i^0\le\delta`$ on visible lines. The difference $`u_i^0-u_i`$ is the large mass of the line on reserve lines. A visible line is not deficient, so $`f_i\ge qr_i^0+(u_i^0-u_i)\ge q(1-u_i)=qr_i`$, and likewise for columns. Entries on $`W`$ are at most $`M`$. Further $`L\ge Y^{\ast}\ge fn`$, $`m=|Q|\le m_0`$, $`s\le S`$, and $`|U|,|V|\ge L`$ since line sums are at most 1. With (6.2) this gives hypothesis 4, the cap $`1/d`$, the bound 10 for the sum of squares and an order of at least $`10^6`$, so hypothesis 5 is Proposition 7.
-
-**What survives on average.** In a good outcome consider in (5.2) the sum $`bH_{\rm keep}+(1-b)\sum_Eh(b_{ij})`$. For a cell without a reserve line $`b_{ij}=a_{ij}`$. If it lies in a first line it contributes
+*Proof.* *Step 1: a fixed set F.* Given $`F`$, the column $`j`$ is uniformly distributed over the $`N-l`$ columns of $`T\setminus S`$. Let a bar denote the mean over these $`j`$, and let $`W_S=\sum_{m\in S}w_m`$, which depends on $`F`$ only. We claim
 
 ```math
-b\beta_n(a_{ij})+(1-b)h(a_{ij})\ge\beta_n(a_{ij})-\frac{1-b}{n^2},
+\bar g\ \ge\ \tfrac12\lambda(a)\big(\bar v-\overline{\mathcal E_j(w^{\ast},W^{\ast})}\big),\qquad w^{\ast}=\frac1l+\frac{5\bar v}3,\qquad W^{\ast}=W_S+(N-l)\,w^{\ast} .\qquad\text{(7.4)}
 ```
 
-since $`\beta_n(x)-h(x)\le-\frac1n-\log(1-\frac1n)\le\frac1{n^2}`$. There are at most $`Kn`$ such cells. All other terms with $`h`$ are nonnegative and we drop them. So the sum is at least $`\Gamma-(1-b)K/n`$, where
+If $`\bar Q\ge\frac53\bar v`$, then $`\bar g\ge.3\,\bar Q\ge\frac12\bar v`$ by Lemma 7, and (7.4) holds since $`\lambda(a)\le1`$ and $`\mathcal E_j\ge0`$. Otherwise $`\bar w=\bar Q+\frac1{l+1}\le w^{\ast}`$, and $`W=W_S+(N-l)\bar w\le W^{\ast}`$. By Lemma 8 and $`\mathcal E_j\ge0`$ we have $`\min(Q_j,v_j)\ge v_j-\mathcal E_j(w_j,W)`$. Now (7.4) follows from Lemma 7, because $`\mathcal E_j(w,W)`$ is linear and nondecreasing in $`w`$ and in $`W`$.
+
+*Step 2: the mean over F.* We have $`E\bar v=Ev_j=\frac{v_{\ast}}N`$ with $`v_{\ast}\le qV`$. So
 
 ```math
-\Gamma=\sum_{\text{cells without a reserve line}}\kappa_{ij}\beta_n(a_{ij}),\qquad\kappa_{ij}=1\text{ if the cell lies in a first line, else }b .
+Ew^{\ast}=\frac1N\Big(\frac1t+\frac{5v_{\ast}}3\Big)\le\frac{V\Psi}N,\qquad EW^{\ast}=E\,W_S+(1-t)\Big(\frac1t+\frac{5v_{\ast}}3\Big)\le E\,W_S+V(1-t)\Psi .
 ```
 
-Take a cell without a forced line. The probability that the outcome is good and the cell has no reserve line is at least $`(1-p)^2-2\varepsilon-\eta`$ if the cell lies in no first line, at least $`1-p-\varepsilon-\eta`$ if it lies in exactly one, and at least $`1-\eta`$ if it lies in two. By the choice of $`C`$ and $`\Theta`$ its mean contribution to $`\Gamma\cdot1_{\rm good}`$ is at least $`(C+\Theta k)\beta_n(a_{ij})`$, where $`k\in\lbrace 0,1,2\rbrace`$ is the number of first lines through it. The cells without a forced line have total $`\beta_n`$ at least $`H-F`$. The sum of $`k \beta_n`$ over all cells is $`\Pi`$, and cells with a forced line have $`k\le1`$, so they account for at most $`F`$ of it. Hence $`E[\Gamma1_{\rm good}]\ge C(H-F)+\Theta(\Pi-F)`$. As $`\Gamma\ge0`$, some good outcome has $`\Gamma`$ at least as large. For this outcome (5.2) and (5.3) with $`u_i\le u_i^0`$, $`L\ge fn`$ give (6.4). $`\square`$
-
-## 7. The five cuts
-
-**Assumption.** Suppose that $`A`$ is positive, satisfies (4.1) and violates (LW). By Proposition 3 and Proposition 5(a),
+The vector $`z-p\mathbf 1=\sum_{m\in F}b_m`$ is the sum of a random sample of $`l`$ out of $`N`$ vectors. All $`b_m`$ together have the sum 0. So its mean is $`-t\sum_{m\in S}b_m`$, and $`\|\sum_{m\in S}b_m\|^2\le k\sum_{m\in S}v_m\le kbV`$. Its variance is at most $`\frac{l(N-l)}{N(N-1)}\,v_{\ast}`$. Hence
 
 ```math
-G(A)\le\log P(A) \lt .6221 H .\qquad\text{(7.1)}
+E\sigma\ \le\ t^2kbV+\frac{t(1-t)N}{N-1}\,qV=Vt^2\Phi .
 ```
 
-By Lemma 8 every set of at most $`.0625nH`$ lines of one side carries less than $`\rho H`$.
+Now we bound $`E\,W_S`$ by $`V\mathcal K`$. Clearly $`W_S\le k`$. The number $`\omega`$ in Lemma 9 is $`\sum_{j\in S}v_j+\frac kn\le bV+\frac kn=V\Omega`$. Take the mean in (6.3) and use $`E\sqrt{W_S}\le\sqrt{E\,W_S}`$ and $`E\sqrt\sigma\le t\sqrt{V\Phi}`$. With $`\frac tp=\frac nN`$ the number $`x=E\,W_S/V`$ satisfies $`x\le\sqrt{\alpha x}+\mu`$, so $`\sqrt x\le\frac12(\sqrt\alpha+\sqrt{\alpha+4\mu})`$.
 
-**The list.** Sort all $`2n`$ lines, rows and columns together, by decreasing $`H_i`$. For $`t=0,\dots,4`$ use the following constants, and $`M,f,\varepsilon,B_{\ast},C`$ as defined before.
-
-| $`t`$ | $`d`$ | $`b`$ | $`\delta`$ | $`p`$ | $`q`$ | $`\Theta`$ |
-|---|---|---|---|---|---|---|
-| 0 | 810 | .9054 | .0184 | .0578 | .0313 | 0 |
-| 1 | 9800 | .9833 | .0311 | .0603 | .0511 | 0 |
-| 2 | 28000 | .9914 | .0414 | .0774 | .0709 | largest allowed |
-| 3 | 36000 | .9926 | .0532 | .1051 | .0984 | largest allowed |
-| 4 | 25000 | .9907 | .0777 | .1890 | .1777 | largest allowed |
-
-At cut $`t`$ the first lines are the first $`K_t`$ lines of the list, $`K_0=0`$. Let $`S_t`$ be the mass of the cells that are large for $`M=M_t`$. Batch $`t`$ consists of the next $`\lceil(K_t+2S_t)/\delta_t\rceil`$ lines, and $`K_{t+1}`$ is the number of lines up to its end. Let $`B_t`$ be the sum of $`H_i`$ over batch $`t`$, so that $`\Pi=B_0+\dots+B_{t-1}`$ at cut $`t`$. Nothing but the list is carried from one cut to the next.
-
-**Sizes.** Put $`k_0=0`$ and
+By Cauchy's inequality $`E\sqrt{\sigma(v_j+\frac1n)}\le\sqrt{E\sigma\,(\frac{v_{\ast}}N+\frac1n)}\le Vt\sqrt{\Phi(\frac1V+q)/N}`$. Finally $`j`$ and the elements of $`F`$ are different, so
 
 ```math
-m_t=\frac2{(M_t-1/n_{\ast})^2},\qquad A_t=k_t+2m_tM_t\rho,\qquad k_{t+1}=k_t+\frac{A_t}{\delta_t}+\frac1{.204}.
+E\,b_j^\top(z-p\mathbf 1)=\frac l{N(N-1)}\Big(\Big\|\sum_{m\notin S}b_m\Big\|^2-v_{\ast}\Big)\ge-\frac{tv_{\ast}}{N-1},
 ```
-
-*Claim:* the number of large cells is at most $`m_tH`$, $`S_t\le m_tM_t\rho H`$, $`K_t\le k_tH`$ and $`K_t+2S_t\le A_tH`$.
-By (2.1) a large cell has $`\beta_n(a) \gt \frac12(M_t-\frac1n)^2`$, which gives the first bound. By computation $`m_t \lt .0065 n_{\ast}`$. So the rows that contain large cells are fewer than $`.0625nH`$ and carry less than $`\rho H`$, and the large cells have total $`\beta_n`$ less than $`\rho H`$. For $`a \gt M_t`$ we have $`a\le\frac{2a}{(a-1/n)^2}\beta_n(a)\le m_tM_t \beta_n(a)`$, because $`a/(a-\frac1n)^2`$ decreases. This gives the second bound. The other two follow by induction, since rounding up costs at most $`1\le H/.204`$.
-
-By computation $`k_5\le.0616 n_{\ast} \lt .0625 n_{\ast}`$. So the lines of the list up to the end of the last batch number at most $`.0625nH`$, and on each side they carry less than $`\rho H`$:
 
 ```math
-\sum_{t=0}^4B_t \lt 2\rho H=1.184 H .\qquad\text{(7.2)}
+E\Big\|b_j-\frac Bl(z-p\mathbf 1)\Big\|^2\le\frac{v_{\ast}}N+\frac{2Bv_{\ast}}{N(N-1)}+\frac{B^2V\Phi}{N^2}\le\frac VN\Big(q+\frac{2Bq}{N-1}+\frac{B^2\Phi}N\Big).
 ```
 
-**One cut.** The conditions (6.2) and (6.3) hold at every cut, also when $`K_t,m_0,S_t,H`$ are replaced by their upper bounds $`k_tH,\ m_tH,\ m_tM_tH`$ and $`1.455`$; moreover $`N_0\ge.98n`$, so $`\frac1{2N_0}\le\frac{.52}n`$ (section 8). By (6.1) the numbers $`\min(1,u_i^0/\delta_t)`$, over the lines that are not first, have a sum of at most $`(K_t+2S_t)/\delta_t`$, hence at most the length of batch $`t`$. They lie in $`[0,1]`$, and batch $`t`$ contains the largest $`H_i`$ among these lines. By computation $`2\delta_tB_{\ast} \lt C`$, in particular $`C \gt 0`$. Therefore
+*Step 3.* Take the mean of (7.4) over $`F`$, insert these bounds into (6.2) and multiply by $`\frac{2N}V=\frac NH`$. With $`\frac Nl=\frac1t`$ this gives $`\frac{N\,E\,g_j}H\ge\lambda(a)\big(\frac{v_{\ast}}V-\mathcal D(t,B)\big)`$, and $`\frac{v_{\ast}}V\ge\frac q{\kappa(a)}`$ by (4.2). Moreover $`g_j\ge0`$ by Lemma 7. $`\square`$
+
+## 8. All steps together
+
+For $`l=N`$ the matrix $`A^F`$ is the one of Lemma 5. For $`l=1`$ nothing is averaged any more, and $`A^F=A`$. So $`G(A)`$ is the score in Lemma 5 plus the gains for $`l=N-1,\dots,1`$, for every order of the columns. Take the mean over all orders. Let $`\psi(t)`$ be the supremum of $`\max(0,\frac q{\kappa(a)}-\mathcal D(t,B))`$ over $`B\ge2`$. For a fixed $`B`$ every term of $`\mathcal D(t,B)`$ falls when $`t`$ rises. So $`\psi`$ does not fall, $`0\le\psi\le1`$, and $`\frac1N\sum_{l=1}^{N-1}\psi(\frac lN)\ge\int_0^1\psi\,dt-\frac1N`$. With Proposition 4
 
 ```math
-(C+\Theta)F+2B_{\ast}\sum_{\text{visible}}u_i^0H_i\ \le\ (C+\Theta)\sum_{\text{not first}}\min\Big(1,\frac{u_i^0}{\delta_t}\Big)H_i\ \le\ (C+\Theta)B_t .
+\frac{\log P(A)}H\ \ge\ \frac{G(A)}H\ \ge\ b+\lambda(a)\Big(\int_0^1\psi(t)\,dt-\frac1N\Big)-\frac{k^2}{4nNH} .\qquad\text{(8.1)}
 ```
 
-Insert this into (6.4) and use $`\frac1{6(N_0-1)}\le\frac1n\le\frac H{.204n}`$. With $`\Pi_t=(B_0+\dots+B_{t-1})/H`$,
+## 9. The numbers
 
-```math
-\frac{G(A)}H\ \ge\ C+\Theta \Pi_t-(C+\Theta)\frac{B_t}H-\Lambda_t,\qquad
-\Lambda_t=\frac{A_t}{n_{\ast}}\Big(B_{\ast}+\frac1{2f}+.52\Big)+\frac{(1-b)k_t}{n_{\ast}}+\frac1{.204 n_{\ast}}.
-```
+It remains to show that for $`n\ge100000`$ and every $`H`$ in (3.1) the right side of (8.1) is larger than the number needed in Proposition 3, for a suitable $`k`$ and for every possible share $`b`$. By (2.2) the first three lines of Proposition 3 may be used for $`H\le.225`$, $`.25`$ and $`.275`$.
 
-All size terms decrease when $`n`$ grows, so $`n=n_{\ast}`$ is the worst case.
+* **The order.** For fixed $`k,H,b,t,B`$ the numbers $`\frac1N,\frac nN,\frac n{n-1},\frac N{N-1},\frac1p,\Omega`$ and $`\frac{(1-p)n}N=\frac nN-t`$ fall when $`n`$ rises. So $`n=100000`$ is the worst case.
+* **Cells.** The range of $`H`$ is divided into intervals, each with one $`k`$ between 4 and 25. The range of $`b`$ is divided into intervals of length .02. On a cell $`a`$ is taken at the upper ends of $`H`$ and $`b`$. This is the unfavourable direction, since $`\lambda(a)`$ falls and $`\kappa(a)`$ rises with $`a`$. In $`\mathcal D`$ and in the last term of (8.1) $`H`$ is taken at the lower end, $`b`$ at the upper and $`q`$ at the lower end of $`b`$, each in the unfavourable direction. With these numbers fixed, $`b+\lambda(a)(\int\max(0,\frac{1-b}{\kappa(a)}-\dots)-\frac1N)`$ does not fall when $`b`$ rises, because $`\lambda(a)\le1\le \kappa(a)`$. So here the lower end of $`b`$ is taken.
+* **Large shares.** For $`b\ge.73`$ Lemma 5 is enough, because the gains are nonnegative: $`b-\frac{k^2}{4nNH}\gt.725`$.
+* **The integral.** The interval $`[0,1]`$ is divided into 256 or 300 parts. On each part $`\psi`$ is at least its value at the left end, for any choice of $`B`$, and the first part counts as 0.
 
-**Contradiction.** By (7.1) every cut forces
+The result is, with the smallest value over all shares $`b`$:
 
-```math
-\frac{B_t}H \gt \frac{C-.6221+\Theta \Pi_t-\Lambda_t}{C+\Theta}.\qquad\text{(7.3)}
-```
+| $`H`$ | $`k`$ | $`\frac{\log P(A)}H\ge`$ | needed |
+|---|---:|---|---|
+| .2040 to .2244 | 4 | .631664 | .599 |
+| .2244 to .2468 | 5 | .636874 | .607 |
+| .2468 to .2715 | 5 | .636383 | .615 |
+| .2715 to .2987 | 6 | .640076 | .6221 |
+| .2987 to .3285 | 6 | .639312 | .6221 |
+| .3285 to .3614 | 7 | .641885 | .6221 |
+| .3614 to .3975 | 7 | .640555 | .6221 |
+| .3975 to .4373 | 8 | .642148 | .6221 |
+| .4373 to .4810 | 8 | .640501 | .6221 |
+| .4810 to .5291 | 9 | .641373 | .6221 |
+| .5291 to .5820 | 10 | .641654 | .6221 |
+| .5820 to .6402 | 11 | .641414 | .6221 |
+| .6402 to .7043 | 12 | .640803 | .6221 |
+| .7043 to .7747 | 13 | .639870 | .6221 |
+| .7747 to .8522 | 14 | .638655 | .6221 |
+| .8522 to .9374 | 15 | .637186 | .6221 |
+| .9374 to 1.0311 | 17 | .636372 | .6221 |
+| 1.0311 to 1.1342 | 19 | .635029 | .6221 |
+| 1.1342 to 1.2476 | 20 | .632705 | .6221 |
+| 1.2476 to 1.3724 | 22 | .630796 | .6221 |
+| 1.3724 to 1.4550 | 24 | .630049 | .6221 |
 
-Since $`\Theta\ge0`$, lower bounds for the earlier batches may be inserted for $`\Pi_t`$. The computation gives
+Every value is larger than the needed one. With Proposition 3 this proves (LW) for all positive $`A`$ in the range (3.1). With the reduction in section 3, Theorem 1 follows. $`\blacksquare`$
 
-| $`t`$ | $`C\ge`$ | $`B_{\ast}\le`$ | $`\Theta\ge`$ | $`\Lambda_t\le`$ | $`B_t/H \gt`$ | $`(B_0+\dots+B_t)/H \gt`$ |
-|---|---|---|---|---|---|---|
-| 0 | .799365 | 21.6561 | 0 | .0000008 | .22175 | .22175 |
-| 1 | .867170 | 13.9215 | 0 | .0000424 | .28256 | .50431 |
-| 2 | .843308 | 10.1828 | .078335 | .000879 | .28192 | .78624 |
-| 3 | .794405 | 7.4056 | .100225 | .012458 | .26675 | 1.05300 |
-| 4 | .651411 | 4.1724 | .159481 | .086237 | .13689 | **1.18990** |
+## 10. What is computed, and with which rounding
 
-So $`\sum B_t \gt 1.18990 H`$, against (7.2). This contradiction proves (LW) for all positive $`A`$ in the range (4.1). With the reduction in section 4, Theorem 1 follows. $`\blacksquare`$
-
-## 8. What is computed, and with which rounding
-
-* **Constants of sections 4 and 7.** All comparisons in the table of Lemma 8, the bounds $`m_t \lt .0065n_{\ast}`$, $`k_5 \lt .0616n_{\ast}`$, $`N_0\ge.98n_{\ast}`$, $`2\delta_tB_{\ast} \lt C`$, the conditions (6.2), (6.3), $`\Theta\ge0`$ and the last table were computed in interval arithmetic: 50 decimal digits, every operation rounded outward [F8]. Tables here are rounded in the safe direction. The narrowest places are the stopping test at $`H=1.455`$ (.62219 against .6221), the comparison $`2\delta_tB_{\ast} \lt C`$ at $`t=2`$ (.84313 against .84330), condition $`fn\ge K+m_0+S`$ at $`t=2`$ (95.2 percent of the allowed size), and the sum 1.18990 against 1.184.
-* **Proposition 7.** For each $`d`$ the interval $`[0,1]`$ is divided into 400 parts. The integer $`r`$ at each grid point is proposed in floating point, and $`\psi`$ is then evaluated at this $`r`$ in the same outward rounding. The integral is bounded from below by the running maximum at the left end of each part. The results are .90565, .98348, .99159, .99281, .99098.
+* **Section 9.** The program [levels.py](programs/large/levels.py) computes with whole numbers, a number $`x`$ being stored as an integer close to $`10^9x`$, and every step is rounded in the safe direction. The table shows its results. The smallest room is .007949, at the upper end of $`H`$. The second program [levels_second.py](programs/large/levels_second.py) was written from the formulas on this page. It uses decimal numbers with 30 digits, rounded up or down, other cells and other values of $`B`$. Its smallest room is .008395.
 * **Proposition 1.** The certificates for the orders 2 to 8 are exact: integer matrices whose positive definiteness is checked by exact elimination, with exact bounds for the remainders. The bound for the orders from 9 on is computed in integers and fractions.
-* **Proposition 2.** The upper bound for the generating function of the subpermanents comes from an exact certificate with 34 pieces. The one-variable comparisons that follow are sums in double precision with a safety margin, carried out by two independent programs. The first covers $`H\ge1.4513`$, the second $`H\ge1.4532`$. For small $`t`$ Propositions 2 and 3 use the convexity of $`t\mapsto\mathrm{per}(J+t(A-J))`$ near $`J`$, which rests on one more exact certificate [F2].
-* **Proposition 3.** The first three lines are exact comparisons of fractions. The number .6221 rests on sums in double precision with a safety margin, evaluated on cells that cover $`.2\le H\le1.71`$, by two independent programs; above $`H=.45`$ both use the exact certificate named under Proposition 2. On their cells the coefficients .62172 and .62207 are sufficient.
-* Propositions 4, 5, 6 and 9, Lemma 10, Lemma 8 apart from its table, and the analytic part of Proposition 7 are proved without a computer.
+* **Proposition 2.** The upper bound for the generating function of the subpermanents comes from an exact certificate with 34 pieces. The one-variable comparisons that follow are sums in double precision with a safety margin, carried out by two independent programs. The first covers $`H\ge1.4513`$, the second $`H\ge1.4532`$. For small $`t`$ Propositions 2 and 3 use the convexity of $`t\mapsto\mathrm{per}(J+t(A-J))`$ near $`J`$, which rests on [one more exact certificate](part5_near_J.md#57-convexity-close-to-j).
+* **Proposition 3.** The first three lines are exact comparisons of fractions. The number .6221 rests on sums in double precision with a safety margin, evaluated on cells that cover $`.2\le H\le1.71`$, by two independent programs. Above $`H=.45`$ both use the exact certificate named under Proposition 2.
+* Proposition 4 and Lemmas 5 to 10 are proved without a computer.
 
 The proof uses these published theorems: Birkhoff's theorem; the van der Waerden bound (Egorychev, Falikman); Gurvits' capacity bound and the preservation of real stability; the square Bethe bound (Schrijver, Gurvits); Banach's theorem on symmetric multilinear forms; the permanent inequality of Carlen, Lieb and Loss; the theorem of Heilmann and Lieb (only for $`H\ge5.15`$); negative association of occupation numbers (Joag-Dev and Proschan, Dubhashi and Ranjan). Two coefficient lemmas of Lavi enter Propositions 2 and 3.
 
-## 9. Files
+## 11. Files
 
-| label | content | page | programs |
-|---|---|---|---|
-| F1 | Proposition 1 | [Part 5](part5_near_J.md) | [near](programs/near) |
-| F2 | Proposition 2 | [Part 4](part4_far_from_J.md) | [far](programs/far) |
-| F3 | Proposition 3 | [Which lower bound is enough](proofs/enough.md) | [from_1000.py](programs/enough/from_1000.py), [from_1000_second.py](programs/enough/from_1000_second.py) |
-| F4 | Proposition 4 | [A few rows or columns](proofs/few_lines.md) | none |
-| F5 | Proposition 5 | [The entropy score](proofs/score.md) | none |
-| F6 | Proposition 6 | [Random partial matchings](proofs/matching.md) | none |
-| F7 | Proposition 7 | [The score for small entries](proofs/small_entries_score.md) | [large](programs/large) |
-| F8 | computations of sections 4 and 7 and of Proposition 7 | this page | [cuts.py](programs/large/cuts.py), [cuts_second.py](programs/large/cuts_second.py), [score_second.py](programs/large/score_second.py), [output](verification/large) |
+| Content | Page | Programs |
+|---|---|---|
+| Proposition 1 | [Part 5](part5_near_J.md) | [near](programs/near) |
+| Proposition 2 | [Part 4](part4_far_from_J.md) | [far](programs/far) |
+| Proposition 3 | [Which lower bound is enough](proofs/enough.md) | [from_1000.py](programs/enough/from_1000.py), [from_1000_second.py](programs/enough/from_1000_second.py) |
+| Proposition 4 and step 1 for Lemma 5 | [The entropy score](proofs/score.md) | none |
+| The bounds in Lemma 5 | [Random partial matchings](proofs/matching.md), [a few rows or columns](proofs/few_lines.md) | none |
+| The facts of section 5 | [A common lower bound for the backward steps](proofs/common_curvature.md) | none |
+| Lemma 7, first step | [The backward step](proofs/reverse_step.md) | none |
+| Section 9 | this page | [levels.py](programs/large/levels.py), [levels_second.py](programs/large/levels_second.py), [output](verification/large) |

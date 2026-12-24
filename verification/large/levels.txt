@@ -1,0 +1,25 @@
+$ python levels.py
+n >= 100000. Lower bounds for G(A)/H(A) and what is needed
+H from 0.2040 to 0.2244  k =  4  G/H >= 0.631664 (at the share 0.10)  needed 0.5990  ok
+H from 0.2244 to 0.2468  k =  5  G/H >= 0.636874 (at the share 0.10)  needed 0.6070  ok
+H from 0.2468 to 0.2715  k =  5  G/H >= 0.636383 (at the share 0.10)  needed 0.6150  ok
+H from 0.2715 to 0.2987  k =  6  G/H >= 0.640076 (at the share 0.10)  needed 0.6221  ok
+H from 0.2987 to 0.3285  k =  6  G/H >= 0.639312 (at the share 0.10)  needed 0.6221  ok
+H from 0.3285 to 0.3614  k =  7  G/H >= 0.641885 (at the share 0.12)  needed 0.6221  ok
+H from 0.3614 to 0.3975  k =  7  G/H >= 0.640555 (at the share 0.12)  needed 0.6221  ok
+H from 0.3975 to 0.4373  k =  8  G/H >= 0.642148 (at the share 0.12)  needed 0.6221  ok
+H from 0.4373 to 0.4810  k =  8  G/H >= 0.640501 (at the share 0.12)  needed 0.6221  ok
+H from 0.4810 to 0.5291  k =  9  G/H >= 0.641373 (at the share 0.12)  needed 0.6221  ok
+H from 0.5291 to 0.5820  k = 10  G/H >= 0.641654 (at the share 0.14)  needed 0.6221  ok
+H from 0.5820 to 0.6402  k = 11  G/H >= 0.641414 (at the share 0.14)  needed 0.6221  ok
+H from 0.6402 to 0.7043  k = 12  G/H >= 0.640803 (at the share 0.14)  needed 0.6221  ok
+H from 0.7043 to 0.7747  k = 13  G/H >= 0.639870 (at the share 0.14)  needed 0.6221  ok
+H from 0.7747 to 0.8522  k = 14  G/H >= 0.638655 (at the share 0.14)  needed 0.6221  ok
+H from 0.8522 to 0.9374  k = 15  G/H >= 0.637186 (at the share 0.14)  needed 0.6221  ok
+H from 0.9374 to 1.0311  k = 17  G/H >= 0.636372 (at the share 0.16)  needed 0.6221  ok
+H from 1.0311 to 1.1342  k = 19  G/H >= 0.635029 (at the share 0.16)  needed 0.6221  ok
+H from 1.1342 to 1.2476  k = 20  G/H >= 0.632705 (at the share 0.16)  needed 0.6221  ok
+H from 1.2476 to 1.3724  k = 22  G/H >= 0.630796 (at the share 0.16)  needed 0.6221  ok
+H from 1.3724 to 1.4550  k = 24  G/H >= 0.630049 (at the share 0.16)  needed 0.6221  ok
+smallest room 0.007949
+ALL CHECKS PASSED

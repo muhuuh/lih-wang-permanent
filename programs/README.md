@@ -11,7 +11,7 @@ Every program is started inside its own folder. It reads only files of this repo
 | [order10](order10) | the five exact identities for order 10, and that the names of the graphs are different | [Part 3](../part3_order_10.md) |
 | [far](far) | the certificate for the matching polynomial and the numbers H₁(n), each with two independent programs | [Part 4](../part4_far_from_J.md) |
 | [near](near) | the identities up to degree eight for the orders 12 to 39 and for all orders from 40 up, the numbers V₁(n), order 11 and the convexity close to J | [Part 5](../part5_near_J.md) |
-| [large](large) | all scalar comparisons for the orders from 5 · 10¹¹ up, with two independent programs | [Part 6](../part6_large_orders.md) |
+| [large](large) | the sum of the gains for the orders from 100,000 up, with two independent programs | [Part 6](../part6_large_orders.md) |
 | [enough](enough) | which lower bound for per A is enough for all t | [Which lower bound is enough](../proofs/enough.md) |
 | [classes](classes) | the tables of the classes in between | [Part 7](../part7_classes.md) |
 | [common](common) | graph sums, used for the orders 9 and 10 | |

@@ -18,7 +18,8 @@ All times are in UTC and come from our own work log. "Read" is the time when a s
 | **Near J**, every order from 11 up | 23 December, and 24 December for the final values from order 12 to 40 | 24 December, 07:40 |
 | **Every order above 2^999999**, the first explicit size | 23 December | 23 December, 22:22 |
 | **Every order from 10¹² up** | 24 December, 06:54 | 24 December, 07:30 |
-| **Every order from 5 · 10¹¹ up** | 24 December, 07:30 | 24 December, 07:33. The complete text was read once more, by 10:38 |
+| **Every order from 5 · 10¹¹ up** | 24 December, 07:30 | 24 December, 07:33 |
+| **Every order from 100,000 up** | 24 December, 12:53 | 24 December, 13:18, by two agents, one half each |
 | **Class (b)**, no small entries | 23 December, 22:52 | 23 December, 23:17 |
 | **Class (c)**, two kinds of rows | 23 December, 22:13 | 23 December, 23:17 |
 | **Class (d)**, small singular value | 23 December, 23:37 | 24 December, 00:20 |
@@ -50,7 +51,7 @@ We have not checked the texts from October to December 2026.
 
 "New" means that, in our searches up to 24 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
 
-**Result 1, every order from 5 · 10¹¹ up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+**Result 1, every order from 100,000 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
 
 **Result 2, the orders 6 to 10.** New for each of these five orders, and also the lower bound for the difference of the two sides, which shows that for 0 < t ≤ ½ equality holds only for A = J.
 
@@ -64,7 +65,7 @@ We have not checked the texts from October to December 2026.
 
 - K.-W. Lih and E. T. H. Wang asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
 - [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work.
-- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 10, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too. It uses the far part, the certificates near J and some lemmas by Claude agents. The explicit size 5 · 10¹¹ is by both. The part near J is joint work.
+- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 10, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too. It uses the far part, the certificates near J and some lemmas by Claude agents. The part near J is joint work.
 - Claude agents read every proof as second readers, and wrote the check programs in this form and these pages.
 
 ## How the proofs were found
@@ -77,7 +78,7 @@ We have not checked the texts from October to December 2026.
 | 23 December, afternoon | Order 10, with marked cells in some of the squares. |
 | 23 December, evening | The part near J for all orders from 40 up at once, the first classes in between, and a first proof for all large orders. It needed a size with 300,000 digits. |
 | 24 December, morning | Treating single large entries separately, and cutting the list of rows and columns at several places, brought the size down to 10¹⁸, then to 10¹² and to 5 · 10¹¹. |
-| 24 December | More classes in between, and the second reading of the whole proof for the large orders in one piece. |
+| 24 December, noon | More classes in between, and a new proof for the large orders. It takes the average over all orders of the columns, and one bound for the covariance of the unused rows holds for every matrix. This brought the size down to 100,000. The proof for 5 · 10¹¹ is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/6ab5ccd/part6_large_orders.md). |
 
 ## How to cite
 

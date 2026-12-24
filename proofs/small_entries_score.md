@@ -81,13 +81,7 @@ Sum (8) and use $`H\le v/[2(1-1/d)]`$ from $`h''(x)=1/(1-x)`$ on the entry range
 Limits for zeros may use the same uniform bounds at $`A_\delta=(1-\delta)A+\delta J`$, which still satisfies the cap and the squared norm bound.
 If all entries are at most $`1/d`$, the refinement at the end of the [common bound](common_curvature.md) allows the smaller penalty $`(1+\beta)^2/d`$ in place of $`\beta(1+\beta)^2`$ in $`c`$.
 
-## 4. The numbers used for the large orders
-
-**Corollary.** Let $`D`$ be doubly stochastic of order $`N'\ge10^6`$ with all entries at most $`1/d`$ and $`\sum D_{ij}^2\le10`$. Then $`G(D)\ge b\,H(D)`$ for $`(d,b)=(810,.9054)`$, $`(9800,.9833)`$, $`(28000,.9914)`$, $`(36000,.9926)`$ and $`(25000,.9907)`$.
-
-This is the bound above with $`N=10^6`$, $`B=10`$ and the smaller penalty. The formula is written out after Proposition 7 of [part 6](../part6_large_orders.md#3-the-inputs), and the program [cuts.py](../programs/large/cuts.py) computes the five numbers in interval arithmetic.
-
-## 5. All entries at most 1/150
+## 4. All entries at most 1/150
 
 **Theorem.** Every doubly stochastic matrix with $`\max a_{ij}\le\frac1{150}`$ satisfies (LW) for all $`0\le t\le\frac12`$.
 
