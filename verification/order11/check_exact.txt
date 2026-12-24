@@ -1,0 +1,11 @@
+$ python check_exact.py
+   marked cells 1: 6 of 44 shapes, 3358 graphs, 32s
+   marked cells 1: 15594 different graphs, 108s
+   marked cells 2: 28 of 184 shapes, 27249 graphs, 30s
+   marked cells 2: 96 of 184 shapes, 36710 graphs, 60s
+   marked cells 2: 36784 different graphs, 130s
+z11c_curv.json: curv, range 0 to 1651/500, lines 0 correct: True, graph sums in the remainder 3131, e 0.910584245, R 0.647835324, certified 65687/250000 = 0.262748, remainder as published: True, 256s: CORRECT
+z11c_half_a.json: half, range 43/100 to 3/2, lines 0 correct: True, graph sums in the remainder 3131, e 0.180926012, R 0.000176049, certified 180749/1000000 = 0.180749, remainder as published: True, 257s: CORRECT
+z11c_half_b.json: half, range 3/2 to 2, lines 6 correct: True, graph sums in the remainder 3131, e 0.002854644, R 0.001507566, certified 1347/1000000 = 0.001347, remainder as published: True, 258s: CORRECT
+z11c_half_c.json: half, range 2 to 1651/500, lines 10 correct: True, graph sums in the remainder 3131, e 0.026364991, R 0.000265059, certified 26099/1000000 = 0.026099, remainder as published: True, 259s: CORRECT
+ALL CORRECT

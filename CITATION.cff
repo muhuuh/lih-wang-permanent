@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "A convexity inequality for permanents of doubly stochastic matrices: the Lih-Wang conjecture for the orders 6 to 10 and for all orders from 100000 up"
+title: "A convexity inequality for permanents of doubly stochastic matrices: the Lih-Wang conjecture for the orders 6 to 11 and for all orders from 28000 up"
 type: software
 authors:
   - family-names: "Hornung"
@@ -14,13 +14,13 @@ abstract: >-
   K.-W. Lih and E. T. H. Wang conjectured in 1982 that the permanent of a
   mixture (1-t)J + tA of the even matrix J and a doubly stochastic matrix A is
   at most the mixture of the two permanents for 0 <= t <= 1/2. It is proved
-  here for every order n >= 100000 and for the orders 6, 7, 8, 9 and 10, for
+  here for every order n >= 28000 and for the orders 6, 7, 8, 9, 10 and 11, for
   all doubly stochastic matrices A. For every order from 8 on it is proved for
   all A far from J, for every order from 11 on for all A close to J, and for
   fifteen classes of matrices in between. The proofs are written proofs with
   computer checks. They are not checked in a proof assistant, and no
-  mathematician has reviewed them yet. For general matrices the orders from 11
-  up to 99999 are still open.
+  mathematician has reviewed them yet. For general matrices the orders from 12
+  up to 27999 are still open.
 keywords:
   - Lih-Wang conjecture
   - permanent

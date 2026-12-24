@@ -6,12 +6,12 @@ Six people each pick one of six chairs without talking. They win if nobody picks
 
 Say the plan gives each of three pairs two chairs of its own, and each person picks one of the two at random. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
 
-In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 100,000 up, and for 6, 7, 8, 9 and 10 people, for all plans.**
+In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 28,000 up, and for 6, 7, 8, 9, 10 and 11 people, for all plans.**
 
 **New in this work** ([what "new" means](#the-results))
 
-- **Every order n ≥ 100,000**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds.
-- **The orders 6, 7, 8, 9 and 10**, for all matrices, with the complete answer when the two sides are equal.
+- **Every order n ≥ 28,000**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds.
+- **The orders 6, 7, 8, 9, 10 and 11**, for all matrices. For the orders 6 to 10 this comes with the complete answer when the two sides are equal.
 - **All matrices far from the even one**, for every order from 8 up, and **all matrices close to it**, for every order from 11 up.
 - **Fifteen classes of matrices in between**, for example all matrices without large entries, all matrices without small entries, all matrices with at most two different rows, nearly separate groups, and matrices with some completely arbitrary columns and only small entries in the others.
 
@@ -23,7 +23,7 @@ We found all of these proofs ourselves, between 22 and 24 December 2026.
 
 [Still image](figures/coins.png) · [Recreate the pictures](figures/draw.py)
 
-**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 11 up to 99,999 are still open. [What the computer checked](#what-the-computer-checked) · [What remains open](#what-remains-open)
+**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 12 up to 27,999 are still open. [What the computer checked](#what-the-computer-checked) · [What remains open](#what-remains-open)
 
 | Where to start | On this page | Details |
 |---|---|---|
@@ -68,8 +68,8 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 
 | | Statement | Kind of proof | Found |
 |---|---|---|---|
-| **1** | The conjecture holds for **every order n ≥ 100,000**, for all A and all t | [Part 6](part6_large_orders.md), written proof. It uses results 3 and 4 and some scalar computations | 24 December 2026, **new**: the first explicit size that we know of |
-| **2** | It holds for the **orders 6, 7, 8, 9 and 10**, for all A and all t. The difference of the two sides is at least t · ε · per J · v(A) with an explicit ε > 0, so for 0 < t ≤ ½ equality holds only for A = J | Orders [6 to 8](part1_orders_6_to_8.md), [9](part2_order_9.md), [10](part3_order_10.md): exact identities found by computer and checked with whole numbers and fractions | 22 and 23 December 2026, **new** |
+| **1** | The conjecture holds for **every order n ≥ 28,000**, for all A and all t | [Part 6](part6_large_orders.md), written proof. It uses results 3 and 4 and some scalar computations | 24 December 2026, **new**: the first explicit size that we know of |
+| **2** | It holds for the **orders 6, 7, 8, 9, 10 and 11**, for all A and all t. For the orders 6 to 10 the difference of the two sides is at least t · ε · per J · v(A) with an explicit ε > 0, so for 0 < t ≤ ½ equality holds only for A = J | Orders [6 to 8](part1_orders_6_to_8.md), [9](part2_order_9.md), [10](part3_order_10.md), [11](part8_order_11.md): exact identities found by computer and checked with whole numbers and fractions. Order 11 also uses results 3 and 4 | 22 to 24 December 2026, **new** |
 | **3** | **Far from J:** for every n ≥ 8 it holds if H(A) is at least a number H₁(n) between 1.452 and 1.803, for example 1.803 at order 8 and 1.454 for all orders from 1000 up. H(A) goes up to about n − ½ | [Part 4](part4_far_from_J.md), written proof with an exact certificate and sums in floating point with a safety margin, two programs | 23 December 2026, **new** |
 | **4** | **Near J:** for every n ≥ 11 it holds if v(A) is at most a number V₁(n) between .341 and .457 | [Part 5](part5_near_J.md), written proof with exact certificates | 23 and 24 December 2026, **new** |
 | **5** | **In between:** it holds for **fifteen classes** of matrices, listed below | [Part 7](part7_classes.md) and the [pages of the classes](proofs/), written proofs with computer checks | 23 and 24 December 2026, **new** |
@@ -105,13 +105,13 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 
 ## How the proofs work
 
-**1. Orders 6 to 10: a sum of squares.** It is enough to prove two inequalities at t = ½. For each of them we give an exact identity. One side is the difference that has to be nonnegative. The other side is an average of squares, multiplied by factors that cannot be negative. A computer found these identities. Checking them needs only whole numbers and fractions. At the orders 8 to 10 a known lower bound for permanents is used as well. [Part 1](part1_orders_6_to_8.md) · [Part 2](part2_order_9.md) · [Part 3](part3_order_10.md)
+**1. Orders 6 to 11: a sum of squares.** It is enough to prove two inequalities at t = ½. For each of them we give an exact identity. One side is the difference that has to be nonnegative. The other side is an average of squares, multiplied by factors that cannot be negative. A computer found these identities. Checking them needs only whole numbers and fractions. At the orders 8 to 11 a known lower bound for permanents is used as well. At order 11 the identities cover the matrices in the middle, and results 3 and 4 cover the others. [Part 1](part1_orders_6_to_8.md) · [Part 2](part2_order_9.md) · [Part 3](part3_order_10.md) · [Part 8](part8_order_11.md)
 
 **2. Far from J: a random matching.** The left side can be written as an average over random partial matchings of people and chairs. A local argument bounds this average by H(A). The permanent of A itself grows faster with H(A), so the inequality follows as soon as H(A) is large enough. [Part 4](part4_far_from_J.md)
 
 **3. Near J: a power series.** The left side is a polynomial in t. The terms up to degree eight, at order 11 up to degree nine, are controlled by exact certificates. From order 40 on, one set of certificates works for all orders at once. Theorems of Banach and of Carlen, Lieb and Loss bound all further terms. [Part 5](part5_near_J.md)
 
-**4. Large orders: one column after the other.** Take the random permutation with the largest entropy whose probabilities are A. Its entropy gives a lower bound for log(per A / per J). Keep a few special columns and replace all others by their average. Then undo the averaging one column at a time, in random order. Every step can only add to the bound, and we prove how much it adds on average. As soon as n ≥ 100,000, the sum is large enough for every matrix. [Part 6](part6_large_orders.md)
+**4. Large orders: one column after the other.** Take the random permutation with the largest entropy whose probabilities are A. Its entropy gives a lower bound for log(per A / per J). Keep a few special columns and replace all others by their average. Then undo the averaging one column at a time, in random order. Every step can only add to the bound, and we prove how much it adds on average. As soon as n ≥ 28,000, the sum is large enough for every matrix. [Part 6](part6_large_orders.md)
 
 **5. The classes in between.** The same entropy, and other lower bounds for the permanent, are compared with a number that is [enough for all t](proofs/enough.md). [Part 7](part7_classes.md)
 
@@ -119,9 +119,10 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 
 | Result | What a program checks | Arithmetic |
 |---|---|---|
-| **1** | The sum of the gains of all steps, for every possible H(A) | whole numbers rounded in the safe direction, a second program with decimal numbers rounded up or down |
+| **1** | The sum of the gains of all steps, for every possible H(A) | whole numbers rounded in the safe direction, a second program in floating point with every step rounded in the safe direction |
 | **1** | The constant .6221 that is enough for all t, and result 3, which is used here | floating point with a safety margin, two programs each |
 | **2** | Every identity, by comparing all coefficients, and that every quadratic form is positive | whole numbers and fractions |
+| **2** | At order 11 also results 3 and 4, for the matrices far from J and near J | as in the lines below |
 | **3** | The bound for the matching polynomial | exact certificate, two programs |
 | **3** | The sums that turn it into the numbers H₁(n) | floating point with a safety margin, two independent programs |
 | **4** | The certificates for the terms up to degree eight, and the numbers V₁(n) | whole numbers and fractions |
@@ -133,7 +134,7 @@ GitHub repeats a selection of the checks whenever the programs change. The badge
 
 ## What remains open
 
-**The orders from 11 up to 99,999, for general matrices.** For these orders the conjecture is proved here far from J, near J and for the fifteen classes. The remaining matrices lie in a bounded middle zone.
+**The orders from 12 up to 27,999, for general matrices.** For these orders the conjecture is proved here far from J, near J and for the fifteen classes. The remaining matrices lie in a bounded middle zone.
 
 The next steps are a proof for all orders without a gap, and a check of the proofs in Lean. If you find an error or an earlier proof, please open an issue.
 
@@ -143,7 +144,7 @@ The next steps are a proof for all orders without a gap, and a check of the proo
 |---|---|
 | [ONE_PAGER.md](ONE_PAGER.md) | Illustrated guide for a general audience |
 | [part0_intro.md](part0_intro.md) | Introduction, exact statements, what was known, references |
-| [part1_orders_6_to_8.md](part1_orders_6_to_8.md) · [part2_order_9.md](part2_order_9.md) · [part3_order_10.md](part3_order_10.md) | Result 2: proofs |
+| [part1_orders_6_to_8.md](part1_orders_6_to_8.md) · [part2_order_9.md](part2_order_9.md) · [part3_order_10.md](part3_order_10.md) · [part8_order_11.md](part8_order_11.md) | Result 2: proofs |
 | [part4_far_from_J.md](part4_far_from_J.md) | Result 3: proof |
 | [part5_near_J.md](part5_near_J.md) | Result 4: proof |
 | [part6_large_orders.md](part6_large_orders.md) | Result 1: proof |

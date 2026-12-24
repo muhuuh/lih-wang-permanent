@@ -9,18 +9,19 @@ Every program is started inside its own folder. It reads only files of this repo
 | [orders6to8](orders6to8) | the exact identities for the orders 6, 7 and 8, by two methods for order 6, order 7 and the curvature at order 8 | [Part 1](../part1_orders_6_to_8.md) |
 | [order9](order9) | the seven exact identities for order 9 | [Part 2](../part2_order_9.md) |
 | [order10](order10) | the five exact identities for order 10, and that the names of the graphs are different | [Part 3](../part3_order_10.md) |
+| [order11](order11) | the four exact identities for order 11, their lines and remainders, and the names of the graphs up to 11 edges | [Part 8](../part8_order_11.md) |
 | [far](far) | the certificate for the matching polynomial and the numbers H₁(n), each with two independent programs | [Part 4](../part4_far_from_J.md) |
-| [near](near) | the identities up to degree eight for the orders 12 to 39 and for all orders from 40 up, the numbers V₁(n), order 11 and the convexity close to J | [Part 5](../part5_near_J.md) |
-| [large](large) | the sum of the gains for the orders from 100,000 up, with two independent programs | [Part 6](../part6_large_orders.md) |
+| [near](near) | the identities up to degree eight for the orders 12 to 39 and for all orders from 40 up, the numbers V₁(n), order 11 near J and the convexity close to J | [Part 5](../part5_near_J.md) |
+| [large](large) | the sum of the gains for the orders from 28,000 up, with two independent programs | [Part 6](../part6_large_orders.md) |
 | [enough](enough) | which lower bound for per A is enough for all t | [Which lower bound is enough](../proofs/enough.md) |
 | [classes](classes) | the tables of the classes in between | [Part 7](../part7_classes.md) |
-| [common](common) | graph sums, used for the orders 9 and 10 | |
+| [common](common) | graph sums, used for the orders 9, 10 and 11 | |
 
 ## Data files
 
 | File | Content |
 |---|---|
-| `orders6to8/certificates`, `order9/certificates`, `order10/certificates`, `near/certificates` | the certificates: whole numbers and fractions as text. The formats are described at the end of parts 2 and 3 and in the programs |
+| `orders6to8/certificates`, `order9/certificates`, `order10/certificates`, `order11/certificates`, `near/certificates` | the certificates: whole numbers and fractions as text. The formats are described at the end of parts 2, 3 and 8 and in the programs |
 | `far/matching_bound.json` | the certificate of Theorem 4.1 |
 | `far/limits.txt` | the numbers H₁(n) of Theorem 3 for the orders 8 to 1000 |
 | `near/limits.txt` | the numbers V₁(n) of Theorem 4 for the orders 11 to 1000 |

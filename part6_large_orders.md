@@ -1,4 +1,4 @@
-# Part 6. Every order from 100,000 up
+# Part 6. Every order from 28,000 up
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
@@ -10,13 +10,13 @@ Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be
 \mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\,\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\qquad\text{(LW)}
 ```
 
-**Theorem 1.** (LW) holds for every $`n\ge100000`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
+**Theorem 1.** (LW) holds for every $`n\ge28000`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
 
-There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. For general matrices of the orders from 11 up to 99,999 the inequality remains open.
+There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. For general matrices of the orders from 12 up to 27,999 the inequality remains open.
 
 **Plan.** Matrices close to $`J`$ and matrices far from $`J`$ are covered by Propositions 1 and 2. In between it is enough to prove $`\log(\mathrm{per}\,A/\mathrm{per}\,J)\ge .6221\,H(A)`$, where $`H`$ is a relative entropy defined below (Proposition 3). The left side is at least the *score* $`G(A)`$, which is computed from the random permutation with the largest entropy whose probabilities are $`A`$.
 
-Put a few columns with the largest shares of $`H`$ first and replace all other columns by their average. For this matrix the score is at least the share of the first columns (section 4). Now undo the averaging one column after the other, in random order. The score never falls. Section 5 bounds the covariance of the unused rows, section 6 bounds the gain of one step and the part of the first columns in its errors, and section 7 averages this gain over the random order. The errors are small unless the number of the columns that are still averaged is a small part of $`n`$. So only the last steps are lost, and for $`n\ge100000`$ the sum of all gains is large enough (sections 8 and 9).
+Put a few columns with the largest shares of $`H`$ first and replace all other columns by their average. For this matrix the score is at least the share of the first columns (section 4). Now undo the averaging one column after the other, in random order. The score never falls. Section 5 bounds the covariance of the unused rows, section 6 bounds the gain of one step and the part of the first columns in its errors, and section 7 averages this gain over the random order. The errors are small unless the number of the columns that are still averaged is a small part of $`n`$. So only the last steps are lost, and for $`n\ge28000`$ the sum of all gains is large enough (sections 8 and 9).
 
 ## 2. Notation
 
@@ -54,7 +54,7 @@ We write $`P(A)=\mathrm{per}\,A/d_n`$. For a vector $`x`$ let $`D_x`$ be the dia
 
 **Proposition 1 (near $`J`$).** Let $`n\ge1000`$ and $`v\le .408`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Part 5](part5_near_J.md)
 
-**Proposition 2 (far from $`J`$).** Let $`n\ge1000`$ and $`H(A)\ge1.4532`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Part 4](part4_far_from_J.md)
+**Proposition 2 (far from $`J`$).** Let $`n\ge1000`$ and $`H(A)\ge1.454`$. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Part 4](part4_far_from_J.md)
 
 **Proposition 3 (sufficient lower bounds).** Let $`n\ge1000`$ and let one of the following hold:
 
@@ -67,7 +67,7 @@ Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. [Which lower bound is en
 
 **Proposition 4 (score).** $`G(A)\le\log P(A)`$. [The entropy score](proofs/score.md)
 
-**Reduction.** If $`v\le.408`$, Proposition 1 applies. If $`v\gt.408`$, then $`H(A)\gt.204`$ by (2.2). If $`H(A)\ge1.4532`$, Proposition 2 applies. So let
+**Reduction.** If $`v\le.408`$, Proposition 1 applies. If $`v\gt.408`$, then $`H(A)\gt.204`$ by (2.2). If $`H(A)\ge1.454`$, Proposition 2 applies. So let
 
 ```math
 .204\lt H(A)\lt1.455 .\qquad\text{(3.1)}
@@ -130,7 +130,7 @@ h_j=s^j-z,\qquad\Delta_j=C_j-C,\qquad w_j=C_j[t^j],\qquad M_j=D_{a_j}-a_ja_j^\to
 The following facts are proved in sections 1 to 3 of the page [a common lower bound for the backward steps](proofs/common_curvature.md), in the parts that need no condition on the entries.
 
 1. $`a_{ij}=s^j_it^j_i`$, $`h_j=C_jt^j\ge0`$ and $`\sum_ih_{ij}=1`$.
-2. $`C`$ and $`C_j`$ are positive semidefinite with nonnegative entries. Their row sums are $`C\mathbf 1=z`$ and $`C_j\mathbf 1=s^j`$. The diagonal entries of $`C_j`$ are $`(s^j_i)^2`$.
+2. $`C`$ and $`C_j`$ are positive semidefinite with nonnegative entries. Their row sums are $`C\mathbf 1=z`$ and $`C_j\mathbf 1=s^j`$. The diagonal entries of $`C`$ are $`z_i^2`$, those of $`C_j`$ are $`(s^j_i)^2`$.
 3. For every $`j\in T`$ there is a symmetric trilinear form $`\mathcal B_j(x,y,y')`$ with $`\mathcal B_j(\mathbf 1,y,y')=y^\top C_jy'`$, with $`0\le \mathcal B_j(x,y,y)\le\beta\,C_j[y]`$ for $`0\le x\le\beta\mathbf 1`$, and with
 
 ```math
@@ -141,39 +141,51 @@ The following facts are proved in sections 1 to 3 of the page [a common lower bo
 
 In fact $`\mathcal B_j(x,y,y')`$ is half the third derivative of the logarithm of the generating polynomial of the unused rows at $`\mathbf 1`$, in the directions $`x,y,y'`$.
 
-**Lemma 6.** Let $`x\in\mathbb R^n`$ with $`|x_i|\le L`$ for all $`i`$, and let all $`x_i`$ lie in an interval of length $`2L'`$. Then
+**Lemma 6.** Let $`B\ge2`$, and let all entries of $`x\in\mathbb R^n`$ lie between $`-1`$ and $`B-1`$. Then
 
 ```math
-C[x]\ \ge\ \sum_iz_i^2x_i^2-8LL'\sum_{j\in T}w_j .\qquad\text{(5.2)}
+C[x]\ \ge\ \sum_iz_i^2x_i^2-B^2\sum_{j\in T}w_j .\qquad\text{(5.2)}
 ```
 
-*Proof.* Put $`y=D_z^{-1}Cx`$, $`\zeta=D_zx`$ and $`R=\sum_{j\in T}a_ja_j^\top`$. Insert $`C_j=C+\Delta_j`$, $`Cx=D_zy`$ and $`D_z=D_{s^j}-D_{h_j}`$ into fact 4 applied to $`x`$. Since $`D_z+\sum_jD_{a_j}`$ is the identity matrix $`I`$, this gives
+*Proof.* *Notation.* Let $`\mathbf A`$ be the matrix with the columns $`a_j`$, $`j\in T`$. Put $`y=D_z^{-1}Cx`$, $`\zeta=D_zx`$, $`\eta_j=h_j^\top x`$ and $`d_{ij}=t^j_ih_{ij}\ge0`$. So $`\sum_id_{ij}=w_j`$. Let $`F_j(x)`$ be the vector with the entries $`t^j_i\,\mathcal B_j(t^j,x,\mathbf e_i)`$, where $`\mathbf e_i`$ is the $`i`$-th unit vector.
+
+*An exact formula.* For every vector $`g`$ we have $`M_jD_{s^j}^{-1}g=D_{t^j}g-(g^\top t^j)\,a_j`$. For $`g=C_jx`$ the last bracket is $`\eta_j`$, since $`C_jt^j=h_j`$. By (5.1) $`C_jx=Cx+\Delta_jx=D_zy+2\mathcal B_j(t^j,x,\cdot)-\eta_jh_j`$. Finally $`D_{t^j}D_z=D_{t^j}(D_{s^j}-D_{h_j})=D_{a_j}-D_{d_j}`$. Together
 
 ```math
-\zeta=(I-R)y+e,\qquad e=\sum_{j\in T}M_jD_{s^j}^{-1}\big(\Delta_jx-D_{h_j}y\big).\qquad\text{(5.3)}
+D_{t^j}C_jx=D_{a_j}y+E_j,\qquad E_j=2F_j(x)-D_{d_j}(y+\eta_j\mathbf 1).\qquad\text{(5.3)}
 ```
 
-*The error e.* If a constant is added to $`x`$, the same constant is added to $`y`$, and $`e`$ does not change because $`\Delta_j\mathbf 1=s^j-z=h_j`$. So for the estimate of $`e`$ we may assume $`|x_i|\le L'`$. Then $`|y_i|\le L'`$, because $`C`$ has nonnegative entries and row sums $`z_i`$. For a vector $`g`$ the entries of $`M_jD_{s^j}^{-1}g`$ are $`t^j_ig_i-a_{ij}\sum_mt^j_mg_m`$, and $`\sum_ia_{ij}=1`$. So the sum of their absolute values is at most $`2\sum_it^j_i|g_i|`$. Here
+Put $`E=\sum_{j\in T}E_j`$. Fact 4 applied to $`x`$ says $`\zeta=D_zy+\sum_j(D_{a_j}y+E_j-\eta_ja_j)`$. Since $`z+\sum_ja_j=\mathbf 1`$, this is $`\zeta=y+E-\mathbf A\eta`$. The sum of all entries in (5.3) gives $`\eta_j=a_j^\top y+\mathbf 1^\top E_j`$. Put $`u=\mathbf A\eta-\zeta`$. As $`C[x]=\zeta^\top y=\|\zeta\|^2+\zeta^\top(\mathbf A\eta-E)`$ and $`a_j^\top\zeta=\eta_j-\mathbf 1^\top E_j+a_j^\top(E-\mathbf A\eta)`$, we get
 
 ```math
-\sum_it^j_ih_{ij}|y_i|\le L'w_j,\qquad\sum_it^j_i|(\Delta_jx)_i|=r^\top\Delta_jx ,
+C[x]-\|\zeta\|^2=\|\eta\|^2-\|\mathbf A\eta\|^2+\sum_{j\in T}E_j^\top(u-\eta_j\mathbf 1) .\qquad\text{(5.4)}
 ```
 
-where $`r`$ is the vector $`t^j`$ with suitable signs. From fact 3 with $`x+L'\mathbf 1`$ in place of $`x`$ we get $`|\mathcal B_j(x,y',y')|\le L'C_j[y']`$ for all $`y'`$. By Cauchy's inequality and the symmetry of $`\mathcal B_j`$
+The first difference is nonnegative, because $`\mathbf A`$ is a part of a doubly stochastic matrix and has norm at most 1.
+
+*One column.* Fix $`j`$, and put $`r=u-\eta_j\mathbf 1`$, $`D=\sum_id_{ij}r_i^2`$ and $`c=\frac B2-1`$. The entries of $`x-c\mathbf 1`$ lie between $`-\frac B2`$ and $`\frac B2`$. Since $`\mathcal B_j(t^j,\mathbf 1,\mathbf e_i)=(C_jt^j)_i=h_{ij}`$, we have $`F_j(x)=F_j(x-c\mathbf 1)+c\,d_j`$, where $`d_j`$ is the vector with the entries $`d_{ij}`$. With $`\eta_j=u_i-r_i`$
 
 ```math
-|\mathcal B_j(t^j,r,x)|=|\mathcal B_j(x,r,t^j)|\le L'\sqrt{C_j[r]\,C_j[t^j]}\le L'w_j ,
+E_j^\top r=2F_j(x-c\mathbf 1)^\top r-\sum_id_{ij}r_i\,(y_i+u_i-2c)+D .\qquad\text{(5.5)}
 ```
 
-because $`C_j`$ has nonnegative entries and so $`C_j[r]\le C_j[t^j]`$. Further $`|h_j^\top r|\le h_j^\top t^j=w_j`$ and $`|h_j^\top x|\le L'`$. By (5.1) $`|r^\top\Delta_jx|\le3L'w_j`$. Altogether $`\sum_i|e_i|\le8L'\sum_{j\in T}w_j`$.
-
-*The main term.* Now let $`x`$ be the given vector again. By (5.3)
+*The first term.* It is $`2\mathcal B_j(x-c\mathbf 1,\,t^j,\,D_{t^j}r)`$. By fact 3 with $`x-c\mathbf 1+\frac B2\mathbf 1`$, which lies between $`0`$ and $`B\mathbf 1`$, we have $`|\mathcal B_j(x-c\mathbf 1,y',y')|\le\frac B2C_j[y']`$ for all $`y'`$. By Cauchy's inequality $`|\mathcal B_j(x-c\mathbf 1,y',y'')|\le\frac B2\sqrt{C_j[y']\,C_j[y'']}`$. Moreover $`C_j[t^j]=w_j`$, and since $`C_j`$ has nonnegative entries and $`2r_ir_m\le r_i^2+r_m^2`$,
 
 ```math
-C[x]-\|\zeta\|^2=\zeta^\top(y-\zeta)=\zeta^\top(Ry-e)=y^\top(R-R^2)y+e^\top(Ry-\zeta).
+C_j[D_{t^j}r]\le\sum_ir_i^2\,t^j_i\,(C_jt^j)_i=D .
 ```
 
-The matrix $`R`$ is positive semidefinite, has nonnegative entries and the row sums $`1-z_i`$. So $`0\preceq R\preceq I`$, and the first term is nonnegative. Also $`|(Ry)_i-\zeta_i|\le(1-z_i)L+z_iL=L`$. This proves (5.2). $`\square`$
+So the first term is at least $`-B\sqrt{w_jD}`$.
+
+*The second term.* The entry $`C_{ii}=z_i^2`$ contributes $`z_ix_i`$ to $`y_i`$, and this cancels in
+
+```math
+y_i+u_i=\sum_{m\ne i}\frac{C_{im}}{z_i}x_m+\sum_{j'\in T}a_{ij'}\eta_{j'} .
+```
+
+All weights on the right are nonnegative. The first ones have the sum $`1-z_i`$, and so have the second ones. Every $`\eta_{j'}`$ is a mean of entries of $`x`$. Hence $`y_i+u_i`$ lies between $`-2(1-z_i)`$ and $`2(1-z_i)(B-1)`$. Subtract $`2c=B-2`$. The lower end becomes $`-(B-2z_i)`$, and the upper end $`B-2z_i(B-1)\le B-2z_i`$. So $`|y_i+u_i-2c|\le B`$, and by Cauchy's inequality the second term is at least $`-B\sum_id_{ij}|r_i|\ge-B\sqrt{w_jD}`$.
+
+Altogether $`E_j^\top r\ge D-2B\sqrt{w_jD}\ge-B^2w_j`$. Insert this in (5.4). $`\square`$
 
 ## 6. One step
 
@@ -198,7 +210,7 @@ Put $`\Lambda(y)=\frac{y-\log(1+y)}{y^2}=\int_0^1\frac x{1+xy}\,dx`$. This funct
 ```math
 \begin{aligned}
 \mathcal E_j(w,W)={}&\frac{2(1-p)}l\Big[w+\frac n{4(B-1)}\Big\|b_j-\frac Bl(z-p\mathbf 1)\Big\|^2\Big]+\frac2l\sqrt{\sigma\Big(v_j+\frac1n\Big)}\\
-&+\frac{2B}l\,w+\frac{4B(B-1)}{l^2}\,W .
+&+\frac{2B}l\,w+\frac{B^2}{l^2}\,W .
 \end{aligned}\qquad\text{(6.2)}
 ```
 
@@ -210,10 +222,10 @@ Put $`\Lambda(y)=\frac{y-\log(1+y)}{y^2}=\int_0^1\frac x{1+xy}\,dx`$. This funct
 w_j=C_j[t]\ \ge\ \|a_j\|^2+C_j[x]-\sum_is_i^2x_i^2\ \ge\ \|a_j\|^2+C[x]-\sum_is_i^2x_i^2 .
 ```
 
-*Step 2.* Apply Lemma 6 to $`x-\frac1l\mathbf 1`$. Its entries lie in $`[-\frac1l,\frac{B-1}l]`$, so $`L=\frac{B-1}l`$ and $`L'=\frac B{2l}`$. Since $`C\mathbf 1=z`$ and $`\sum z_i=l`$, we have $`C[x]=C[x-\frac1l\mathbf 1]+\frac2l\sum z_ix_i-\frac1l`$. Together
+*Step 2.* Apply Lemma 6 to $`l\,x-\mathbf 1`$, whose entries lie between $`-1`$ and $`B-1`$, and divide by $`l^2`$. Since $`C\mathbf 1=z`$ and $`\sum z_i=l`$, we have $`C[x]=C[x-\frac1l\mathbf 1]+\frac2l\sum z_ix_i-\frac1l`$. Together
 
 ```math
-w_j\ge\|a_j\|^2+\frac2l\sum_iz_i(1-z_i)x_i-\frac1{l^2}\sum_iz_i(1-z_i)-\sum_i(s_i^2-z_i^2)x_i^2-\frac{4B(B-1)}{l^2}W .
+w_j\ge\|a_j\|^2+\frac2l\sum_iz_i(1-z_i)x_i-\frac1{l^2}\sum_iz_i(1-z_i)-\sum_i(s_i^2-z_i^2)x_i^2-\frac{B^2}{l^2}W .
 ```
 
 By Cauchy's inequality $`\sum z_i^2\ge\frac{l^2}n`$, so $`\sum z_i(1-z_i)\le l(1-p)`$. Further $`s_i^2-z_i^2=h_i(s_i+z_i)\le2h_i`$ and $`x_i^2\le\frac Bl\,t_i`$. So the sum with $`s_i^2-z_i^2`$ is at most $`\frac{2B}l\sum h_it_i=\frac{2B}l\,w_j`$.
@@ -221,7 +233,7 @@ By Cauchy's inequality $`\sum z_i^2\ge\frac{l^2}n`$, so $`\sum z_i(1-z_i)\le l(1
 *Step 3.* As $`\frac{1-p}l=\frac1l-\frac1n`$ and $`\frac1{l+1}\le\frac1l`$, Step 2 gives
 
 ```math
-Q_j\ \ge\ v_j-\frac2l\Big[(1-p)-\sum_iz_i(1-z_i)x_i\Big]-\frac{2B}l\,w_j-\frac{4B(B-1)}{l^2}W .
+Q_j\ \ge\ v_j-\frac2l\Big[(1-p)-\sum_iz_i(1-z_i)x_i\Big]-\frac{2B}l\,w_j-\frac{B^2}{l^2}W .
 ```
 
 *Step 4.* Let $`\tau=1-\sum z_ix_i`$. Since $`0\le z_ix_i\le s_it_i=a_{ij}`$, Cauchy's inequality gives
@@ -272,7 +284,7 @@ N\,E\,g_j\ \ge\ H\,\lambda(a)\,\max\Big(0,\ \frac q{\kappa(a)}-\mathcal D(t,B)\B
 
 ```math
 \begin{aligned}
-\mathcal D(t,B)={}&2\sqrt{\frac{\Phi(1/V+q)}N}+\frac{2(1-p)\Psi}{Nt}+\frac{2B\Psi}{Nt}+\frac{4B(B-1)}{Nt^2}\big(\mathcal K+(1-t)\Psi\big)\\
+\mathcal D(t,B)={}&2\sqrt{\frac{\Phi(1/V+q)}N}+\frac{2(1-p)\Psi}{Nt}+\frac{2B\Psi}{Nt}+\frac{B^2}{Nt^2}\big(\mathcal K+(1-t)\Psi\big)\\
 &+\frac{(1-p)n}{2Nt(B-1)}\Big(q+\frac{2Bq}{N-1}+\frac{B^2\Phi}N\Big).
 \end{aligned}\qquad\text{(7.3)}
 ```
@@ -321,44 +333,38 @@ For $`l=N`$ the matrix $`A^F`$ is the one of Lemma 5. For $`l=1`$ nothing is ave
 
 ## 9. The numbers
 
-It remains to show that for $`n\ge100000`$ and every $`H`$ in (3.1) the right side of (8.1) is larger than the number needed in Proposition 3, for a suitable $`k`$ and for every possible share $`b`$. By (2.2) the first three lines of Proposition 3 may be used for $`H\le.225`$, $`.25`$ and $`.275`$.
+It remains to show that for $`n\ge28000`$ and every $`H`$ in (3.1) the right side of (8.1) is larger than the number needed in Proposition 3, for a suitable $`k`$ and for every possible share $`b`$. By (2.2) the first three lines of Proposition 3 may be used for $`H\le.225`$, $`.25`$ and $`.275`$.
 
-* **The order.** For fixed $`k,H,b,t,B`$ the numbers $`\frac1N,\frac nN,\frac n{n-1},\frac N{N-1},\frac1p,\Omega`$ and $`\frac{(1-p)n}N=\frac nN-t`$ fall when $`n`$ rises. So $`n=100000`$ is the worst case.
-* **Cells.** The range of $`H`$ is divided into intervals, each with one $`k`$ between 4 and 25. The range of $`b`$ is divided into intervals of length .02. On a cell $`a`$ is taken at the upper ends of $`H`$ and $`b`$. This is the unfavourable direction, since $`\lambda(a)`$ falls and $`\kappa(a)`$ rises with $`a`$. In $`\mathcal D`$ and in the last term of (8.1) $`H`$ is taken at the lower end, $`b`$ at the upper and $`q`$ at the lower end of $`b`$, each in the unfavourable direction. With these numbers fixed, $`b+\lambda(a)(\int\max(0,\frac{1-b}{\kappa(a)}-\dots)-\frac1N)`$ does not fall when $`b`$ rises, because $`\lambda(a)\le1\le \kappa(a)`$. So here the lower end of $`b`$ is taken.
-* **Large shares.** For $`b\ge.73`$ Lemma 5 is enough, because the gains are nonnegative: $`b-\frac{k^2}{4nNH}\gt.725`$.
-* **The integral.** The interval $`[0,1]`$ is divided into 256 or 300 parts. On each part $`\psi`$ is at least its value at the left end, for any choice of $`B`$, and the first part counts as 0.
+* **The order.** For fixed $`k,H,b,t,B`$ the numbers $`\frac1N,\frac nN,\frac n{n-1},\frac N{N-1},\frac1p,\Omega`$ and $`\frac{(1-p)n}N=\frac nN-t`$ fall when $`n`$ rises. So $`n=28000`$ is the worst case.
+* **Cells.** The range of $`H`$ is divided into intervals, each with one $`k`$ between 13 and 25. The range of $`b`$ is divided into intervals of length $`\frac1{144}`$, or of a third of this length where the room is small. On a cell $`a`$ is taken at the upper ends of $`H`$ and $`b`$. This is the unfavourable direction, since $`\lambda(a)`$ falls and $`\kappa(a)`$ rises with $`a`$. In $`\mathcal D`$ and in the last term of (8.1) $`H`$ is taken at the lower end, $`b`$ at the upper and $`q`$ at the lower end of $`b`$, each in the unfavourable direction. With these numbers fixed, $`b+\lambda(a)(\int\max(0,\frac{1-b}{\kappa(a)}-\dots)-\frac1N)`$ does not fall when $`b`$ rises, because $`\lambda(a)\le1\le \kappa(a)`$. So here the lower end of $`b`$ is taken.
+* **Large shares.** For $`b\ge\frac{92}{144}`$ Lemma 5 is enough, because the gains are nonnegative: $`b-\frac{k^2}{4nNH}\gt.638`$.
+* **The integral.** The interval $`[0,1]`$ is divided into 640 or 1536 parts. On each part $`\psi`$ is at least its value at the left end, for any choice of $`B`$, and the first part counts as 0.
 
-The result is, with the smallest value over all shares $`b`$:
+The result for the 66 intervals of $`H`$, put together in 15 groups, with the smallest value over all intervals of a group and all shares $`b`$ ([all intervals](verification/large/levels.txt)):
 
 | $`H`$ | $`k`$ | $`\frac{\log P(A)}H\ge`$ | needed |
 |---|---:|---|---|
-| .2040 to .2244 | 4 | .631664 | .599 |
-| .2244 to .2468 | 5 | .636874 | .607 |
-| .2468 to .2715 | 5 | .636383 | .615 |
-| .2715 to .2987 | 6 | .640076 | .6221 |
-| .2987 to .3285 | 6 | .639312 | .6221 |
-| .3285 to .3614 | 7 | .641885 | .6221 |
-| .3614 to .3975 | 7 | .640555 | .6221 |
-| .3975 to .4373 | 8 | .642148 | .6221 |
-| .4373 to .4810 | 8 | .640501 | .6221 |
-| .4810 to .5291 | 9 | .641373 | .6221 |
-| .5291 to .5820 | 10 | .641654 | .6221 |
-| .5820 to .6402 | 11 | .641414 | .6221 |
-| .6402 to .7043 | 12 | .640803 | .6221 |
-| .7043 to .7747 | 13 | .639870 | .6221 |
-| .7747 to .8522 | 14 | .638655 | .6221 |
-| .8522 to .9374 | 15 | .637186 | .6221 |
-| .9374 to 1.0311 | 17 | .636372 | .6221 |
-| 1.0311 to 1.1342 | 19 | .635029 | .6221 |
-| 1.1342 to 1.2476 | 20 | .632705 | .6221 |
-| 1.2476 to 1.3724 | 22 | .630796 | .6221 |
-| 1.3724 to 1.4550 | 24 | .630049 | .6221 |
+| .2040 to .2250 | 13 | .636419 | .599 |
+| .2250 to .2500 | 13 to 14 | .638034 | .607 |
+| .2500 to .2750 | 14 | .639401 | .615 |
+| .2750 to .3499 | 14 | .640378 | .6221 |
+| .3499 to .4451 | 15 | .641349 | .6221 |
+| .4451 to .5862 | 15 to 17 | .639342 | .6221 |
+| .5862 to .7989 | 17 to 19 | .634911 | .6221 |
+| .7989 to .9820 | 19 to 20 | .630776 | .6221 |
+| .9820 to 1.0888 | 21 | .628438 | .6221 |
+| 1.0888 to 1.1663 | 22 | .626815 | .6221 |
+| 1.1663 to 1.2437 | 22 to 23 | .625394 | .6221 |
+| 1.2437 to 1.2812 | 23 | .624584 | .6221 |
+| 1.2812 to 1.3398 | 23 to 24 | .624123 | .6221 |
+| 1.3398 to 1.3803 | 24 | .624117 | .6221 |
+| 1.3803 to 1.4550 | 24 to 25 | .623459 | .6221 |
 
 Every value is larger than the needed one. With Proposition 3 this proves (LW) for all positive $`A`$ in the range (3.1). With the reduction in section 3, Theorem 1 follows. $`\blacksquare`$
 
 ## 10. What is computed, and with which rounding
 
-* **Section 9.** The program [levels.py](programs/large/levels.py) computes with whole numbers, a number $`x`$ being stored as an integer close to $`10^9x`$, and every step is rounded in the safe direction. The table shows its results. The smallest room is .007949, at the upper end of $`H`$. The second program [levels_second.py](programs/large/levels_second.py) was written from the formulas on this page. It uses decimal numbers with 30 digits, rounded up or down, other cells and other values of $`B`$. Its smallest room is .008395.
+* **Section 9.** The program [levels.py](programs/large/levels.py) computes with whole numbers, a number $`x`$ being stored as an integer close to $`10^{12}x`$, and every step is rounded in the safe direction. The table shows its results. The smallest room is .001359, at the upper end of $`H`$. The second program [levels_second.py](programs/large/levels_second.py) was written by another agent from the formulas alone, without the first program. It computes in double precision, and after every operation the result is moved one step in the safe direction. It uses other cells, other values of $`k`$ and other values of $`B`$. Its smallest room is .001837.
 * **Proposition 1.** The certificates for the orders 2 to 8 are exact: integer matrices whose positive definiteness is checked by exact elimination, with exact bounds for the remainders. The bound for the orders from 9 on is computed in integers and fractions.
 * **Proposition 2.** The upper bound for the generating function of the subpermanents comes from an exact certificate with 34 pieces. The one-variable comparisons that follow are sums in double precision with a safety margin, carried out by two independent programs. The first covers $`H\ge1.4513`$, the second $`H\ge1.4532`$. For small $`t`$ Propositions 2 and 3 use the convexity of $`t\mapsto\mathrm{per}(J+t(A-J))`$ near $`J`$, which rests on [one more exact certificate](part5_near_J.md#57-convexity-close-to-j).
 * **Proposition 3.** The first three lines are exact comparisons of fractions. The number .6221 rests on sums in double precision with a safety margin, evaluated on cells that cover $`.2\le H\le1.71`$, by two independent programs. Above $`H=.45`$ both use the exact certificate named under Proposition 2.

@@ -247,7 +247,7 @@ For each single order from $`41`$ to $`1000`$, and for all $`n\ge1000`$ together
 1+P_A(1)-2P_A(\tfrac12)\ \ge\ \frac v{1000},\qquad P_A''(\tfrac12)\ \ge\ \frac v2 .
 ```
 
-So (LW) holds for these $`A`$ and all $`0\le t\le\frac12`$.
+So (LW) holds for these $`A`$ and all $`0\le t\le\frac12`$. [Part 8](part8_order_11.md) uses the first inequality and proves (LW) for all doubly stochastic matrices of order $`11`$.
 
 *Proof.* The last sentence follows as in Lemma 0.1. The curvature is used only for $`J+2t(A-J)`$ with $`0 \lt t\le\frac12`$, and these matrices lie in the same ball around $`J`$. Both inequalities have the form $`\sum_{k=2}^{11}w_k\gamma_k\ge\varepsilon v`$ with $`w_k=1-2^{1-k}`$ and $`w_k=k(k-1)2^{2-k}`$. By (4) $`|\gamma_{10}|\le\beta_{10}v`$ and $`|\gamma_{11}|\le\beta_{11}v`$ for $`v\le.43`$ with $`\beta_{10}=\frac{913069}{5000000}`$ and $`\beta_{11}=\frac{1120929}{50000000}`$, which is a comparison of rational numbers. Let $`\omega=w_{10}\beta_{10}+w_{11}\beta_{11}`$. The rest is the exact identity
 

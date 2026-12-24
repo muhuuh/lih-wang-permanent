@@ -40,9 +40,9 @@ P(t)\ \le\ 1+t\,(P(1)-1)\qquad(0\le t\le\tfrac12).
 
 ## 0.2 Results
 
-**Theorem 1.** (LW) holds for every order $`n\ge100000`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
+**Theorem 1.** (LW) holds for every order $`n\ge28000`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
 
-**Theorem 2.** (LW) holds for the orders $`n=6,7,8,9,10`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. More exactly,
+**Theorem 2.** (LW) holds for the orders $`n=6,7,8,9,10,11`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. For $`n\le10`$, more exactly,
 
 ```math
 (1-t)\mathrm{per}\,J+t\mathrm{per}\,A-\mathrm{per}\,\bigl((1-t)J+tA\bigr)\ \ge\ t\,\varepsilon_n\,\mathrm{per}\,J\ \|A-J\|_F^2 ,
@@ -52,13 +52,13 @@ P(t)\ \le\ 1+t\,(P(1)-1)\qquad(0\le t\le\tfrac12).
 |---|---|---|---|---|---|
 | $`\varepsilon_n`$ | 0.0171 | 0.0124 | 0.0349 | 0.0005 | 0.0216 |
 
-So for $`0 \lt t\le\frac12`$ equality holds only at $`A=J`$. ([Part 1](part1_orders_6_to_8.md), [part 2](part2_order_9.md), [part 3](part3_order_10.md))
+So for $`n\le10`$ and $`0 \lt t\le\frac12`$ equality holds only at $`A=J`$. ([Part 1](part1_orders_6_to_8.md), [part 2](part2_order_9.md), [part 3](part3_order_10.md), and [part 8](part8_order_11.md) for $`n=11`$)
 
 **Theorem 3 (far from J).** For every $`n\ge8`$, (LW) holds for all $`t`$ if $`H(A)\ge H_1(n)`$, where
 
 | $`n`$ | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
 |---|---|---|---|---|---|---|---|---|---|
-| $`H_1(n)`$ | 1.803 | 1.713 | 1.669 | 1.655 | 1.617 | 1.581 | 1.566 | 1.563 | 1.540 |
+| $`H_1(n)`$ | 1.803 | 1.713 | 1.669 | 1.651 | 1.617 | 1.581 | 1.566 | 1.563 | 1.540 |
 
 | $`n`$ | 18 | 20 | 25 | 30 | 40 | 60 | 100 | 300 | every $`n\ge1000`$ |
 |---|---|---|---|---|---|---|---|---|---|
@@ -100,7 +100,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 | Large entries in many rows and columns, in separate places, under conditions on the other entries | $`n\ge300`$ |
 | An arbitrary square block of up to $`\frac n{10}`$ rows and columns, from order 1000 on up to $`\frac n5`$, with conditions on the rest | $`n\ge160`$ |
 
-**Still open** is the inequality for general matrices of the orders $`11\le n \lt 100000`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
+**Still open** is the inequality for general matrices of the orders $`12\le n \lt 28000`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
 
 ## 0.3 What was known
 
@@ -110,11 +110,11 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 - **All large orders, without a value for “large”:** C. Davis [Da], 21 November 2026. The same author states the inequality for all orders and $`0\le t\le\frac1{32}`$, 12 December 2026. We have not checked these texts.
 - **Special matrices:** positive semidefinite matrices, and more generally normal matrices with eigenvalues in a small sector (Kopotun [Ko], 1996), matrices with at most two nonzero entries in every row and column (W. Li [Li], 2026), and matrices with $`\mathrm{per}\,A\ge2^{2-n}`$ ([Ca], 2026). The abstract of [US2], 2023, says that the conjecture is proved for order 6. The theorem in the text, Theorem 2.2, has extra conditions on $`A`$ and covers only $`t\le.2164`$.
 
-New here are Theorem 1, with an explicit size from which all orders are settled, Theorem 2 with the orders 6 to 10, Theorem 3, Theorem 4 and Theorem 5. "New" means that, in our searches up to 24 December 2026, we found no earlier proof. [Dates and searches](HISTORY.md#what-can-be-credited-to-this-work). If you know of an earlier proof of a part that we mark as new, please tell us.
+New here are Theorem 1, with an explicit size from which all orders are settled, Theorem 2 with the orders 6 to 11, Theorem 3, Theorem 4 and Theorem 5. "New" means that, in our searches up to 24 December 2026, we found no earlier proof. [Dates and searches](HISTORY.md#what-can-be-credited-to-this-work). If you know of an earlier proof of a part that we mark as new, please tell us.
 
 ## 0.4 Two inequalities that give all t
 
-The proofs for the orders 6 to 10 reduce the whole range of $`t`$ to two inequalities at $`t=\frac12`$.
+The proofs for the orders 6 to 11 reduce the whole range of $`t`$ to two inequalities at $`t=\frac12`$. At order 11 this is done for the matrices with $`H(A) \lt 1.651`$ ([section 8.1](part8_order_11.md#81-statement)).
 
 **Lemma 0.1.** Fix $`n`$, and let $`\varepsilon,\varepsilon'\ge0`$ be such that for every doubly stochastic $`A`$ of order $`n`$
 
@@ -194,7 +194,7 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 
 ## 0.6 How the proofs work
 
-**Orders 6 to 10.** Both inequalities of Lemma 0.1 are polynomial inequalities for matrices $`X=nA-1`$ with zero line sums and entries at least $`-1`$. For each of them we give an exact identity. Its right side is an average over all permutations of rows and columns and over transposition, and every term is a square times factors that are nonnegative for doubly stochastic matrices. From order 8 on, some terms also use the lower bound of Proposition 0.3. A computer found the identities. Checking them needs only whole numbers and fractions.
+**Orders 6 to 11.** Both inequalities of Lemma 0.1 are polynomial inequalities for matrices $`X=nA-1`$ with zero line sums and entries at least $`-1`$. For each of them we give an exact identity. Its right side is an average over all permutations of rows and columns and over transposition, and every term is a square times factors that are nonnegative for doubly stochastic matrices. From order 8 on, some terms also use the lower bound of Proposition 0.3. A computer found the identities. Checking them needs only whole numbers and fractions. At order 11 the identities cover the matrices in the middle. Theorem 3 covers those far from $`J`$, and a certificate of part 5 those near $`J`$.
 
 **Far from J.** The permanent on the segment is an integral over the matching polynomial of $`A`$. A local argument for a random matching, in the style of the occupancy method of Davies, Jenssen, Perkins and Roberts [DJPR], bounds that polynomial by $`H(A)`$. Together with Corollary 0.6 this gives the inequality for all $`t`$ as soon as $`H(A)`$ is large enough.
 
@@ -202,11 +202,11 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 
 **The classes in between.** For each class the permanent of $`A`$ is bounded from below, and the bound is compared with a number that is [enough](proofs/enough.md) for all $`t`$. Most of these bounds use the [entropy score](proofs/score.md): the largest entropy of a random permutation whose row to column probabilities are $`A`$.
 
-**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. A few columns come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. For $`n\ge100000`$ the losses are small enough.
+**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. A few columns come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. For $`n\ge28000`$ the losses are small enough.
 
 ## 0.7 What a reader has to trust
 
-- **Theorem 2.** Lemma 0.1, the exact identities in the certificate files, and, for orders 8 to 10, the cited theorems T1 to T3. For orders 6 and 7 no theorem is cited. At orders 9 and 10 the cited theorems are used only for $`v(A) \gt \frac32`$.
+- **Theorem 2.** Lemma 0.1, the exact identities in the certificate files, and, for orders 8 to 11, the cited theorems T1 to T3. For orders 6 and 7 no theorem is cited. In the identities of the orders 9 to 11 the cited theorems are used only for $`v(A) \gt \frac32`$. Order 11 also uses Theorem 3, with everything listed for it in the next line, and [Proposition 5.10](part5_near_J.md#56-order-11), which needs the inequality of Carlen, Lieb and Loss [CLL].
 - **Theorem 3.** T1 to T3, the negative dependence of balls in boxes [JP, DR], exact certificates for the matching bound, and sums evaluated in floating point with a safety margin. The convexity close to $`J`$ ([Proposition 5.11](part5_near_J.md#57-convexity-close-to-j)) also needs the inequality of Carlen, Lieb and Loss [CLL], two bounds of Y. Lavi [Lavi, Lemmas 3.1 and 3.2] and exact certificates. Beyond order 1000 also the theorem of Heilmann and Lieb [HL].
 - **Theorem 4.** Banach's theorem [Ba], the inequality of Carlen, Lieb and Loss [CLL] for permanents, and exact certificates.
 - **Theorem 5.** Theorems 3 and 4, the square Bethe bound T3, and for each class the arguments on its page. Many scalar comparisons are done with fractions or intervals, some with floating point and a safety margin. Each page says which.

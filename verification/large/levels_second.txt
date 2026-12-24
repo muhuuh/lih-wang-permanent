@@ -1,35 +1,66 @@
 $ python levels_second.py
-H from 0.204 to 0.2145  k = 4  G/H >= 0.633465  needed 0.599
-H from 0.2145 to 0.225  k = 5  G/H >= 0.638778  needed 0.599
-H from 0.225 to 0.2375  k = 5  G/H >= 0.638453  needed 0.607
-H from 0.2375 to 0.25  k = 5  G/H >= 0.638323  needed 0.607
-H from 0.25 to 0.2625  k = 5  G/H >= 0.638115  needed 0.615
-H from 0.2625 to 0.275  k = 5  G/H >= 0.637837  needed 0.615
-H from 0.275 to 0.29  k = 6  G/H >= 0.641607  needed 0.6221
-H from 0.29 to 0.305  k = 6  G/H >= 0.641308  needed 0.6221
-H from 0.305 to 0.32  k = 6  G/H >= 0.640941  needed 0.6221
-H from 0.32 to 0.34  k = 6  G/H >= 0.639995  needed 0.6221
-H from 0.34 to 0.36  k = 7  G/H >= 0.642965  needed 0.6221
-H from 0.36 to 0.385  k = 7  G/H >= 0.641827  needed 0.6221
-H from 0.385 to 0.41  k = 8  G/H >= 0.643986  needed 0.6221
-H from 0.41 to 0.44  k = 8  G/H >= 0.642717  needed 0.6221
-H from 0.44 to 0.47  k = 8  G/H >= 0.641639  needed 0.6221
-H from 0.47 to 0.505  k = 9  G/H >= 0.642852  needed 0.6221
-H from 0.505 to 0.54  k = 10  G/H >= 0.643823  needed 0.6221
-H from 0.54 to 0.58  k = 10  G/H >= 0.642227  needed 0.6221
-H from 0.58 to 0.62  k = 11  G/H >= 0.642705  needed 0.6221
-H from 0.62 to 0.665  k = 12  G/H >= 0.642636  needed 0.6221
-H from 0.665 to 0.71  k = 12  G/H >= 0.641084  needed 0.6221
-H from 0.71 to 0.76  k = 13  G/H >= 0.640770  needed 0.6221
-H from 0.76 to 0.815  k = 14  G/H >= 0.640238  needed 0.6221
-H from 0.815 to 0.87  k = 15  G/H >= 0.639644  needed 0.6221
-H from 0.87 to 0.93  k = 16  G/H >= 0.638776  needed 0.6221
-H from 0.93 to 1  k = 17  G/H >= 0.637536  needed 0.6221
-H from 1 to 1.07  k = 18  G/H >= 0.636311  needed 0.6221
-H from 1.07 to 1.145  k = 19  G/H >= 0.634922  needed 0.6221
-H from 1.145 to 1.225  k = 20  G/H >= 0.633506  needed 0.6221
-H from 1.225 to 1.31  k = 22  G/H >= 0.632438  needed 0.6221
-H from 1.31 to 1.4  k = 23  G/H >= 0.630828  needed 0.6221
-H from 1.4 to 1.455  k = 25  G/H >= 0.630495  needed 0.6221
-smallest room 0.008395
+n >= 28000. Lower bounds for G(A)/H(A) and what is needed
+H from 0.204000 to 0.211139  k = 13  G/H >= 0.637190 (at the share 0.1050, a = 0.0598)  needed 0.5990  ok
+H from 0.211139 to 0.218528  k = 13  G/H >= 0.637791 (at the share 0.1050, a = 0.0608)  needed 0.5990  ok
+H from 0.218528 to 0.225000  k = 13  G/H >= 0.638450 (at the share 0.1100, a = 0.0631)  needed 0.5990  ok
+H from 0.225000 to 0.232874  k = 13  G/H >= 0.638798 (at the share 0.1100, a = 0.0642)  needed 0.6070  ok
+H from 0.232874 to 0.241024  k = 13  G/H >= 0.639288 (at the share 0.1100, a = 0.0653)  needed 0.6070  ok
+H from 0.241024 to 0.250000  k = 13  G/H >= 0.639703 (at the share 0.1150, a = 0.0679)  needed 0.6070  ok
+H from 0.250000 to 0.258749  k = 13  G/H >= 0.640177 (at the share 0.1150, a = 0.0691)  needed 0.6150  ok
+H from 0.258749 to 0.267805  k = 14  G/H >= 0.640561 (at the share 0.1200, a = 0.0692)  needed 0.6150  ok
+H from 0.267805 to 0.275000  k = 14  G/H >= 0.641066 (at the share 0.1200, a = 0.0701)  needed 0.6150  ok
+H from 0.275000 to 0.284625  k = 14  G/H >= 0.641156 (at the share 0.1200, a = 0.0713)  needed 0.6221  ok
+H from 0.284625 to 0.294586  k = 14  G/H >= 0.641445 (at the share 0.1250, a = 0.0740)  needed 0.6221  ok
+H from 0.294586 to 0.304896  k = 14  G/H >= 0.641690 (at the share 0.1250, a = 0.0752)  needed 0.6221  ok
+H from 0.304896 to 0.315567  k = 15  G/H >= 0.641873 (at the share 0.1250, a = 0.0740)  needed 0.6221  ok
+H from 0.315567 to 0.326611  k = 15  G/H >= 0.642060 (at the share 0.1300, a = 0.0767)  needed 0.6221  ok
+H from 0.326611 to 0.338042  k = 15  G/H >= 0.642215 (at the share 0.1300, a = 0.0780)  needed 0.6221  ok
+H from 0.338042 to 0.349873  k = 15  G/H >= 0.642336 (at the share 0.1300, a = 0.0794)  needed 0.6221  ok
+H from 0.349873 to 0.362118  k = 15  G/H >= 0.642415 (at the share 0.1350, a = 0.0822)  needed 0.6221  ok
+H from 0.362118 to 0.374792  k = 15  G/H >= 0.642460 (at the share 0.1350, a = 0.0836)  needed 0.6221  ok
+H from 0.374792 to 0.387909  k = 15  G/H >= 0.642470 (at the share 0.1350, a = 0.0851)  needed 0.6221  ok
+H from 0.387909 to 0.401485  k = 15  G/H >= 0.642444 (at the share 0.1400, a = 0.0881)  needed 0.6221  ok
+H from 0.401485 to 0.415536  k = 16  G/H >= 0.642384 (at the share 0.1400, a = 0.0868)  needed 0.6221  ok
+H from 0.415536 to 0.430079  k = 16  G/H >= 0.642311 (at the share 0.1400, a = 0.0883)  needed 0.6221  ok
+H from 0.430079 to 0.445131  k = 16  G/H >= 0.642195 (at the share 0.1450, a = 0.0914)  needed 0.6221  ok
+H from 0.445131 to 0.460710  k = 16  G/H >= 0.642045 (at the share 0.1450, a = 0.0929)  needed 0.6221  ok
+H from 0.460710 to 0.476834  k = 16  G/H >= 0.641863 (at the share 0.1450, a = 0.0946)  needed 0.6221  ok
+H from 0.476834 to 0.493523  k = 17  G/H >= 0.641646 (at the share 0.1500, a = 0.0949)  needed 0.6221  ok
+H from 0.493523 to 0.510796  k = 17  G/H >= 0.641413 (at the share 0.1500, a = 0.0965)  needed 0.6221  ok
+H from 0.510796 to 0.528673  k = 17  G/H >= 0.641151 (at the share 0.1500, a = 0.0982)  needed 0.6221  ok
+H from 0.528673 to 0.547176  k = 17  G/H >= 0.640857 (at the share 0.1550, a = 0.1015)  needed 0.6221  ok
+H from 0.547176 to 0.566327  k = 18  G/H >= 0.640504 (at the share 0.1550, a = 0.1003)  needed 0.6221  ok
+H from 0.566327 to 0.586148  k = 18  G/H >= 0.640162 (at the share 0.1550, a = 0.1021)  needed 0.6221  ok
+H from 0.586148 to 0.606663  k = 18  G/H >= 0.639789 (at the share 0.1550, a = 0.1039)  needed 0.6221  ok
+H from 0.606663 to 0.627896  k = 18  G/H >= 0.639381 (at the share 0.1600, a = 0.1073)  needed 0.6221  ok
+H from 0.627896 to 0.649872  k = 18  G/H >= 0.638937 (at the share 0.1600, a = 0.1092)  needed 0.6221  ok
+H from 0.649872 to 0.672617  k = 19  G/H >= 0.638466 (at the share 0.1600, a = 0.1081)  needed 0.6221  ok
+H from 0.672617 to 0.696158  k = 19  G/H >= 0.637986 (at the share 0.1600, a = 0.1100)  needed 0.6221  ok
+H from 0.696158 to 0.720523  k = 19  G/H >= 0.637472 (at the share 0.1650, a = 0.1135)  needed 0.6221  ok
+H from 0.720523 to 0.745741  k = 19  G/H >= 0.636923 (at the share 0.1650, a = 0.1155)  needed 0.6221  ok
+H from 0.745741 to 0.771841  k = 19  G/H >= 0.636344 (at the share 0.1650, a = 0.1175)  needed 0.6221  ok
+H from 0.771841 to 0.798855  k = 20  G/H >= 0.635769 (at the share 0.1650, a = 0.1165)  needed 0.6221  ok
+H from 0.798855 to 0.826814  k = 20  G/H >= 0.635155 (at the share 0.1700, a = 0.1203)  needed 0.6221  ok
+H from 0.826814 to 0.855752  k = 20  G/H >= 0.634506 (at the share 0.1700, a = 0.1224)  needed 0.6221  ok
+H from 0.855752 to 0.885703  k = 21  G/H >= 0.633843 (at the share 0.1700, a = 0.1215)  needed 0.6221  ok
+H from 0.885703 to 0.916702  k = 21  G/H >= 0.633161 (at the share 0.1700, a = 0.1236)  needed 0.6221  ok
+H from 0.916702 to 0.948786  k = 21  G/H >= 0.632449 (at the share 0.1700, a = 0.1258)  needed 0.6221  ok
+H from 0.948786 to 0.981993  k = 22  G/H >= 0.631718 (at the share 0.1750, a = 0.1268)  needed 0.6221  ok
+H from 0.981993 to 1.016362  k = 22  G/H >= 0.630967 (at the share 0.1750, a = 0.1290)  needed 0.6221  ok
+H from 1.016362 to 1.051934  k = 22  G/H >= 0.630186 (at the share 0.1750, a = 0.1312)  needed 0.6221  ok
+H from 1.051934 to 1.088751  k = 23  G/H >= 0.629389 (at the share 0.1750, a = 0.1305)  needed 0.6221  ok
+H from 1.088751 to 1.126857  k = 23  G/H >= 0.628578 (at the share 0.1750, a = 0.1328)  needed 0.6221  ok
+H from 1.126857 to 1.166296  k = 23  G/H >= 0.627738 (at the share 0.1750, a = 0.1351)  needed 0.6221  ok
+H from 1.166296 to 1.200000  k = 24  G/H >= 0.627077 (at the share 0.1800, a = 0.1360)  needed 0.6221  ok
+H from 1.200000 to 1.224000  k = 24  G/H >= 0.626650 (at the share 0.1800, a = 0.1374)  needed 0.6221  ok
+H from 1.224000 to 1.248480  k = 24  G/H >= 0.626139 (at the share 0.1800, a = 0.1387)  needed 0.6221  ok
+H from 1.248480 to 1.273449  k = 24  G/H >= 0.626839 (at the share 0.1825, a = 0.1401)  needed 0.6221  ok
+H from 1.273449 to 1.298917  k = 25  G/H >= 0.626313 (at the share 0.1825, a = 0.1387)  needed 0.6221  ok
+H from 1.298917 to 1.324895  k = 25  G/H >= 0.626429 (at the share 0.1837, a = 0.1400)  needed 0.6221  ok
+H from 1.324895 to 1.351392  k = 25  G/H >= 0.625899 (at the share 0.1837, a = 0.1414)  needed 0.6221  ok
+H from 1.351392 to 1.378419  k = 25  G/H >= 0.625359 (at the share 0.1850, a = 0.1433)  needed 0.6221  ok
+H from 1.378419 to 1.405987  k = 26  G/H >= 0.624804 (at the share 0.1850, a = 0.1419)  needed 0.6221  ok
+H from 1.405987 to 1.434106  k = 26  G/H >= 0.624268 (at the share 0.1837, a = 0.1429)  needed 0.6221  ok
+H from 1.434106 to 1.455000  k = 26  G/H >= 0.623937 (at the share 0.1825, a = 0.1434)  needed 0.6221  ok
+smallest room 0.001837
 ALL CHECKS PASSED

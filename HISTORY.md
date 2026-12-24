@@ -4,7 +4,7 @@
 
 ## Dates of our own work
 
-All times are in UTC and come from our own work log. "Read" is the time when a second agent, which had not written the proof, had derived every step again and recomputed its main numbers.
+All times are in UTC and come from our own work log. "Read" is the time when a second agent, which had not written the proof, had derived every step again and recomputed its main numbers. All readers are AI agents. No result has been checked in a proof assistant or by a mathematician yet.
 
 | Result | Proved | Read |
 |---|---|---|
@@ -14,12 +14,14 @@ All times are in UTC and come from our own work log. "Read" is the time when a s
 | **Order 8** | 23 December, 00:22 | 23 December, 01:16 |
 | **Order 9** | 23 December, by 09:41 | 23 December, 10:08 |
 | **Order 10** | 23 December, 14:26 | 23 December, 15:22 |
+| **Order 11** | 24 December, 15:08 | 24 December, 15:56 |
 | **Far from J**, every order from 8 up | 23 December, morning | 23 December, 09:59 |
 | **Near J**, every order from 11 up | 23 December, and 24 December for the final values from order 12 to 40 | 24 December, 07:40 |
 | **Every order above 2^999999**, the first explicit size | 23 December | 23 December, 22:22 |
 | **Every order from 10¹² up** | 24 December, 06:54 | 24 December, 07:30 |
 | **Every order from 5 · 10¹¹ up** | 24 December, 07:30 | 24 December, 07:33 |
 | **Every order from 100,000 up** | 24 December, 12:53 | 24 December, 13:18, by two agents, one half each |
+| **Every order from 28,000 up** | 24 December, 21:45 (Lemma 6 at 21:23) | 24 December, 21:53 |
 | **Class (b)**, no small entries | 23 December, 22:52 | 23 December, 23:17 |
 | **Class (c)**, two kinds of rows | 23 December, 22:13 | 23 December, 23:17 |
 | **Class (d)**, small singular value | 23 December, 23:37 | 24 December, 00:20 |
@@ -51,9 +53,9 @@ We have not checked the texts from October to December 2026.
 
 "New" means that, in our searches up to 24 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
 
-**Result 1, every order from 100,000 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+**Result 1, every order from 28,000 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
 
-**Result 2, the orders 6 to 10.** New for each of these five orders, and also the lower bound for the difference of the two sides, which shows that for 0 < t ≤ ½ equality holds only for A = J.
+**Result 2, the orders 6 to 11.** New for each of these six orders. For the orders 6 to 10 the lower bound for the difference of the two sides is new too. It shows that for 0 < t ≤ ½ equality holds only for A = J.
 
 **Result 3, far from J.** New for every order from 8 up. The text of October 2026 has the matrices with per A ≥ 2^(2−n), which are much farther from J. The lower bound for per A in section 0.5 is known in substance and is not claimed as new. The idea to use a random matching model for this question goes back to a public text of C. Davis.
 
@@ -65,7 +67,7 @@ We have not checked the texts from October to December 2026.
 
 - K.-W. Lih and E. T. H. Wang asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
 - [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work.
-- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 10, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too. It uses the far part, the certificates near J and some lemmas by Claude agents. The part near J is joint work.
+- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 11, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too, except the last step of Lemma 6, which lowers its constant to B² and is by a Claude agent. It uses the far part, the certificates near J and some lemmas by Claude agents. The part near J is joint work.
 - Claude agents read every proof as second readers, and wrote the check programs in this form and these pages.
 
 ## How the proofs were found
@@ -79,6 +81,8 @@ We have not checked the texts from October to December 2026.
 | 23 December, evening | The part near J for all orders from 40 up at once, the first classes in between, and a first proof for all large orders. It needed a size with 300,000 digits. |
 | 24 December, morning | Treating single large entries separately, and cutting the list of rows and columns at several places, brought the size down to 10¹⁸, then to 10¹² and to 5 · 10¹¹. |
 | 24 December, noon | More classes in between, and a new proof for the large orders. It takes the average over all orders of the columns, and one bound for the covariance of the unused rows holds for every matrix. This brought the size down to 100,000. The proof for 5 · 10¹¹ is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/6ab5ccd/part6_large_orders.md). |
+| 24 December, afternoon | Order 11. The method of order 10 with other factors at the marked cells. The new certificates cover only the matrices in the middle, because the parts far from J and near J already settle the others. |
+| 24 December, evening | An exact formula for the covariance of the unused rows (Lemma 6 of part 6) makes the loss in every step much smaller. OpenAI Codex found the formula, and a Claude agent noticed that two of its terms cancel. This brought the size down to 28,000. The proof for 100,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/2518790/part6_large_orders.md). |
 
 ## How to cite
 

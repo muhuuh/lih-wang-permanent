@@ -36,6 +36,13 @@ check_exact.py
 names.py
     LEMMA N HOLDS
 
+programs/order11
+
+check_exact.py
+    ALL CORRECT
+names_11.py
+    LEMMA N HOLDS UP TO 11 EDGES
+
 programs/far
 
 matching_bound.py matching_bound.json

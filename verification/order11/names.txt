@@ -1,0 +1,14 @@
+$ python names_11.py
+edges 1: one-edge extensions 1, different names 1, isomorphism classes by Burnside 1: EQUAL
+edges 2: one-edge extensions 4, different names 4, isomorphism classes by Burnside 4: EQUAL
+edges 3: one-edge extensions 25, different names 10, isomorphism classes by Burnside 10: EQUAL
+edges 4: one-edge extensions 90, different names 33, isomorphism classes by Burnside 33: EQUAL
+edges 5: one-edge extensions 387, different names 91, isomorphism classes by Burnside 91: EQUAL
+edges 6: one-edge extensions 1362, different names 298, isomorphism classes by Burnside 298: EQUAL
+edges 7: one-edge extensions 5380, different names 910, isomorphism classes by Burnside 910: EQUAL
+edges 8: one-edge extensions 19614, different names 3017, isomorphism classes by Burnside 3017: EQUAL
+edges 9: one-edge extensions 75522, different names 9945, isomorphism classes by Burnside 9945: EQUAL
+edges 10: one-edge extensions 285940, different names 34207, isomorphism classes by Burnside 34207: EQUAL
+edges 11: one-edge extensions 1113684, different names 119369, isomorphism classes by Burnside 119369: EQUAL
+all levels together: different names 167885 classes 167885
+LEMMA N HOLDS UP TO 11 EDGES

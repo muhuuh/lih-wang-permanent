@@ -9,22 +9,22 @@
 | See what has been checked, and by whom | [What was checked](#what-was-checked) |
 | See the automatic checks | [Program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) · [what it does](#automatic-checks-on-github) |
 | Read the recorded results | [verification/](verification/) · [overview](verification/programs.txt) |
-| Repeat the orders 6 to 10 | [Orders 6 to 8](#the-orders-6-to-8), from 2 minutes · [order 9](#order-9), 4 minutes · [order 10](#order-10), 10 minutes |
+| Repeat the orders 6 to 11 | [Orders 6 to 8](#the-orders-6-to-8), from 2 minutes · [order 9](#order-9), 4 minutes · [order 10](#order-10), 10 minutes · [order 11](#order-11), 5 minutes |
 | Repeat the part far from J | [Far from J](#far-from-j) |
 | Repeat the part near J | [Near J](#near-j) |
-| Repeat the large orders | [Large orders](#large-orders), 40 seconds |
+| Repeat the large orders | [Large orders](#large-orders), 5 minutes |
 | Repeat the classes in between | [The classes](#the-classes-in-between), most of them in seconds |
 | See what comes next | [Still to do](#still-to-do) |
 
 ## What was checked
 
-**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read by two agents: one read the bound for a single step (sections 5 and 6), the other the start, the sum over all steps and the programs (sections 4 and 7 to 9). Both derived Lemma 9. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
+**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read by two agents: one read the bound for a single step (sections 5 and 6), the other the start, the sum over all steps and the programs (sections 4 and 7 to 9). Both derived Lemma 9. Lemma 6 in its present form, with the numbers for 28,000, was read by a further agent, which also wrote the second program. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
 
 **What the programs check.** They check identities between polynomials, inequalities between numbers, and tables. The reasoning around them is written text.
 
 **What nobody has checked yet.** The proofs are not checked in Lean or another proof assistant, and no mathematician has reviewed them.
 
-**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The scalar comparisons for the large orders use whole numbers and decimal numbers, and every step is rounded in the safe direction. Three places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, the numbers that are [enough for all t](proofs/enough.md), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
+**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The scalar comparisons for the large orders use whole numbers, and every step is rounded in the safe direction. A second program repeats them in floating point, with every step rounded in the safe direction. Three places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
 
 ## What you need
 
@@ -90,6 +90,30 @@ python names.py
 
 `check_exact.py` computes both sides of the five identities from the whole numbers in the certificates and finds the remainder and ε again. `names.py` proves that the short names of the graphs are different for different graphs. As for order 9, the second reader's own programs are not included.
 
+## Order 11
+
+[Part 8](part8_order_11.md). Five minutes and 1.3 GB of memory, measured with 6 threads. The last lines must be `ALL CORRECT` and `LEMMA N HOLDS UP TO 11 EDGES`.
+
+```
+cd programs/order11
+python check_exact.py
+python names_11.py
+```
+
+`check_exact.py` computes both sides of the four identities from the whole numbers in the certificates, finds the remainder and ε again, and checks the degrees, the lines and the minorants. It compares all coefficients with the published ones, which an earlier program had computed with large tables. `python check_exact.py half_b` checks one of the four files (`curv`, `half_a`, `half_b`, `half_c`) in two minutes. `names_11.py` proves that the short names of the graphs are different up to 11 edges.
+
+The second reader evaluated both sides at two full random matrices modulo two random primes, with an own program written from the definitions. The two sides were equal each time, for all four files. This program is not included.
+
+The proof for order 11 also needs the number H₁(11) = 1.651 and the case v ≤ .43. These commands repeat both. The first one takes about 2 minutes at its first run, because it builds a table, and prints 1.651. The second takes a few seconds and prints 1.6503. The third takes 5 to 6 minutes and ends with `ORDER 11 HOLDS`.
+
+```
+cd programs/far
+python orders.py 11:12:1
+python second_orders.py matching_bound.json 2e-4 11 11 1 .0001
+cd ../near
+python order11.py
+```
+
 ## Far from J
 
 [Part 4](part4_far_from_J.md).
@@ -143,7 +167,7 @@ Everything here is computed with whole numbers and fractions, with roots and tab
 
 ## Large orders
 
-[Part 6](part6_large_orders.md). 40 seconds. Each program must end with `ALL CHECKS PASSED`.
+[Part 6](part6_large_orders.md). The first program takes 100 seconds, the second 3 minutes. Each must end with `ALL CHECKS PASSED`.
 
 ```
 cd programs/large
@@ -151,7 +175,7 @@ python levels.py
 python levels_second.py
 ```
 
-`levels.py` computes the table of section 9 with whole numbers, and every step is rounded in the safe direction. `levels_second.py` was written from the formulas of the page only. It uses decimal numbers that are rounded up or down, and other cells. The proof also uses the parts far from J and near J and the constant .6221 from the next section.
+`levels.py` computes the table of section 9 with whole numbers, and every step is rounded in the safe direction. `levels_second.py` was written by another agent from the formulas alone. It computes in double precision and moves every result one step in the safe direction, and it uses other cells. The proof also uses the parts far from J and near J and the constant .6221 from the next section.
 
 ## Which lower bound is enough
 
@@ -200,4 +224,4 @@ The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflo
 
 - A proof in Lean.
 - A review by a mathematician.
-- The orders from 11 up to 99,999 for general matrices.
+- The orders from 12 up to 27,999 for general matrices.
