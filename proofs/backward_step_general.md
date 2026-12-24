@@ -50,7 +50,7 @@ g=2\beta\sqrt{\frac{(1-\rho)(1-\rho+S)}{\rho(1-\frac{7\beta}2)}},\qquad\lambda_0
 we have for all vectors $`x`$
 
 ```math
-C[x]\ \ge\ \lambda_0\sum_{i\in\mathcal G}z_i^2x_i^2 . \tag{1}
+C[x]\ \ge\ \lambda_0\sum_{i\in\mathcal G}z_i^2x_i^2 .\qquad\text{(1)}
 ```
 
 *Proof.* Let $`x`$ minimize $`C[x]`$ under $`\sum_{\mathcal G}z_i^2x_i^2=1`$. The minimum exists since $`C\succeq0`$. Let $`\lambda=C[x]`$, and put $`y=D_zx`$ on $`\mathcal G`$ and $`y=0`$ elsewhere. Then $`|y|=1`$ and $`Cx=\lambda D_zy`$; outside $`\mathcal G`$ both sides are $`0`$. Test the identity (6) of the common bound, $`D_z=C+\sum_jM_jD_{s^j}^{-1}C_j`$, with $`y^\top`$ on the left and $`x`$ on the right:
@@ -84,7 +84,7 @@ For $`x\gt -1`$ let $`L(x)=\int_0^1\frac s{1+sx}ds`$, that is $`L(x)=\frac{x-\lo
 **Theorem 2.** Let $`\beta\lt \frac27`$, $`j\in T`$ and $`L_0=2L\bigl((\beta_j-u)_+\bigr)`$. Then
 
 ```math
-G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2\sum_{i\in\mathcal G}c_i\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2,\qquad c_i=\frac1{\frac1{\lambda_0L_0}+a_{ij}\bigl(1+\frac{a_{ij}}{z_i}\bigr)^2} . \tag{2}
+G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2\sum_{i\in\mathcal G}c_i\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2,\qquad c_i=\frac1{\frac1{\lambda_0L_0}+a_{ij}\bigl(1+\frac{a_{ij}}{z_i}\bigr)^2} .\qquad\text{(2)}
 ```
 
 The smaller number $`L_0=1-\frac23(\beta_j-u)_+`$ may be used as well.

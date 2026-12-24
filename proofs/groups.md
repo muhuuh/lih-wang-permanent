@@ -33,7 +33,7 @@ V_0=k(1-k/n).
 The averaged matrix has entropy score $`R_0-R(p)`$, so
 
 ```math
-\log P(A)\ge G(A)\ge R_0-R(p). \tag{1}
+\log P(A)\ge G(A)\ge R_0-R(p).\qquad\text{(1)}
 ```
 
 To see this directly, sample the rows of the first group and then independent uniform bijections inside the groups. Their joint entropy is $`S(p)+\log(k!(n-k)!)`$. This is maximal since the conditional block sizes are fixed.
@@ -41,7 +41,7 @@ To see this directly, sample the rows of the first group and then independent un
 For interior p the maximizing law is product weighted on k-subsets, say with weights $`w_i \gt 0`$ (see [there](two_kinds.md#1-the-entropy-law-of-the-first-group)). Choose independent Bernoulli means $`q_i=z w_i/(1+z w_i)`$ so $`\sum q_i=k`$, possible by continuity. Conditioning this product law on the sum being k gives the maximizing law. If $`P_q`$ denotes that conditioning probability and $`v_q=\sum q_i(1-q_i)`$, taking relative entropy gives the exact identity
 
 ```math
-R(p)=-\log P_q-\sum_i D_{\rm Ber}(p_i\Vert q_i). \tag{2}
+R(p)=-\log P_q-\sum_i D_{\rm Ber}(p_i\Vert q_i).\qquad\text{(2)}
 ```
 
 All bounds below extend by continuity or by removing deterministic coordinates of p. If all are deterministic then R is zero.
@@ -52,7 +52,7 @@ For every independent Bernoulli sum of integer mean k,
 
 ```math
 -\log P_q\le C+\tfrac12\log(v_q+1/5),\qquad
-R_0\ge C+\tfrac12\log V_0, \tag{3}
+R_0\ge C+\tfrac12\log V_0,\qquad\text{(3)}
 ```
 
 where the same absolute constant C is used in both lines. Its value need not be evaluated.
@@ -89,13 +89,13 @@ $`\sup_{v\ge0}\lbrace t v-d(V,v)\rbrace =-V\log(1-t)`$.
 Using the tangent bound above gives
 
 ```math
-R_0-R(p)\ge \tfrac12[1+\log(2tV_0)]-t/5+V\log(1-t). \tag{4}
+R_0-R(p)\ge \tfrac12[1+\log(2tV_0)]-t/5+V\log(1-t).\qquad\text{(4)}
 ```
 
 There is also a simple choice-free lower bound
 
 ```math
-R_0-R(p)\ge \tfrac12\log\frac{V_0}{V+1/2}. \tag{5}
+R_0-R(p)\ge \tfrac12\log\frac{V_0}{V+1/2}.\qquad\text{(5)}
 ```
 
 Take $`t=1/(2V+1)`$, $`V \gt 0`$. Then $`V[-t-\log(1-t)]\le V t^2/[2(1-t)]=t/4`$, while $`t(V+1/2)=1/2`$. This gives (5) with room. At zero use the deterministic case.
@@ -120,7 +120,7 @@ where $`h(x)=x+(1-x)\log(1-x)`$. For the last step use $`h(d_i)\ge d_i^2/2`$ and
 \tfrac12\log\frac{V_0}{V+1/2},\
 \tfrac12[1+\log(2tV_0)]-t/5+V\log(1-t),\
 R_0-R_{\rm sw}(V)
-\right\rbrace . \tag{6}
+\right\rbrace .\qquad\text{(6)}
 ```
 
 Use any $`0 \lt t \lt 1`$ and omit the last term above $`V=1/2`$. Compare it with $`\mathrm{need}(n,K)`$ of [section 4.8](../part4_far_from_J.md#48-a-criterion-for-every-h) for a $`K\ge H(A)`$. This test often works for larger $`V`$ when $`H`$ is small.

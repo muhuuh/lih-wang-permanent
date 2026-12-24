@@ -23,7 +23,7 @@ D(t):=\sum_{k\ge2}(1-t^{k-1})\gamma_k(B)\ \ge\ 0 .
 Put $`D_8(t)=\sum_{k=2}^8(1-t^{k-1})\gamma_k(B)`$ and $`E(B)=\sum_{k\ge9}|\gamma_k(B)|`$. As $`0\le1-t^{k-1}\le1`$,
 
 ```math
-D(t)\ \ge\ D_8(t)-E(B)\qquad(0 \lt t\le\tfrac12) . \tag{1}
+D(t)\ \ge\ D_8(t)-E(B)\qquad(0 \lt t\le\tfrac12) .\qquad\text{(1)}
 ```
 
 **Scaling.** Suppose $`E(B)\le Lv_1`$ for every real $`B`$ with zero line sums and $`\|B\|_F^2=v_1`$. Then $`E(B)\le Lv`$ whenever $`v=\|B\|_F^2\le v_1`$. For put $`\lambda=\sqrt{v/v_1}\le1`$ and $`B=\lambda B'`$. Then $`\gamma_k(B)=\lambda^k\gamma_k(B')`$, and $`E(B)\le\lambda^9Lv_1\le Lv`$. So for the high degrees only one value of $`v`$ has to be checked, and it is not needed there that $`J+B`$ has nonnegative entries.
@@ -55,7 +55,7 @@ where terms with the indices $`7`$ and $`-1`$ are $`0`$. So $`T_j\ge\alpha_jv`$ 
 **What a certificate says.** Let $`X=nB`$, so $`1+X_c=na_c\ge0`$ for every cell $`c`$. A file belongs to one order $`n`$, or to all orders in a range of $`x=\frac1n`$, and to one weight vector $`w`$. It gives numbers $`v_0\le1`$, $`\alpha,b_4,b_8,c\ge0`$, squares and a remainder, and it claims the identity
 
 ```math
-v\Bigl(\sum_{k=2}^8w_k\gamma_k-\alpha v-b_4S_4-b_8S_8-cv^2\Bigr)=\sum_\beta\mu_\beta\,\frac1{n^2}\sum_c(1+X_c)\sum_{R,S}f_\beta(c;R,S)^\top Q_\beta f_\beta(c;R,S)+\sum_kR_ky_k \tag{2}
+v\Bigl(\sum_{k=2}^8w_k\gamma_k-\alpha v-b_4S_4-b_8S_8-cv^2\Bigr)=\sum_\beta\mu_\beta\,\frac1{n^2}\sum_c(1+X_c)\sum_{R,S}f_\beta(c;R,S)^\top Q_\beta f_\beta(c;R,S)+\sum_kR_ky_k\qquad\text{(2)}
 ```
 
 for all real $`B`$ with zero line sums, averaged over $`B`$ and $`B^\top`$. Here $`S_m=\sum s_l^m`$ is the sum of the powers of the singular values. The factors $`\mu_\beta`$ are $`1`$, $`v`$ or $`v(v_0-v)`$. The vectors $`f_\beta`$ consist of projected flags as in [part 2](part2_order_9.md#23-the-squares), now for the $`n-1`$ free rows and columns. The Gram matrices $`Q_\beta`$ are positive definite. Each $`y_k`$ is a graph sum $`I(g_k)`$, or $`v\,I(g_k)`$, of total degree $`e_k\ge4`$ with all degrees at least $`2`$.
@@ -131,7 +131,7 @@ and let $`h_j`$ be the complete homogeneous symmetric polynomial.
 **Proposition 5.7.** $`R_j\le C_j(b)\,h_j(\alpha)`$. So for every real $`B`$ with zero line sums and every $`0 \lt b \lt 1`$
 
 ```math
-E(B)\ \le\ \sum_{j=0}^n\min\bigl\lbrace K_j(b)\tau^j,\ C_j(b)h_j(\alpha)\bigr\rbrace . \tag{3}
+E(B)\ \le\ \sum_{j=0}^n\min\bigl\lbrace K_j(b)\tau^j,\ C_j(b)h_j(\alpha)\bigr\rbrace .\qquad\text{(3)}
 ```
 
 *Proof.* Let first $`u`$ be a complex unit vector with sum $`0`$, and $`g_l=[x^j]\gamma_{j+l}(Q+xuu^*)\ge0`$. Put $`A_q=\sum_{|S|=q}|e_j(u_{S^c})|^2`$. Choosing $`q`$ diagonal entries of $`I`$ and then $`j`$ entries of $`uu^*`$ in other rows and columns gives $`a_{n,j+q}\,j!\,A_q=[x^j]\gamma_{j+q}(I+xuu^*)`$. On the other hand $`J+y(J+M)`$ with $`M=Q+xuu^*`$ has $`\frac{\mathrm{per}\,}{\mathrm{per}\,J}=(1+y)^n\sum_m(\frac y{1+y})^m\gamma_m(M)`$, so
@@ -226,7 +226,7 @@ For one order $`n`$ this is computed with integers for all $`m`$. For all $`n\ge
 **Large degrees.** By the inequality of the means $`|\prod(1+zu_i)|\le(1+\frac{|z|^2}n)^{n/2}`$, and Cauchy's estimate gives $`L_{n,k}\le(\frac ek)^{k/2}e^{-kf/2}`$ with $`f=1+(\frac nk-1)\log(1-\frac kn)`$. Also $`\log a_{n,k}\le kf`$. So $`|\gamma_k|\le3\sqrt k\,(1.4\,e^f)^{k/2}v^{k/2}`$, where $`f`$ falls in $`n`$. For $`n\ge1.4k`$ this is at most $`3\sqrt k\,(1.5203)^kv^{k/2}`$. For $`k\le n\le1.4k`$ use instead
 
 ```math
-|\gamma_k(B)|\ \le\ \Bigl(\frac{n^n}{k^k(n-k)^{n-k}}\Bigr)^{1/2}v^{k/2} . \tag{4}
+|\gamma_k(B)|\ \le\ \Bigl(\frac{n^n}{k^k(n-k)^{n-k}}\Bigr)^{1/2}v^{k/2} .\qquad\text{(4)}
 ```
 
 *Proof of (4).* $`\mathrm{per}(B+s\mathbf1\mathbf1^\top)=\sum_ks^{n-k}(n-k)!\,\sigma_k(B)`$ for complex $`s`$. The $`i`$-th row has square length $`\|b_i\|^2+n|s|^2`$, since its cross term vanishes. The inequality of Carlen, Lieb and Loss [CLL] and the inequality of the means bound the absolute value by $`\frac{n!}{n^n}(v+n^2|s|^2)^{n/2}`$. Use Cauchy's estimate on $`|s|=\frac{\sqrt v}n\sqrt{\frac{n-k}k}`$. ∎ The right side of (4) rises in $`n`$, and at $`n=1.4k`$ it is at most $`(1.5203)^kv^{k/2}`$.

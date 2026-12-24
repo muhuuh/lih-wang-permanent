@@ -24,7 +24,7 @@ For every $`j\in T`$ the entropy increment satisfies
 ```math
 G(B_T)-G(B_{T\setminus j})\ \ge\
 L(z_*)Q_j+\sum_i r_i D_{\rm Ber}(p_i\Vert q_i)
-\ \ge\ \frac{c\alpha^2}{2}\,\|a_j-z/l\|_2^2 . \tag{1}
+\ \ge\ \frac{c\alpha^2}{2}\,\|a_j-z/l\|_2^2 .\qquad\text{(1)}
 ```
 
 The middle expression uses the law and the variables of [the backward step](reverse_step.md) at the child optimizer. The first inequality is proved there. The second is proved here. The statement about increments extends to zeros by mixing with J and taking limits, using slightly relaxed parameters if needed. No division at a zero free mass is intended.
@@ -36,8 +36,7 @@ Use the maximum entropy injection of T with marginals $`a_j`$, with positive pro
 For each j delete it from these weights and take the normalized generating polynomial $`f_j`$ of the m unused rows. This is the temporary law of the backward step, **not** the maximum entropy law of the parent. Let $`s=s^j=\nabla f_j(\mathbf1)`$ and $`C_j=-\nabla^2\log f_j(\mathbf1)`$. Write $`t=t^j`$ for the deleted weight vector rescaled so $`s^\top t=1`$. Then
 
 ```math
-f=\partial_t f_j,\quad a_j=D_s t,\quad h_j=C_j t=s-z.
-\tag{2}
+f=\partial_t f_j,\quad a_j=D_s t,\quad h_j=C_j t=s-z.\qquad\text{(2)}
 ```
 
 Indeed the child selects one unused row i with factor $`t_i`$, followed by removal of i. Differentiate the logarithm of this directional derivative to obtain the last identity. The polynomials are homogeneous multiaffine and real stable by coefficient extraction on the row forms. Each $`C_j`$ is positive semidefinite by real-rootedness, entrywise nonnegative by nonpositive correlations of distinct unused indicators, and $`C_j\preceq D_s`$. The correlation sign also follows by swapping alternating paths between two independent injections. Homogeneity gives $`C_j\mathbf1=s`$. Hence $`s\ge z`$, $`t_i\le a_{ij}/z_i\le\beta`$ and $`0\le h_j\le\beta s`$.
@@ -49,8 +48,7 @@ $`B_{p,t}(x,y)=\tfrac12\partial_t\partial_x\partial_y\log p`$ there. Use square 
 
 ```math
 0\preceq B_{p,t}\preceq\beta C_p,\qquad
-\partial_t B_{p,t}\succeq -3\beta B_{p,t}.
-\tag{3}
+\partial_t B_{p,t}\succeq -3\beta B_{p,t}.\qquad\text{(3)}
 ```
 
 The derivative in (3) varies the base point in direction t, keeping the directions fixed. These follow from equation (2) of the [directional identity](root_identity.md), with t in place of the coordinate direction. That proof works for a nonnegative vector, since every pencil $`p(v\mathbf1-t-a x)`$ still has all real roots in v for real a. The roots at $`a=0`$ belong to $`[0,\beta]`$ by positivity outside this interval and homogeneity. In detail the representation for $`C_p[x]`$ at $`\mathbf1+w t`$ is a nonnegative sum of $`1/[(1+w b)(1+w d)]`$ with $`0\le b,d\le\beta`$. At zero its negative half derivative uses $`(b+d)/2`$ and the derivative of that quantity along the base point uses $`-(b^2+bd+d^2)\ge-3\beta(b+d)/2`$. The proof does not require the degree to equal the number of variables. Also $`B_{p,t}`$ is linear in t, $`B_{p,\mathbf1}=C_p`$ and $`B_{p,t}(x,\mathbf1)=C_p(x,t)`$ by homogeneity.
@@ -64,7 +62,7 @@ C[x]=C_p[x]-2B[x]/a+v^2/a^2.
 At one $`v^2\le B[x]`$ by Cauchy in B since $`B[\mathbf1]=1`$. Therefore the difference $`\Delta_j=C_j-C`$ satisfies
 
 ```math
-B\preceq\Delta_j\preceq2B\preceq 2\beta C_j .\tag{4}
+B\preceq\Delta_j\preceq2B\preceq 2\beta C_j .\qquad\text{(4)}
 ```
 
 For a comparison with **the same child** for all j, differentiate this formula for $`C[x]`$ before setting $`a=1`$. The derivatives are $`a'=-w`$, $`v'=-2B(x,t)`$. This gives
@@ -83,7 +81,7 @@ Thus $`2v B(x,t)\ge-\beta B[x]/2`$ by $`2|v|\sqrt{B[x]-v^2}\le B[x]`$. With (3),
 
 ```math
 \boxed{\quad\sum_{j\in T}\Delta_j\ \preceq\
-\frac{2(1-\rho)}{\rho(1-7\beta/2)} C.\quad} \tag{5}
+\frac{2(1-\rho)}{\rho(1-7\beta/2)} C.\quad}\qquad\text{(5)}
 ```
 
 ## 3. Recovering a diagonal lower bound from the edge probabilities
@@ -92,7 +90,7 @@ The key identity is
 
 ```math
 \boxed{\qquad D_z=C+\sum_{j\in T} M_j D_{s^j}^{-1} C_j,
-\qquad M_j=D_{a_j}-a_j a_j^\top .\qquad} \tag{6}
+\qquad M_j=D_{a_j}-a_j a_j^\top .\qquad}\qquad\text{(6)}
 ```
 
 Indeed the probability in the child that j takes i and row b is free is $`a_{ij}s_b^j-t_i^j(C_j)_{ib}`$ even on the diagonal, where it is zero. Sum over j. The left probability summed equals $`(1-z_i)z_b+C_{ib}-\mathbf1_{i=b}z_b`$ by the child covariance identity. Cancel the products using $`s^j-z=C_j t^j`$ to obtain (6). The individual matrices in the sum need not be symmetric.
@@ -114,7 +112,7 @@ by Cauchy for $`M_j`$, $`M_j\preceq D_{a_j}`$, and $`z\le s^j`$. The remaining s
 For the last inequality use $`M_j\preceq D_{a_j}\preceq\beta D_{s^j}`$ and $`\Delta_j D_{s^j}^{-1}\Delta_j\preceq2\beta\Delta_j`$ by (4). The left side of (6) tested this way is 1, so (5) gives $`1\le\lambda+g\sqrt\lambda`$. In particular
 
 ```math
-C\succeq\lambda_0 D_z^2 .\tag{7}
+C\succeq\lambda_0 D_z^2 .\qquad\text{(7)}
 ```
 
 This bound also applies to the actual maximum-entropy law of any set of fixed columns satisfying the stated free mass and entry conditions.

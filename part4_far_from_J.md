@@ -41,7 +41,7 @@ On each interval $`[S_i,S_{i+1}]`$ between two nodes $`\mu(s)=\alpha_i+\beta_is^
 The proof uses the occupancy method of Davies, Jenssen, Perkins and Roberts [DJPR] with weights on the edges. Let $`M`$ be a random matching with probability proportional to $`\prod_{ij\in M}za_{ij}`$, and let $`\theta(s)`$ be its mean size divided by $`n`$. Since $`\frac{d\log z}{d\log s}=\frac{1+s}{1-s}`$, we have $`s(\log F_A)'=n\frac{1+s}{1-s}(\theta-s)`$. As $`F_A(0)=1`$, the theorem follows from
 
 ```math
-n(\theta(s)-s)\ \le\ \mu(s)\,\frac{2s^2}{(1+s)^2}\,H^*(A) . \tag{D}
+n(\theta(s)-s)\ \le\ \mu(s)\,\frac{2s^2}{(1+s)^2}\,H^*(A) .\qquad\text{(D)}
 ```
 
 **Row view.** Fix a row $`i`$ and the edges of $`M`$ in the other rows. Let $`S`$ be the set of columns that no other row uses, $`C`$ the set of the other columns, and $`X=\sum_{j\in S}a_{ij}`$. Row $`i`$ is matched with probability $`G(X)=\frac{zX}{1+zX}`$. So $`n\theta=\sum_iE\,G(X_i)`$, and the same holds with columns. Let $`S_2,S_3`$ be the sums of $`a_{ij}^2,a_{ij}^3`$ over $`S`$, and $`C_2,C_3`$ the sums over $`C`$. Let $`D_0,F_2,F_3,H_2,H_3,P_2,P_3,Q_2,Q_3`$ be any functions of $`X`$, which may depend on $`s`$, and put
@@ -61,7 +61,7 @@ The sum of $`\psi`$ over the row is $`G+[X(1-X)-(1-X)X]D+T-T=G`$, because the ro
 **Edge view.** Fix $`a_{ij}=a \gt 0`$ and the edges $`N`$ of $`M`$ outside row $`i`$ and column $`j`$. Let $`x`$ be the sum of $`a_{ik}`$ over the $`k\ne j`$ that $`N`$ does not use, and $`y`$ the sum of $`a_{kj}`$ over the $`k\ne i`$ that $`N`$ does not use. The extensions of $`N`$ either use $`ij`$, with weight $`za`$, or choose independently in row $`i`$ a free column or none, with weight $`1+zx`$, and in column $`j`$ a free row or none, with weight $`1+zy`$. The total weight is $`Z=za+(1+zx)(1+zy)`$. In the row view $`j`$ belongs to $`S`$ with weight $`1+zx+za`$, and then $`X=x+a`$. It belongs to $`C`$ with weight $`zy(1+zx)`$, and then $`X=x`$. The other entries of the row stay in their class. The column view is the same with $`x`$ and $`y`$ exchanged. As $`\sum a_{ij}=n`$, (D) follows from
 
 ```math
-E[\psi_{\rm row}+\psi_{\rm column}\mid N]\ \le\ 2sa+4\mu\frac{s^2}{(1+s)^2}h(a) \tag{E}
+E[\psi_{\rm row}+\psi_{\rm column}\mid N]\ \le\ 2sa+4\mu\frac{s^2}{(1+s)^2}h(a)\qquad\text{(E)}
 ```
 
 for all $`a\in(0,1]`$, all $`x,y\in[0,1-a]`$ and all ways to split $`x`$, $`1-a-x`$, $`y`$, $`1-a-y`$ into entries.

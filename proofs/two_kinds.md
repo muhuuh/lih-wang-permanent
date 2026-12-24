@@ -14,7 +14,7 @@ Write $`d_n=n!/n^n`$, $`P(A)=\mathrm{per}\,A/d_n`$, $`h(x)=x+(1-x)\log(1-x)`$, $
 \log P(A)\ \ge G(A)\ \ge G(B)\ \ge c_{n,k} H(B),\qquad
 c_{n,k}=\begin{cases}(n-2)/(n-1)&k=1,\\
 1-k/[n(k-1)+1]&k\ge2.
-\end{cases} \tag{1}
+\end{cases}\qquad\text{(1)}
 ```
 
 In particular $`c_{n,k}\ge(n-1)/(n+1)`$. The same holds for rows.

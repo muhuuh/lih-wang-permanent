@@ -29,7 +29,7 @@ Use any upper bounds $`S\ge\sup_X\|s_X\|_2,\ V\ge E\|s_X\|_2^2`$. The following 
 \lambda &= d-\|\mathrm{diag}(\sqrt{t})Q\Pi\|_{\rm op}^2,\qquad
 S=\sqrt{k+\sum_i u_i^2}\|P\Pi\|_{\rm op},\\
 V&=\sum_j\min\left(\sum_i r_i u_i p_{ij}^2,\ \sum_i u_i p_{ij}^2-(\sum_i u_i p_{ij})^2/k\right).
-\end{split} \tag{1}
+\end{split}\qquad\text{(1)}
 ```
 
 The eigenvalue bound drops availability indicators only in the negative part of the quadratic form. For S, $`s_X=P^\top(X-r)`$, $`\sum_i(X_i-r_i)=0`$, $`\|X-r\|^2\le k+\sum_i u_i^2`$. The variance uses the nonpositive covariances and [Lemma 3 on the first draw](reserve.md#2-the-first-draw).
@@ -56,7 +56,7 @@ If $`\theta_+ \lt 1`$ there is a correction to doubly stochastic matrices on the
 p_{ij}-\theta_+ w_{ij}\le D^X_{ij}\le p_{ij}+\theta_- w_{ij},\quad
 E[X_i D^X_{ij}]=a_{ij},\quad
 {\cal D}=E\sum_{ij}X_iD^X_{ij}\log(D^X_{ij}/p_{ij})
-\le c_{\theta_+}\frac{V}{\lambda-a}. \tag{2}
+\le c_{\theta_+}\frac{V}{\lambda-a}.\qquad\text{(2)}
 ```
 
 Here $`c_\theta=[\theta+(1-\theta)\log(1-\theta)]/\theta^2`$, with $`c_0=1/2`$. Entries with $`p=0`$ stay zero. Only the downward change is restricted by nonnegativity.
@@ -132,7 +132,7 @@ If $`0\le b\le1`$ and $`G(D)\ge bH(D)`$ for the resulting cap and norm at order 
 
 ```math
 G(A)\ge bH(A)+(1-b)C_F+bW-\frac{k}{2N}
--\frac{k}{6(N-1)(n-1)}-c_{\theta_+}V/(\lambda-a). \tag{3}
+-\frac{k}{6(N-1)(n-1)}-c_{\theta_+}V/(\lambda-a).\qquad\text{(3)}
 ```
 
 ∎

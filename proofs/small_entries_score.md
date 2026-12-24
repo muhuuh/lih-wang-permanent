@@ -24,7 +24,7 @@ Assume $`\max a_{ij}\le1/d`$. Select $`0 \lt \rho \lt 1`$ and $`\beta=1/(d\rho) 
 By Jensen, $`\|a_j-z/l\|^2\le l^{-1}\sum_{h\in F}\|a_j-a_h\|^2`$. Averaging on the bad sets costs at most $`2\epsilon v/(n-1)`$ since $`(j,h)`$ is uniform on distinct pairs. On good sets use (1) of the [common bound](common_curvature.md), and on bad ones zero. Thus, with c as defined there, the average of the two reverse lower terms is at least
 
 ```math
-\boxed{\quad \frac{v}{2(n-1)}\, c\alpha [1-2\alpha\epsilon]_+.\quad} \tag{8}
+\boxed{\quad \frac{v}{2(n-1)}\, c\alpha [1-2\alpha\epsilon]_+.\quad}\qquad\text{(8)}
 ```
 
 The bound includes the exact Bernoulli term. All parameters can be chosen separately for every level.
@@ -36,7 +36,7 @@ To bound the conditional probability couple to an unconditional F with **at most
 Let $`p=l/n`$, $`0 \lt q \lt p`$, $`A_*=d\,D_{\rm Ber}(q\Vert p)`$, $`b_i=\sum_j a_{ij}^2`$, and let $`B\ge\sum_i b_i=1+v`$. For $`A_*\ge1`$ it suffices to take
 
 ```math
-\epsilon=\frac{2p B}{(p-q)^2} A_* e^{-A_*}. \tag{9}
+\epsilon=\frac{2p B}{(p-q)^2} A_* e^{-A_*}.\qquad\text{(9)}
 ```
 
 Here is a proof. Two separate one-row estimates are useful. First, for $`t \gt 0`$,

@@ -7,7 +7,7 @@
 Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be doubly stochastic of order $`n`$. As in the [introduction](part0_intro.md), (LW) is the inequality
 
 ```math
-\mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\tag{LW}
+\mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\qquad\text{(LW)}
 ```
 
 **Theorem 1.** (LW) holds for every $`n\ge5\cdot10^{11}`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
@@ -31,19 +31,19 @@ v=\sum_{i,j}(a_{ij}-\tfrac1n)^2=\sum a_{ij}^2-1,\qquad h(x)=x+(1-x)\log(1-x)=\su
 Conventions: $`0\log0=0`$, $`h(1)=1`$. Since $`h''(x)=1/(1-x)\ge1`$,
 
 ```math
-\beta_n(x)\ge\tfrac12(x-\tfrac1n)^2 .\tag{2.1}
+\beta_n(x)\ge\tfrac12(x-\tfrac1n)^2 .\qquad\text{(2.1)}
 ```
 
 All line sums of $`A`$ are 1, so the linear terms cancel and
 
 ```math
-H(A)=\sum_{i,j}\beta_n(a_{ij})=\sum_{\text{rows}}H_i=\sum_{\text{columns}}H_j,\qquad H(A)\ge v/2,\tag{2.2}
+H(A)=\sum_{i,j}\beta_n(a_{ij})=\sum_{\text{rows}}H_i=\sum_{\text{columns}}H_j,\qquad H(A)\ge v/2,\qquad\text{(2.2)}
 ```
 
 where $`H_i\ge0`$ is the sum of $`\beta_n`$ over the line $`i`$. For one line, (2.1) gives
 
 ```math
-\sum_{\text{line }i}a^2\le 2H_i+\tfrac1n.\tag{2.3}
+\sum_{\text{line }i}a^2\le 2H_i+\tfrac1n.\qquad\text{(2.3)}
 ```
 
 **The score.** For a random permutation $`\sigma`$ with $`\Pr(\sigma(i)=j)=a_{ij}`$ for all $`i,j`$ we say that its law has marginals $`A`$. Let $`\mathcal H`$ denote Shannon entropy and
@@ -118,7 +118,7 @@ From here on $`n\ge n_{\ast}:=5\cdot10^{11}`$.
 **Reduction.** If $`v\le.408`$, Proposition 1 applies. If $`v \gt .408`$, then $`H(A) \gt .204`$ by (2.2). If $`H(A)\ge1.455`$, Proposition 2 applies. So let
 
 ```math
-.204 \lt H(A) \lt 1.455 .\tag{4.1}
+.204 \lt H(A) \lt 1.455 .\qquad\text{(4.1)}
 ```
 
 We may assume that all entries of $`A`$ are positive. Indeed $`A_\varepsilon=(1-\varepsilon)A+\varepsilon J`$ is positive and satisfies (4.1) for small $`\varepsilon \gt 0`$, because $`H`$ is continuous. If (LW) holds for all these $`A_\varepsilon`$, it holds for $`A`$ by letting $`\varepsilon\to0`$.
@@ -145,7 +145,7 @@ s_0+(1-s_0)\frac{k-k_0}{n-k_0}\ \ge\ \rho+(1-\rho)\big(x-\tfrac1n-.0625H\big).
 Since $`k\le xn`$, the loss in Proposition 4 is at most $`x^2/(4(1-x))`$. Hence
 
 ```math
-\frac{\log P(A)}H\ \ge\ \rho+(1-\rho)\big(x-\tfrac1n-.0625H\big)-\frac{x^2}{4(1-x)H}.\tag{4.2}
+\frac{\log P(A)}H\ \ge\ \rho+(1-\rho)\big(x-\tfrac1n-.0625H\big)-\frac{x^2}{4(1-x)H}.\qquad\text{(4.2)}
 ```
 
 The right side is concave in $`H`$ and increases with $`n`$, so it suffices to check the ends of each range at $`n=n_{\ast}`$. The table shows that it exceeds $`\kappa`$. By $`v\le2H`$ we have $`v\le.45,.50,.55`$ in the first three ranges. Proposition 3 gives (LW). $`\square`$
@@ -163,7 +163,7 @@ K=|R|+|C|,\qquad m=|Q|,\qquad s=\sum_Qa_{ij},\qquad N_0=n-K-m .
 Replace the columns in $`V`$ by their average and then the rows in $`U`$ by their average, and call the result $`B=(b_{ij})`$. It agrees with $`A`$ on all cells without a reserve line. For a line $`i`$ that is not first let $`u_i`$ be the mass of $`B`$ on the cells of $`E`$ in this line. Write $`r_i=1-u_i`$ for rows and $`c_j=1-u_j`$ for columns. A first line of the other side contributes at most 1 to $`\sum u_i`$, and a cell of $`Q`$ counts twice, so
 
 ```math
-\sum_{\text{not first}}u_i\le K+2s .\tag{5.1}
+\sum_{\text{not first}}u_i\le K+2s .\qquad\text{(5.1)}
 ```
 
 Put $`f_i=\sum_{j\in V}b_{ij}`$ $`(i\in I)`$, $`g_j=\sum_{i\in U}b_{ij}`$ $`(j\in I')`$ and $`L=\sum_{U\times V}b_{ij}=\sum_{U\times V}a_{ij}`$.
@@ -185,11 +185,11 @@ Put
 **Proposition 9.** Under these hypotheses
 
 ```math
-G(A)\ \ge\ b H_{\rm keep}+(1-b)\sum_Eh(b_{ij})-B_{\ast}T-\frac{K+2s}{2L}-\frac{K+s}{2N_0}-\frac1{6(N_0-1)},\tag{5.2}
+G(A)\ \ge\ b H_{\rm keep}+(1-b)\sum_Eh(b_{ij})-B_{\ast}T-\frac{K+2s}{2L}-\frac{K+s}{2N_0}-\frac1{6(N_0-1)},\qquad\text{(5.2)}
 ```
 
 ```math
-T=\sum_Wa_{ij}^2(u_i+u_j)\ \le\ 2\sum_{\text{visible}}u_iH_i+\frac{K+2s}n .\tag{5.3}
+T=\sum_Wa_{ij}^2(u_i+u_j)\ \le\ 2\sum_{\text{visible}}u_iH_i+\frac{K+2s}n .\qquad\text{(5.3)}
 ```
 
 The bound (5.3) follows from (2.3), used on whole lines, and (5.1). The proof of (5.2) has seven steps. By Proposition 5(b), used for columns and then for rows, $`G(A)\ge G(B)`$, so we bound $`G(B)`$.
@@ -203,7 +203,7 @@ Let $`X_i=1`$ if the row $`i\notin R`$ is not used by $`\omega`$, and $`X_i=0`$ 
 **Step 2: signs of the covariances.** Take two independent copies $`\omega,\omega'`$ and colour their edges with two colours. The union consists of double edges, cycles and paths. First lines are covered in both copies, so all ends of paths are lines that are not first. Exchanging the two colours on one component keeps both matchings in $`\Omega`$ and keeps the product of the weights. So, given the union without colours, the colourings of the components are independent fair coins. A line that is not first has different indicators in the two copies exactly if it is an end of a path. In twice the covariance of two indicators, $`E(\chi_x-\chi_x')(\chi_y-\chi_y')`$, ends of different paths contribute 0. The two ends of one path have opposite signs if they lie on the same side (even number of edges), and equal signs if they lie on opposite sides (odd number). Hence
 
 ```math
-\mathrm{Cov}(X_i,X_{i'})\le0,\qquad\mathrm{Cov}(Y_j,Y_{j'})\le0,\qquad w_{ij}:=E[X_iY_j]\ge r_ic_j .\tag{5.4}
+\mathrm{Cov}(X_i,X_{i'})\le0,\qquad\mathrm{Cov}(Y_j,Y_{j'})\le0,\qquad w_{ij}:=E[X_iY_j]\ge r_ic_j .\qquad\text{(5.4)}
 ```
 
 **Step 3: completing the matching.** Put $`p_{ij}=a_{ij}/w_{ij}`$ on $`W`$ and $`p_{ij}=0`$ on $`Q`$. For $`i\in I`$ and $`j\in I'`$ let
@@ -215,7 +215,7 @@ R_i=1-\sum_{j\in I'}Y_jp_{ij},\qquad C_j=1-\sum_{i\in I}X_ip_{ij}.
 The mass of row $`i`$ on $`W`$ is $`r_i-f_i`$. By (5.4) and hypotheses 1 and 2, $`\sum_jp_{ij}\le\frac{r_i-f_i}{r_i(1-\delta)}\le\frac{1-q}{1-\delta}`$. The same holds for columns. So
 
 ```math
-\ell\le R_i\le1,\qquad\ell\le C_j\le1\qquad\text{for all 0/1 values of the }X_i,Y_j .\tag{5.5}
+\ell\le R_i\le1,\qquad\ell\le C_j\le1\qquad\text{for all 0/1 values of the }X_i,Y_j .\qquad\text{(5.5)}
 ```
 
 Let $`x=\sum_UX_i`$, $`y=\sum_VY_j`$ and
@@ -248,7 +248,7 @@ Draw $`\omega`$ from $`\nu`$, and then on the unused lines a permutation whose l
 
 ```math
 G(B)\ \ge\ \sum_E(1-b_{ij})\log(1-b_{ij})+E\log\frac{d_N}{d_n}+E G(D)-\mathcal D,\qquad
-\mathcal D=E\sum_{i,j\text{ unused}}D_{ij}\log\frac{D_{ij} r_ic_j}{b_{ij}} .\tag{5.6}
+\mathcal D=E\sum_{i,j\text{ unused}}D_{ij}\log\frac{D_{ij} r_ic_j}{b_{ij}} .\qquad\text{(5.6)}
 ```
 
 Here we used that the rows and columns of $`D`$ sum to 1 and $`EX_i=r_i`$, $`EY_j=c_j`$.
@@ -278,7 +278,7 @@ The last step holds because $`\mu_i`$ is the mean of $`R_i`$ given $`X_i=1`$, so
 *Third term.* By $`\log z\le z-1`$ it is at most $`\mathrm{Var}(Z)/L`$. We show
 
 ```math
-\mathrm{Var}\,Z\le\tfrac12(K+2s).\tag{5.7}
+\mathrm{Var}\,Z\le\tfrac12(K+2s).\qquad\text{(5.7)}
 ```
 
 Take two independent copies as in Step 2 and let $`\Delta=Z-Z'`$. Given the union without colours, $`\Delta`$ is a function of independent fair coins, one for each component, and its conditional mean is 0, because exchanging all colours changes its sign. Only paths matter. Exchanging the colours of one path changes two indicators in each copy. If the two ends are on the same side, one indicator goes up and the other down. If they are on opposite sides, both go up or both go down. In each case the bounds of Step 3 on single changes, applied one after the other, show that $`Z`$ changes by a number in $`[-1,1]`$. The same is true for $`Z'`$, so $`\Delta`$ changes by at most 2. Reveal the coins one by one. Each martingale difference is at most 1 in absolute value, so the conditional variance of $`\Delta`$ is at most the number of paths. Every path has two ends, and a line is an end with probability $`2r_i(1-r_i)`$ or $`2c_j(1-c_j)`$. Hence
@@ -316,7 +316,7 @@ A cell is *large* if $`a_{ij} \gt M`$. Let $`S`$ be the sum of all large entries
 **Preliminary pressure and forced lines.** For a line $`i`$ that is not first let $`u_i^0`$ be its mass on first lines plus its large entries on lines that are not first. Then
 
 ```math
-\sum_{\text{not first}}u_i^0\le K+2S.\tag{6.1}
+\sum_{\text{not first}}u_i^0\le K+2S.\qquad\text{(6.1)}
 ```
 
 Call the line *forced* if $`u_i^0 \gt \delta`$. Let $`F`$ be the sum of $`H_i`$ over the forced lines, and $`\Pi`$ the sum of $`H_i`$ over the first lines.
@@ -324,17 +324,17 @@ Call the line *forced* if $`u_i^0 \gt \delta`$. Let $`F`$ be the sum of $`H_i`$ 
 **Lemma 10.** Suppose
 
 ```math
-fn\ge K+m_0+S,\qquad fn \gt K+d,\qquad n-K-m_0\ge10^6,\qquad \frac4{(1-\delta)^4}+3\le10,\tag{6.2}
+fn\ge K+m_0+S,\qquad fn \gt K+d,\qquad n-K-m_0\ge10^6,\qquad \frac4{(1-\delta)^4}+3\le10,\qquad\text{(6.2)}
 ```
 
 ```math
-\frac{2p^3n+4p^2}{(p^2(n-K)-fn)^2}\le\eta,\qquad p^2(n-K) \gt fn .\tag{6.3}
+\frac{2p^3n+4p^2}{(p^2(n-K)-fn)^2}\le\eta,\qquad p^2(n-K) \gt fn .\qquad\text{(6.3)}
 ```
 
 Put $`C=b [(1-p)^2-2\varepsilon-\eta]`$ (a number; the set $`C`$ of section 5 does not occur any more), suppose $`C\ge0`$, and let $`\Theta`$ be any number with $`0\le\Theta\le\min\lbrace \frac{1-\eta-C}2,\ 1-p-\varepsilon-\eta-C\rbrace`$. Then there is a choice of visible lines, none of them first or forced, such that with $`N_0=n-K-m_0`$
 
 ```math
-G(A)\ge C(H-F)+\Theta(\Pi-F)-2B_{\ast}\sum_{\text{visible}}u_i^0H_i-(K+2S)\Big(\frac{B_{\ast}}n+\frac1{2fn}+\frac1{2N_0}\Big)-\frac{(1-b)K}n-\frac1{6(N_0-1)}.\tag{6.4}
+G(A)\ge C(H-F)+\Theta(\Pi-F)-2B_{\ast}\sum_{\text{visible}}u_i^0H_i-(K+2S)\Big(\frac{B_{\ast}}n+\frac1{2fn}+\frac1{2N_0}\Big)-\frac{(1-b)K}n-\frac1{6(N_0-1)}.\qquad\text{(6.4)}
 ```
 
 *Proof.* **The sample.** Mark every line that is not first, independently, with probability $`p`$. Let $`r_i^0=1-u_i^0`$. This is the mass of the *light* entries (at most $`M`$) of line $`i`$ on lines that are not first. Call a line that is neither first nor forced *deficient* if its light mass on marked lines of the other side is less than $`q r_i^0`$. The reserves $`U,V`$ consist of the rows and of the columns that are forced, marked or deficient. All other lines that are not first are visible. Let $`Q`$ be the set of the large cells in $`I\times I'`$.
@@ -370,7 +370,7 @@ Take a cell without a forced line. The probability that the outcome is good and 
 **Assumption.** Suppose that $`A`$ is positive, satisfies (4.1) and violates (LW). By Proposition 3 and Proposition 5(a),
 
 ```math
-G(A)\le\log P(A) \lt .6221 H .\tag{7.1}
+G(A)\le\log P(A) \lt .6221 H .\qquad\text{(7.1)}
 ```
 
 By Lemma 8 every set of at most $`.0625nH`$ lines of one side carries less than $`\rho H`$.
@@ -399,7 +399,7 @@ By (2.1) a large cell has $`\beta_n(a) \gt \frac12(M_t-\frac1n)^2`$, which gives
 By computation $`k_5\le.0616 n_{\ast} \lt .0625 n_{\ast}`$. So the lines of the list up to the end of the last batch number at most $`.0625nH`$, and on each side they carry less than $`\rho H`$:
 
 ```math
-\sum_{t=0}^4B_t \lt 2\rho H=1.184 H .\tag{7.2}
+\sum_{t=0}^4B_t \lt 2\rho H=1.184 H .\qquad\text{(7.2)}
 ```
 
 **One cut.** The conditions (6.2) and (6.3) hold at every cut, also when $`K_t,m_0,S_t,H`$ are replaced by their upper bounds $`k_tH,\ m_tH,\ m_tM_tH`$ and $`1.455`$; moreover $`N_0\ge.98n`$, so $`\frac1{2N_0}\le\frac{.52}n`$ (section 8). By (6.1) the numbers $`\min(1,u_i^0/\delta_t)`$, over the lines that are not first, have a sum of at most $`(K_t+2S_t)/\delta_t`$, hence at most the length of batch $`t`$. They lie in $`[0,1]`$, and batch $`t`$ contains the largest $`H_i`$ among these lines. By computation $`2\delta_tB_{\ast} \lt C`$, in particular $`C \gt 0`$. Therefore
@@ -420,7 +420,7 @@ All size terms decrease when $`n`$ grows, so $`n=n_{\ast}`$ is the worst case.
 **Contradiction.** By (7.1) every cut forces
 
 ```math
-\frac{B_t}H \gt \frac{C-.6221+\Theta \Pi_t-\Lambda_t}{C+\Theta}.\tag{7.3}
+\frac{B_t}H \gt \frac{C-.6221+\Theta \Pi_t-\Lambda_t}{C+\Theta}.\qquad\text{(7.3)}
 ```
 
 Since $`\Theta\ge0`$, lower bounds for the earlier batches may be inserted for $`\Pi_t`$. The computation gives

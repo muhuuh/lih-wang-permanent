@@ -8,7 +8,7 @@ The proof uses theorem T3 of the [introduction](../part0_intro.md#05-a-lower-bou
 
 ```math
 \mathcal H(\nu)+\sum x_{ij}\log x_{ij}\ \ge\
-\sum\phi(x_{ij})-\sum r_i\log r_i-\sum c_j\log c_j . \tag{M}
+\sum\phi(x_{ij})-\sum r_i\log r_i-\sum c_j\log c_j .\qquad\text{(M)}
 ```
 
 As usual $`0\log0=0`$.
@@ -60,7 +60,7 @@ Compare, let p grow, and substitute $`\mathcal H(\nu)=\log Z-\sum x\log w`$. Thi
 For a nonnegative B, write $`Z_B(z)=\sum_\omega z^{|\omega|}\prod_{ij\in\omega}B_{ij}`$, summing over partial matchings. For doubly stochastic B, $`0 \lt y \lt 1`$, $`z \gt 0`$, use (M) with $`x=yB`$ and the log-sum inequality. With $`h(a)=a+\phi(a)`$ this gives
 
 ```math
-\log Z_B(z)\ \ge\ n\,[y\log(z/y)-y-2(1-y)\log(1-y)]+\sum_{ij}h(yB_{ij}). \tag{Z}
+\log Z_B(z)\ \ge\ n\,[y\log(z/y)-y-2(1-y)\log(1-y)]+\sum_{ij}h(yB_{ij}).\qquad\text{(Z)}
 ```
 
 The number y may depend on z. The page on [matrices whose entries are not small](entry_floor.md) uses this freedom.

@@ -28,7 +28,7 @@ D_{ij}=q_{ij}\ (i\in I),\qquad D_{ij}=\frac{C_j}x\ (i\in U)
 is doubly stochastic, and
 
 ```math
-G(A)\ \ge\ G(B)\ \ge\ \sum_i\sum_{j\in C}\beta_n(b_{ij})-\Lambda(n,K)+E\,G(D)-E\sum_{j\in J'}C_j\log\frac{C_j}{m_j} \tag{1}
+G(A)\ \ge\ G(B)\ \ge\ \sum_i\sum_{j\in C}\beta_n(b_{ij})-\Lambda(n,K)+E\,G(D)-E\sum_{j\in J'}C_j\log\frac{C_j}{m_j}\qquad\text{(1)}
 ```
 
 with $`\Lambda(n,K)=\sum_{m=N}^{n-1}[f(n-1)-f(m)]`$ and $`0\le\Lambda(n,K)\le\frac{K(K-1)}{4(n-1)(n-K)}`$.
@@ -42,7 +42,7 @@ with $`\Lambda(n,K)=\sum_{m=N}^{n-1}[f(n-1)-f(m)]`$ and $`0\le\Lambda(n,K)\le\fr
 and for which $`\|D\|_F^2\le\sum_{I\times J'}q_{ij}^2+\max_j\min(1,l_j+KP_j)`$. Then
 
 ```math
-G(A)\ \ge\ \sum_{i\in I}\sum_{j\in C}\beta_n(a_{ij})+|U|\sum_{j\in C}\beta_n(\beta_j)-\Lambda(n,K)+\frac c2V-\min(Q,Q') , \tag{2}
+G(A)\ \ge\ \sum_{i\in I}\sum_{j\in C}\beta_n(a_{ij})+|U|\sum_{j\in C}\beta_n(\beta_j)-\Lambda(n,K)+\frac c2V-\min(Q,Q') ,\qquad\text{(2)}
 ```
 
 ```math

@@ -38,7 +38,7 @@ By (M) of [Random partial matchings](matching.md) the bracket is at least $`\sum
 **Lemma 2.** If moreover $`0\le b\le1`$ and $`G(D)\ge b\,H(D)`$ for all outcomes, then
 
 ```math
-G(A)\ \ge\ b\,H(A)+(1-b)\sum_Eh(a_{ij})+b\Bigl[E\sum_{\text{unused}}h(D_{ij})-\sum_{E^c}h(a_{ij})\Bigr]-\mathcal D-\frac{s}{2N_0}-\frac{b\,s}{6(N_0-1)(n-1)} , \tag{1}
+G(A)\ \ge\ b\,H(A)+(1-b)\sum_Eh(a_{ij})+b\Bigl[E\sum_{\text{unused}}h(D_{ij})-\sum_{E^c}h(a_{ij})\Bigr]-\mathcal D-\frac{s}{2N_0}-\frac{b\,s}{6(N_0-1)(n-1)} ,\qquad\text{(1)}
 ```
 
 where $`s=\sum_Ea_{ij}=E(n-N)`$. The bracket is at least $`0`$. If $`a_{ij}=E[X_iY_jD_{ij}]`$ and $`w_{ij}=E\,X_iY_j\gt0`$, the cell $`(i,j)`$ contributes at least $`\frac{a_{ij}^2}2\bigl(\frac1{w_{ij}}-1\bigr)`$ to it.

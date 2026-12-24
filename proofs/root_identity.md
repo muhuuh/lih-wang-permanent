@@ -14,7 +14,7 @@ Let $`e_l`$ be a coordinate unit vector. The real-rooted expansion of $`p(\mathb
 
 ```math
 H_j(z)=\sum_{a,b}\frac{w_{ab}}{(1+za)(1+zb)},\qquad
-w_{ab}\ge0, \qquad a,b\in\lbrace a_1,\ldots,a_m\rbrace . \tag{2}
+w_{ab}\ge0, \qquad a,b\in\lbrace a_1,\ldots,a_m\rbrace .\qquad\text{(2)}
 ```
 
 The weights depend on $`j,y`$. In particular $`B_j(y):=-H_j'(0)/2`$ is a positive semidefinite quadratic form, $`\sum_j B_j(y)=H(y)`$ by homogeneity, and

@@ -27,7 +27,7 @@ Write $`r=1-a`$. Initially select the m diagonal positions of X independently wi
 
 ```math
 \mathrm{Var}_\mu\ell\le mar,\qquad
-D(\mu\Vert\nu)\le .0002, \tag{1}
+D(\mu\Vert\nu)\le .0002,\qquad\text{(1)}
 ```
 
 where $`\nu`$ is the initial law.
@@ -99,7 +99,7 @@ c_\theta E\sum C_{ij}(z_i+w_j)^2=c_\theta E(z^\top d+w^\top e),\qquad c_\theta \
 The linear terms vanish in expectation. The constant component of the energy is $`2mE\beta^2\le a/(2r)`$. Write $`y=\|U-.5 J_m\|_F^2+\|V-.5 J_m\|_F^2\le.5`$. The covariance of Y on the centered subspace is scalar by permutation symmetry, and that scalar is at most $`mar/(m-1)`$ since the full trace is mar. Thus the centered part of the mean energy is at most $`m a y/[(m-1)r\cdot.18]`$. In total this price is bounded by
 
 ```math
-.84\frac{a}{2r}\left(1+\frac{2.005 y}{.18}\right). \tag{2}
+.84\frac{a}{2r}\left(1+\frac{2.005 y}{.18}\right).\qquad\text{(2)}
 ```
 
 ## 4. End of the proof

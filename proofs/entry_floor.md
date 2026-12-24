@@ -27,7 +27,7 @@ Let $`T=E[(1+Z X)C(X)]`$ with $`X`$ the square of a centered normal variable of 
 
 ```math
 \log P(A)\ \ge\ (1-1/n)H+
-\frac{s^2+\log(1-s^2)}2+\frac{s^3}{6n}-\frac1{12n}+\log T. \tag{F}
+\frac{s^2+\log(1-s^2)}2+\frac{s^3}{6n}-\frac1{12n}+\log T.\qquad\text{(F)}
 ```
 
 The normal variable is only a way to write a polynomial of degree five in $`r`$.
@@ -58,7 +58,7 @@ It follows from $`n!\le\sqrt{2\pi n}(n/e)^n e^{1/(12n)}`$ that
 ```math
 P(A)\ge e^{-1/(12n)}\sqrt{\frac n{2\pi}}
 \int_s^\infty \frac{1-s^2/w^2}{1-s}
-\exp\left(n[1-w+\log w-\tfrac{s(w-1)^2}{(1-s)w}]+\sum h(D_{ij}/w)\right)\,dw . \tag{I}
+\exp\left(n[1-w+\log w-\tfrac{s(w-1)^2}{(1-s)w}]+\sum h(D_{ij}/w)\right)\,dw .\qquad\text{(I)}
 ```
 
 ## 3. Pair $`w`$ with $`1/w`$

@@ -41,7 +41,7 @@ where $`C_F`$ uses all rows and selected columns, and $`z_j`$ is any constant pe
 \boxed{
 G(A)\ge bH(A)+(1-b)C_F+bW-\frac{k}{2N}
 -\frac{k}{6(N-1)(n-1)}
-- c_\theta\sum_{j\notin F} V_j\,\frac1N\sum_i\frac1{x_{ij}-e_i}.}\tag{S}
+- c_\theta\sum_{j\notin F} V_j\,\frac1N\sum_i\frac1{x_{ij}-e_i}.}\qquad\text{(S)}
 ```
 
 One may replace $`k/(2N)`$ with the smaller exact $`k-\log(d_N/d_n)`$, $`d_n=n!/n^n`$.

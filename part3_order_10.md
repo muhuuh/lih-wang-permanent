@@ -23,7 +23,7 @@ With [Lemma 0.1](part0_intro.md#04-two-inequalities-that-give-all-t) this gives 
 Let $`v_a\le v\le v_b`$ be the range. The target is $`\sum_kw_kc_k`$ with $`w_k=1-2^{1-k}`$ for $`\Psi`$ and $`w_k=k(k-1)2^{2-k}`$ for $`P''(\frac12)`$. For all real $`10\times10`$ matrices $`X`$ with zero line sums
 
 ```math
-\text{target}=\sum_{\text{blocks}}\rho(v)\,\mathrm{Avg}[\mu S]+\sum_{\text{lines}}w\bigl(P(1)-1-\alpha-\beta h(X)\bigr)+e\,v+r(X) . \tag{ID}
+\text{target}=\sum_{\text{blocks}}\rho(v)\,\mathrm{Avg}[\mu S]+\sum_{\text{lines}}w\bigl(P(1)-1-\alpha-\beta h(X)\bigr)+e\,v+r(X) .\qquad\text{(ID)}
 ```
 
 - $`\rho`$ is one of $`1`$, $`v_b-v`$, $`v-v_a`$, $`(v_b-v)(v-v_a)`$. If $`v_a=0`$, only the first two are used.

@@ -48,7 +48,7 @@ Indeed each available row gives at least $`\min(p_{ij},p_{ih})(z_j-z_h)`$ by com
 \sum_i X_i R_i=s,\quad \mathbf1^\top R_i=0,\quad
 |R_{ij}|\le p_{ij}\mathrm{osc}(s)/\lambda,\quad
 \sum_i X_i\sum_{j:p_{ij} \gt 0} R_{ij}^2/p_{ij}
-= z^\top L_Xz\le\|s\|^2/\lambda . \tag{1}
+= z^\top L_Xz\le\|s\|^2/\lambda .\qquad\text{(1)}
 ```
 
 The equality follows from the variance formula for each $`L_i`$. In particular no positive mass is placed at a zero.

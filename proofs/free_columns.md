@@ -86,7 +86,7 @@ g_b^{I,c}=1-\frac{z^I_b}{s^{I,c}_b}=\frac{(C_{p_{I,c}}t)_b}{s_b},\qquad\theta=\m
 Let $`U`$ be the set of the rows not used by $`K_1`$ under the child law and $`\kappa`$ its law, and $`I`$ the complement of $`U`$. Then $`z_b`$ is the sum of $`\kappa(U)z^I_b`$, and $`a_{bc}`$ the sum of $`\kappa(U)p^I_{bc}`$, over the $`U`$ that contain $`b`$, and $`\Pr(b\in U)=r_b`$. So $`\zeta_b`$ is a mean of the $`z^I_b`$, and $`\frac{x_{bc}}{\zeta_b}`$ is a mean of the $`R^I_{bc}`$. With Lemma A, for all $`|I|\le k_1`$ and $`b\notin I`$
 
 ```math
-q\,\zeta_b\le z^I_b\le\frac{\zeta_b}q,\qquad R^I_{bc}\le\frac{x_{bc}}{q\,\zeta_b} . \tag{1}
+q\,\zeta_b\le z^I_b\le\frac{\zeta_b}q,\qquad R^I_{bc}\le\frac{x_{bc}}{q\,\zeta_b} .\qquad\text{(1)}
 ```
 
 **Lemma B.** Let $`\theta_*\lt1`$, $`q_*=(1-\theta_*)^{k_1}`$, $`\theta_*\gt \frac1{l+1}`$ and $`\theta_*q_*\gt \frac M\rho\bigl(1+\frac S{q_*}\bigr)`$. Then $`\theta\lt \theta_*`$. Moreover, with $`x=\frac M{\rho q}`$, for all $`|I|\le k_1`$ and $`c\in L`$
@@ -106,7 +106,7 @@ K'=\frac{2(1-\rho'+S')}{\rho'(1-\frac72\theta)},\qquad g=2\theta\sqrt{\frac{(1-\
 The proof of Theorem 1 of the backward step works for $`p_I`$ with $`\theta`$ in place of $`\beta`$. So for $`|I|=k_1`$ and all $`x`$
 
 ```math
-C_{p_I}[x]\ \ge\ \lambda_0\sum_{b\in U\cap\mathcal G}(z^I_b)^2x_b^2 . \tag{2}
+C_{p_I}[x]\ \ge\ \lambda_0\sum_{b\in U\cap\mathcal G}(z^I_b)^2x_b^2 .\qquad\text{(2)}
 ```
 
 **Lemma C.** Let $`I`$ be a set of $`r-1`$ rows, $`1\le r\le k_1+1`$, and $`K_r`$ a set of at most $`k_1-r+1`$ columns of $`K_1`$. Let $`f`$ be the normalized polynomial for the injections of $`K_r\cup L`$ into the rows outside $`I`$ with the weights $`w`$, and $`g_b^c`$ the numbers as above for $`c\in L`$. Then $`\lambda_{\max}(t^c)\le\theta`$, $`0\le g_b^c\le\theta`$ and $`\sum_{c\in L}g_b^c\le\frac{K'}2`$ for every row $`b\notin I`$.
@@ -144,7 +144,7 @@ The law $`\kappa`$ does not depend on $`j`$. For $`c\le\frac\theta2`$ Lemma C gi
 **Proposition 3 (one step).** With $`b_1=\frac M\rho(1+S)`$, $`L_0=1-\frac23(b_1-u)_+`$ and $`c(S)=\Bigl(\frac{1+\bar V}{\lambda_0L_0}+M(1+\frac M\rho)^2\Bigr)^{-1}`$
 
 ```math
-G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2c(S)\sum_{i\in\mathcal G}\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2-\frac{V_j}2 . \tag{3}
+G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2c(S)\sum_{i\in\mathcal G}\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2-\frac{V_j}2 .\qquad\text{(3)}
 ```
 
 *Proof.* As for Theorem 2 of the backward step. With $`x=\frac M\rho`$ the largest root for $`f_j`$ is at most $`x+\sum_i(a_{ij}-xz_i)_+\le b_1`$, since $`a_{ij}-xz_i=r_i(x_{ij}-x\zeta_i)`$. So the first part of the step is at least $`\frac{L_0}2Q_j\ge\frac{L_0}2\bigl[\frac{\lambda_0}{1+\bar V}\sum_{\mathcal G}z_i^2b_i^2-V_j\bigr]`$. The Bernoulli part is treated row by row as before, with $`a_{ij}\le M`$ and $`\frac{a_{ij}}{z_i}\le\frac M\rho`$ in $`\mathcal G`$. ∎
@@ -166,7 +166,7 @@ or $`a_{l'}=e_{l'}=f_{l'}=0`$ for a level that is left out. Let $`\mathcal A=\fr
 **Theorem 4.**
 
 ```math
-\log P(A)\ \ge\ H_{K_1}\Bigl(1-\frac{k\mathcal A}N\Bigr)-\frac{k\mathcal A}NH_{K_2}+(1-M)\mathcal A\,H_\Lambda-\Bigl(H_{K_2}+\frac{k_2}N\Bigr)\mathcal E-\mathcal F-\frac{k_1(k_1-1)}{4n(n-k_1)} . \tag{4}
+\log P(A)\ \ge\ H_{K_1}\Bigl(1-\frac{k\mathcal A}N\Bigr)-\frac{k\mathcal A}NH_{K_2}+(1-M)\mathcal A\,H_\Lambda-\Bigl(H_{K_2}+\frac{k_2}N\Bigr)\mathcal E-\mathcal F-\frac{k_1(k_1-1)}{4n(n-k_1)} .\qquad\text{(4)}
 ```
 
 Zero entries are allowed, and the same holds for rows.

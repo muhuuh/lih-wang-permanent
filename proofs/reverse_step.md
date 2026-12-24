@@ -22,7 +22,7 @@ The parent $`\bar B`$ averages the last m columns, and $`\bar W`$ averages the l
 
 ```math
 F(B,W)-F(\bar B,\bar W)
-=-\log f(y)+\sum_i r_i D_{\rm Ber}(p_i\Vert q_i). \tag{R}
+=-\log f(y)+\sum_i r_i D_{\rm Ber}(p_i\Vert q_i).\qquad\text{(R)}
 ```
 
 Indeed relative to the temporary matrix the child permanent ratio is $`E_\rho\sum_{i\in U} t_i=1`$ by symmetry of assignments, and the parent ratio is $`f(y)`$. The log weight term splits row by row by the relative entropy chain rule. The conditional shares of column j are precisely p and q. The other shares are equal within each row on both sides.
@@ -42,7 +42,7 @@ Q=b^\top(\mathrm{diag}\,s-K)b=\sum_\ell(\lambda_\ell-u)^2.
 The equality follows by twice differentiating $`-\log f(\mathbf1+zb)`$ at zero, using either the subset expansion or the factorization. Define $`z_*=\min(\max_i b_i,\sqrt{\alpha Q})`$ and $`L(z)=(z-\log(1+z))/z^2`$ with $`L(0)=1/2`$. Then
 
 ```math
--\log f(y)\ \ge L(z_*)Q. \tag{Q}
+-\log f(y)\ \ge L(z_*)Q.\qquad\text{(Q)}
 ```
 
 Indeed $`\max(\lambda_\ell-u)\le\sqrt{\alpha Q}`$ by the zero sum and Cauchy. Also $`\lambda_\ell\le\max t_i`$ since $`f(\mathbf1-z t) \gt 0`$ for $`0\le z \lt 1/\max t_i`$. Finally $`L(x)=\int_0^1 v/(1+vx)\,dv`$ decreases for $`x \gt -1`$. Apply this to each centered parameter and sum.

@@ -86,6 +86,6 @@ Jensen gives $`E v(D)\ge v_J-k/n`$ where $`v_J=\sum_{i,j:\,j\in J}(a_{ij}-1/n)^2
 -\mathcal D-1/(4\cdot999\cdot1000)-.867/2000 .
 ```
 
-The coefficient is greater than .75767 and the total loss is below .01220 using the unrounded estimate for $`\mathcal D`$. For $`v\le.60`$ this exceeds $`.637H`$ since $`H \gt .1575`$. For larger v it exceeds $`.704H`$ since $`H \gt .30`$. This is [enough](enough.md#3-a-table-of-sufficient-constants) for $`v\le.60`$ and for $`v\le.80`$. For larger $`v`$ we have $`H\gt .40`$, and $`\mathrm{need}(n,H)\le.704H`$ by the [criterion for every $`H`$](../part4_far_from_J.md#48-a-criterion-for-every-h). For $`H\ge1.80`$ use Theorem 3.
+The coefficient is greater than .75767 and the total loss is below .01220 using the unrounded estimate for $`\mathcal D`$. For $`v\le.60`$ this exceeds $`.637H`$ since $`H \gt .1575`$. For larger v it exceeds $`.704H`$ since $`H \gt .30`$. This is [enough](enough.md#3-a-table-of-sufficient-constants) for $`v\le.60`$ and for $`v\le.80`$. For larger $`v`$ we have $`H\gt .40`$, and $`\mathrm{need}(n,H)\le.704H`$ by the criterion of [section 4.8](../part4_far_from_J.md#48-a-criterion-for-every-h). For $`H\ge1.80`$ use Theorem 3.
 
 The program [spread_rest.py](../programs/classes/spread_rest.py) checks all numbers of this page with fractions. The two margins in the last step are at least $`.0068`$ and $`.0039`$. ∎

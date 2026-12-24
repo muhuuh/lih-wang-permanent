@@ -132,7 +132,7 @@ Let $`V_1(n)`$ and $`H_1(n)`$ be the limits of Theorem 4 and Theorem 3.
 *Proof with a computer.* For $`y\ge-\frac1{n-1}`$ we have $`\rho(y)\ge\frac12+\frac y6`$, because the rest of the series is $`y^2(\frac1{12}+\frac y{20}+\cdots)\ge0`$. So $`H\ge\frac{rv}2(1+\frac z3)`$ with $`z=\frac{rS_3}v`$. From $`\sum(y_{ij}+\frac1{n-1})(y_{ij}-u)^2\ge0`$ with the best $`u`$ follows $`z\ge\frac{v-1}{n-1}`$. Hence
 
 ```math
-H\ \ge\ \frac{rv}2\Bigl(1+\frac13\cdot\frac{v-1}{n-1}\Bigr) . \tag{1}
+H\ \ge\ \frac{rv}2\Bigl(1+\frac13\cdot\frac{v-1}{n-1}\Bigr) .\qquad\text{(1)}
 ```
 
 So $`v\gt V_1(n)`$ gives a smallest value of $`H`$, for example $`.2320`$ for $`n=11`$. From there to $`H_1(n)`$ the range of $`H`$ is divided into cells. On each cell the smaller one of two bounds is used: $`L(H_2)/H_1`$ of section 4 for small $`H`$, and $`\mathrm{need}(n,H_2)/H_1`$ of [part 4](../part4_far_from_J.md#48-a-criterion-for-every-h) for larger $`H`$. The two bounds cross near $`H=.4`$, and there the constant is largest. For $`n\ge1000`$ this is Proposition 5. ∎

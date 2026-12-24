@@ -32,7 +32,7 @@ The ranges cover every $`A`$, since $`0\le v=\sum a_{ij}^2-1\le\sum a_{ij}-1=8`$
 For a range $`v_a\le v\le v_b`$ the following is a polynomial identity for all real $`9\times9`$ matrices $`X`$ whose row sums and column sums are $`0`$:
 
 ```math
-\Psi-\varepsilon v=\sum_\rho\rho(v)\cdot\mathrm{Avg}\bigl[(1+X_c)\,S_\rho\bigr]+\sum_jw_j\bigl(P(1)-1-\alpha_j-\beta_jh_j\bigr) . \tag{ID}
+\Psi-\varepsilon v=\sum_\rho\rho(v)\cdot\mathrm{Avg}\bigl[(1+X_c)\,S_\rho\bigr]+\sum_jw_j\bigl(P(1)-1-\alpha_j-\beta_jh_j\bigr) .\qquad\text{(ID)}
 ```
 
 - $`\rho`$ runs over $`1`$, $`v_b-v`$, $`v-v_a`$ and $`(v_b-v)(v-v_a)`$. On the first range $`v_a=0`$, and only $`1`$ and $`v_b-v`$ are used. All four are nonnegative on the range.

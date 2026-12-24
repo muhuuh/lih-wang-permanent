@@ -31,7 +31,7 @@ with $`\lambda_0`$ and $`L_0`$ of the backward step for $`\beta=\beta(S)`$ and $
 **Proposition 3.** The mean of the step at the level $`l`$ over $`T`$ and $`j\in T`$ is at least
 
 ```math
-\frac v{2(n-1)}\,\alpha\bigl[c_0(1-2\alpha\pi)-2\alpha c_1\sigma\bigr] , \tag{1}
+\frac v{2(n-1)}\,\alpha\bigl[c_0(1-2\alpha\pi)-2\alpha c_1\sigma\bigr] ,\qquad\text{(1)}
 ```
 
 and it is at least $`0`$.
