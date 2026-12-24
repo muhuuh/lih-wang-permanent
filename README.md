@@ -4,7 +4,7 @@
 
 Six people each pick one of six chairs without talking. They win if nobody picks the same chair as somebody else. They have agreed on a plan, but a coin decides whether to follow it or to pick at random. **Is one coin for the whole group always at least as good as one coin each?**
 
-Say the plan gives each of three pairs two chairs of its own. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
+Say the plan gives each of three pairs two chairs of its own, and each person picks one of the two at random. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
 
 In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 500 billion up, and for 6, 7, 8, 9 and 10 people, for all plans.**
 
