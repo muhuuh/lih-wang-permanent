@@ -231,3 +231,8 @@ free_square.py
     ALL CHECKS PASSED
 free_square_cross.py
     ALL CHECKS PASSED
+
+programs/few_rows
+
+check.py
+    ALL CHECKS PASSED

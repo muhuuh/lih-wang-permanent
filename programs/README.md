@@ -12,9 +12,10 @@ Every program is started inside its own folder. It reads only files of this repo
 | [order11](order11) | the four exact identities for order 11, their lines and remainders, and the names of the graphs up to 11 edges | [Part 8](../part8_order_11.md) |
 | [far](far) | the certificate for the matching polynomial and the numbers H₁(n), each with two independent programs | [Part 4](../part4_far_from_J.md) |
 | [near](near) | the identities up to degree eight for the orders 12 to 39 and for all orders from 40 up, the numbers V₁(n), order 11 near J and the convexity close to J | [Part 5](../part5_near_J.md) |
-| [large](large) | the sum of the gains for the orders from 28,000 up, with two independent programs | [Part 6](../part6_large_orders.md) |
+| [large](large) | the sum of the gains for the orders from 10,400 up, with two independent programs | [Part 6](../part6_large_orders.md) |
 | [enough](enough) | which lower bound for per A is enough for all t | [Which lower bound is enough](../proofs/enough.md) |
 | [classes](classes) | the tables of the classes in between | [Part 7](../part7_classes.md) |
+| [few_rows](few_rows) | at most four different rows: all sizes of the four groups for the orders 22 to 99 | [Part 9](../part9_few_different_rows.md) |
 | [common](common) | graph sums, used for the orders 9, 10 and 11 | |
 
 ## Data files
@@ -25,8 +26,11 @@ Every program is started inside its own folder. It reads only files of this repo
 | `far/matching_bound.json` | the certificate of Theorem 4.1 |
 | `far/limits.txt` | the numbers H₁(n) of Theorem 3 for the orders 8 to 1000 |
 | `near/limits.txt` | the numbers V₁(n) of Theorem 4 for the orders 11 to 1000 |
+| `large/thresholds.txt` | for each interval of H the number of cells and the numbers τ_k of Lemma 12 in part 6 |
 | `near/outer_factor.json`, `enough/outer_factor_second.json` | two tables of the numbers D_k of [part 5](../part5_near_J.md#55-the-orders-from-41-on) |
 | `enough/constants.txt`, `enough/need.txt` | the numbers c(n) and the table for t = ½ of [proofs/enough.md](../proofs/enough.md) |
 | `enough/requirement.json` | what is needed on small cells of H for the orders 60, 80 and 100 to 1000, written by `requirement.py` |
+| `few_rows/certificates` | for the orders 22 to 29 the weights of Proposition 9.10, one line for each list of sizes: `g` the sizes, `mu` the coefficient, `cut`, `keep` and `split` the starts and splits. A block of groups is written as a number whose binary digits name the groups |
+| `few_rows/dependence.json` | the kernels of Lemma 9.8: `constant` for the proportions l/(l+m), `linear` for the sizes n, l, m and the other blocks |
 
 Some programs write a table into their own folder (`*.pkl`) the first time they run, so that the next run is faster. These files can be deleted at any time.

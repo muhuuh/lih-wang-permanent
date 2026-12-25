@@ -1,0 +1,82 @@
+$ python check.py
+450 constants Delta for blocks of at most 40 columns confirmed, 25 s
+order 22: 84 sizes, 11 by a large group, 31 by a chain, 42 by a certificate (12094999 boxes), smallest room 0.000306, 115 s
+order 23: 94 sizes, 16 by a large group, 46 by a chain, 32 by a certificate (8518916 boxes), smallest room 0.000245, 173 s
+order 24: 108 sizes, 16 by a large group, 65 by a chain, 27 by a certificate (7056562 boxes), smallest room 0.000493, 222 s
+order 25: 120 sizes, 16 by a large group, 86 by a chain, 18 by a certificate (4175146 boxes), smallest room 0.000089, 252 s
+order 26: 136 sizes, 23 by a large group, 103 by a chain, 10 by a certificate (2597242 boxes), smallest room 0.000655, 271 s
+order 27: 150 sizes, 23 by a large group, 123 by a chain, 4 by a certificate (1261290 boxes), smallest room 0.002165, 282 s
+order 28: 169 sizes, 31 by a large group, 136 by a chain, 2 by a certificate (618774 boxes), smallest room 0.001822, 290 s
+order 29: 185 sizes, 31 by a large group, 153 by a chain, 1 by a certificate (345982 boxes), smallest room 0.003437, 295 s
+order 30: 206 sizes, 41 by a large group, 165 by a chain, 0 by a certificate, smallest room 0.000171, 297 s
+order 31: 225 sizes, 41 by a large group, 184 by a chain, 0 by a certificate, smallest room 0.003747, 300 s
+order 32: 249 sizes, 41 by a large group, 208 by a chain, 0 by a certificate, smallest room 0.003379, 302 s
+order 33: 270 sizes, 53 by a large group, 217 by a chain, 0 by a certificate, smallest room 0.001045, 305 s
+order 34: 297 sizes, 53 by a large group, 244 by a chain, 0 by a certificate, smallest room 0.004130, 308 s
+order 35: 321 sizes, 53 by a large group, 268 by a chain, 0 by a certificate, smallest room 0.006985, 310 s
+order 36: 351 sizes, 67 by a large group, 284 by a chain, 0 by a certificate, smallest room 0.001705, 313 s
+order 37: 378 sizes, 67 by a large group, 311 by a chain, 0 by a certificate, smallest room 0.004353, 315 s
+order 38: 411 sizes, 67 by a large group, 344 by a chain, 0 by a certificate, smallest room 0.006865, 318 s
+order 39: 441 sizes, 83 by a large group, 358 by a chain, 0 by a certificate, smallest room 0.002003, 321 s
+order 40: 478 sizes, 83 by a large group, 395 by a chain, 0 by a certificate, smallest room 0.004453, 323 s
+order 41: 511 sizes, 102 by a large group, 409 by a chain, 0 by a certificate, smallest room 0.000034, 326 s
+order 42: 551 sizes, 102 by a large group, 449 by a chain, 0 by a certificate, smallest room 0.002700, 329 s
+order 43: 588 sizes, 102 by a large group, 486 by a chain, 0 by a certificate, smallest room 0.005229, 331 s
+order 44: 632 sizes, 123 by a large group, 509 by a chain, 0 by a certificate, smallest room 0.001095, 334 s
+order 45: 672 sizes, 123 by a large group, 549 by a chain, 0 by a certificate, smallest room 0.003584, 337 s
+order 46: 720 sizes, 83 by a large group, 637 by a chain, 0 by a certificate, smallest room 0.000060, 337 s
+order 47: 764 sizes, 83 by a large group, 681 by a chain, 0 by a certificate, smallest room 0.001442, 337 s
+order 48: 816 sizes, 83 by a large group, 733 by a chain, 0 by a certificate, smallest room 0.001663, 338 s
+order 49: 864 sizes, 102 by a large group, 762 by a chain, 0 by a certificate, smallest room 0.000841, 338 s
+order 50: 920 sizes, 102 by a large group, 818 by a chain, 0 by a certificate, smallest room 0.002886, 338 s
+order 51: 972 sizes, 102 by a large group, 870 by a chain, 0 by a certificate, smallest room 0.004150, 339 s
+order 52: 1033 sizes, 123 by a large group, 910 by a chain, 0 by a certificate, smallest room 0.000804, 339 s
+order 53: 1089 sizes, 123 by a large group, 966 by a chain, 0 by a certificate, smallest room 0.002383, 339 s
+order 54: 1154 sizes, 123 by a large group, 1031 by a chain, 0 by a certificate, smallest room 0.003984, 340 s
+order 55: 1215 sizes, 147 by a large group, 1068 by a chain, 0 by a certificate, smallest room 0.000811, 340 s
+order 56: 1285 sizes, 147 by a large group, 1138 by a chain, 0 by a certificate, smallest room 0.002328, 341 s
+order 57: 1350 sizes, 147 by a large group, 1203 by a chain, 0 by a certificate, smallest room 0.003789, 341 s
+order 58: 1425 sizes, 174 by a large group, 1251 by a chain, 0 by a certificate, smallest room 0.000776, 342 s
+order 59: 1495 sizes, 174 by a large group, 1321 by a chain, 0 by a certificate, smallest room 0.002216, 342 s
+order 60: 1575 sizes, 174 by a large group, 1401 by a chain, 0 by a certificate, smallest room 0.004034, 343 s
+order 61: 1650 sizes, 204 by a large group, 1446 by a chain, 0 by a certificate, smallest room 0.000753, 343 s
+order 62: 1735 sizes, 204 by a large group, 1531 by a chain, 0 by a certificate, smallest room 0.002140, 344 s
+order 63: 1815 sizes, 204 by a large group, 1611 by a chain, 0 by a certificate, smallest room 0.003498, 345 s
+order 64: 1906 sizes, 237 by a large group, 1669 by a chain, 0 by a certificate, smallest room 0.000740, 345 s
+order 65: 1991 sizes, 237 by a large group, 1754 by a chain, 0 by a certificate, smallest room 0.002097, 346 s
+order 66: 2087 sizes, 237 by a large group, 1850 by a chain, 0 by a certificate, smallest room 0.003391, 347 s
+order 67: 2178 sizes, 274 by a large group, 1904 by a chain, 0 by a certificate, smallest room 0.000752, 347 s
+order 68: 2280 sizes, 274 by a large group, 2006 by a chain, 0 by a certificate, smallest room 0.001999, 348 s
+order 69: 2376 sizes, 274 by a large group, 2102 by a chain, 0 by a certificate, smallest room 0.003249, 349 s
+order 70: 2484 sizes, 314 by a large group, 2170 by a chain, 0 by a certificate, smallest room 0.000721, 350 s
+order 71: 2586 sizes, 314 by a large group, 2272 by a chain, 0 by a certificate, smallest room 0.001906, 351 s
+order 72: 2700 sizes, 314 by a large group, 2386 by a chain, 0 by a certificate, smallest room 0.003136, 352 s
+order 73: 2808 sizes, 358 by a large group, 2450 by a chain, 0 by a certificate, smallest room 0.000647, 353 s
+order 74: 2928 sizes, 358 by a large group, 2570 by a chain, 0 by a certificate, smallest room 0.001854, 354 s
+order 75: 3042 sizes, 358 by a large group, 2684 by a chain, 0 by a certificate, smallest room 0.002962, 355 s
+order 76: 3169 sizes, 406 by a large group, 2763 by a chain, 0 by a certificate, smallest room 0.000633, 356 s
+order 77: 3289 sizes, 406 by a large group, 2883 by a chain, 0 by a certificate, smallest room 0.001739, 357 s
+order 78: 3422 sizes, 406 by a large group, 3016 by a chain, 0 by a certificate, smallest room 0.002876, 358 s
+order 79: 3549 sizes, 458 by a large group, 3091 by a chain, 0 by a certificate, smallest room 0.000571, 359 s
+order 80: 3689 sizes, 458 by a large group, 3231 by a chain, 0 by a certificate, smallest room 0.002064, 360 s
+order 81: 3822 sizes, 458 by a large group, 3364 by a chain, 0 by a certificate, smallest room 0.002744, 361 s
+order 82: 3969 sizes, 514 by a large group, 3455 by a chain, 0 by a certificate, smallest room 0.000522, 363 s
+order 83: 4109 sizes, 514 by a large group, 3595 by a chain, 0 by a certificate, smallest room 0.001558, 364 s
+order 84: 4263 sizes, 514 by a large group, 3749 by a chain, 0 by a certificate, smallest room 0.002479, 365 s
+order 85: 4410 sizes, 575 by a large group, 3835 by a chain, 0 by a certificate, smallest room 0.000213, 367 s
+order 86: 4571 sizes, 575 by a large group, 3996 by a chain, 0 by a certificate, smallest room 0.000892, 368 s
+order 87: 4725 sizes, 575 by a large group, 4150 by a chain, 0 by a certificate, smallest room 0.001727, 370 s
+order 88: 4894 sizes, 575 by a large group, 4319 by a chain, 0 by a certificate, smallest room 0.002598, 371 s
+order 89: 5055 sizes, 640 by a large group, 4415 by a chain, 0 by a certificate, smallest room 0.000495, 373 s
+order 90: 5231 sizes, 640 by a large group, 4591 by a chain, 0 by a certificate, smallest room 0.001429, 375 s
+order 91: 5400 sizes, 640 by a large group, 4760 by a chain, 0 by a certificate, smallest room 0.002337, 376 s
+order 92: 5584 sizes, 710 by a large group, 4874 by a chain, 0 by a certificate, smallest room 0.000367, 378 s
+order 93: 5760 sizes, 710 by a large group, 5050 by a chain, 0 by a certificate, smallest room 0.001292, 380 s
+order 94: 5952 sizes, 710 by a large group, 5242 by a chain, 0 by a certificate, smallest room 0.002157, 382 s
+order 95: 6136 sizes, 785 by a large group, 5351 by a chain, 0 by a certificate, smallest room 0.000268, 384 s
+order 96: 6336 sizes, 785 by a large group, 5551 by a chain, 0 by a certificate, smallest room 0.001130, 386 s
+order 97: 6528 sizes, 785 by a large group, 5743 by a chain, 0 by a certificate, smallest room 0.002056, 388 s
+order 98: 6736 sizes, 865 by a large group, 5871 by a chain, 0 by a certificate, smallest room 0.000269, 390 s
+order 99: 6936 sizes, 865 by a large group, 6071 by a chain, 0 by a certificate, smallest room 0.001128, 392 s
+together 176405 sizes, 21985 by a large group, 154284 by a chain, 136 by a certificate, 392 s
+ALL CHECKS PASSED

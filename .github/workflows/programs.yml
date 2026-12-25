@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [orders-6-to-8, order-9, far-from-J, near-J, large-orders, classes]
+        part: [orders-6-to-8, order-9, far-from-J, near-J, large-orders, few-rows, classes]
     defaults:
       run:
         shell: bash
@@ -76,6 +76,11 @@ jobs:
             python $f | tee result.txt
             tail -1 result.txt | grep -qx "ALL CHECKS PASSED"
           done
+
+      - name: At most four different rows
+        if: matrix.part == 'few-rows'
+        working-directory: programs/few_rows
+        run: python check.py | tee result.txt && tail -1 result.txt | grep -qx "ALL CHECKS PASSED"
 
       - name: Classes in between
         if: matrix.part == 'classes'

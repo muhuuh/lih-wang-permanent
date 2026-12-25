@@ -1,66 +1,156 @@
 $ python levels_second.py
-n >= 28000. Lower bounds for G(A)/H(A) and what is needed
-H from 0.204000 to 0.211139  k = 13  G/H >= 0.637190 (at the share 0.1050, a = 0.0598)  needed 0.5990  ok
-H from 0.211139 to 0.218528  k = 13  G/H >= 0.637791 (at the share 0.1050, a = 0.0608)  needed 0.5990  ok
-H from 0.218528 to 0.225000  k = 13  G/H >= 0.638450 (at the share 0.1100, a = 0.0631)  needed 0.5990  ok
-H from 0.225000 to 0.232874  k = 13  G/H >= 0.638798 (at the share 0.1100, a = 0.0642)  needed 0.6070  ok
-H from 0.232874 to 0.241024  k = 13  G/H >= 0.639288 (at the share 0.1100, a = 0.0653)  needed 0.6070  ok
-H from 0.241024 to 0.250000  k = 13  G/H >= 0.639703 (at the share 0.1150, a = 0.0679)  needed 0.6070  ok
-H from 0.250000 to 0.258749  k = 13  G/H >= 0.640177 (at the share 0.1150, a = 0.0691)  needed 0.6150  ok
-H from 0.258749 to 0.267805  k = 14  G/H >= 0.640561 (at the share 0.1200, a = 0.0692)  needed 0.6150  ok
-H from 0.267805 to 0.275000  k = 14  G/H >= 0.641066 (at the share 0.1200, a = 0.0701)  needed 0.6150  ok
-H from 0.275000 to 0.284625  k = 14  G/H >= 0.641156 (at the share 0.1200, a = 0.0713)  needed 0.6221  ok
-H from 0.284625 to 0.294586  k = 14  G/H >= 0.641445 (at the share 0.1250, a = 0.0740)  needed 0.6221  ok
-H from 0.294586 to 0.304896  k = 14  G/H >= 0.641690 (at the share 0.1250, a = 0.0752)  needed 0.6221  ok
-H from 0.304896 to 0.315567  k = 15  G/H >= 0.641873 (at the share 0.1250, a = 0.0740)  needed 0.6221  ok
-H from 0.315567 to 0.326611  k = 15  G/H >= 0.642060 (at the share 0.1300, a = 0.0767)  needed 0.6221  ok
-H from 0.326611 to 0.338042  k = 15  G/H >= 0.642215 (at the share 0.1300, a = 0.0780)  needed 0.6221  ok
-H from 0.338042 to 0.349873  k = 15  G/H >= 0.642336 (at the share 0.1300, a = 0.0794)  needed 0.6221  ok
-H from 0.349873 to 0.362118  k = 15  G/H >= 0.642415 (at the share 0.1350, a = 0.0822)  needed 0.6221  ok
-H from 0.362118 to 0.374792  k = 15  G/H >= 0.642460 (at the share 0.1350, a = 0.0836)  needed 0.6221  ok
-H from 0.374792 to 0.387909  k = 15  G/H >= 0.642470 (at the share 0.1350, a = 0.0851)  needed 0.6221  ok
-H from 0.387909 to 0.401485  k = 15  G/H >= 0.642444 (at the share 0.1400, a = 0.0881)  needed 0.6221  ok
-H from 0.401485 to 0.415536  k = 16  G/H >= 0.642384 (at the share 0.1400, a = 0.0868)  needed 0.6221  ok
-H from 0.415536 to 0.430079  k = 16  G/H >= 0.642311 (at the share 0.1400, a = 0.0883)  needed 0.6221  ok
-H from 0.430079 to 0.445131  k = 16  G/H >= 0.642195 (at the share 0.1450, a = 0.0914)  needed 0.6221  ok
-H from 0.445131 to 0.460710  k = 16  G/H >= 0.642045 (at the share 0.1450, a = 0.0929)  needed 0.6221  ok
-H from 0.460710 to 0.476834  k = 16  G/H >= 0.641863 (at the share 0.1450, a = 0.0946)  needed 0.6221  ok
-H from 0.476834 to 0.493523  k = 17  G/H >= 0.641646 (at the share 0.1500, a = 0.0949)  needed 0.6221  ok
-H from 0.493523 to 0.510796  k = 17  G/H >= 0.641413 (at the share 0.1500, a = 0.0965)  needed 0.6221  ok
-H from 0.510796 to 0.528673  k = 17  G/H >= 0.641151 (at the share 0.1500, a = 0.0982)  needed 0.6221  ok
-H from 0.528673 to 0.547176  k = 17  G/H >= 0.640857 (at the share 0.1550, a = 0.1015)  needed 0.6221  ok
-H from 0.547176 to 0.566327  k = 18  G/H >= 0.640504 (at the share 0.1550, a = 0.1003)  needed 0.6221  ok
-H from 0.566327 to 0.586148  k = 18  G/H >= 0.640162 (at the share 0.1550, a = 0.1021)  needed 0.6221  ok
-H from 0.586148 to 0.606663  k = 18  G/H >= 0.639789 (at the share 0.1550, a = 0.1039)  needed 0.6221  ok
-H from 0.606663 to 0.627896  k = 18  G/H >= 0.639381 (at the share 0.1600, a = 0.1073)  needed 0.6221  ok
-H from 0.627896 to 0.649872  k = 18  G/H >= 0.638937 (at the share 0.1600, a = 0.1092)  needed 0.6221  ok
-H from 0.649872 to 0.672617  k = 19  G/H >= 0.638466 (at the share 0.1600, a = 0.1081)  needed 0.6221  ok
-H from 0.672617 to 0.696158  k = 19  G/H >= 0.637986 (at the share 0.1600, a = 0.1100)  needed 0.6221  ok
-H from 0.696158 to 0.720523  k = 19  G/H >= 0.637472 (at the share 0.1650, a = 0.1135)  needed 0.6221  ok
-H from 0.720523 to 0.745741  k = 19  G/H >= 0.636923 (at the share 0.1650, a = 0.1155)  needed 0.6221  ok
-H from 0.745741 to 0.771841  k = 19  G/H >= 0.636344 (at the share 0.1650, a = 0.1175)  needed 0.6221  ok
-H from 0.771841 to 0.798855  k = 20  G/H >= 0.635769 (at the share 0.1650, a = 0.1165)  needed 0.6221  ok
-H from 0.798855 to 0.826814  k = 20  G/H >= 0.635155 (at the share 0.1700, a = 0.1203)  needed 0.6221  ok
-H from 0.826814 to 0.855752  k = 20  G/H >= 0.634506 (at the share 0.1700, a = 0.1224)  needed 0.6221  ok
-H from 0.855752 to 0.885703  k = 21  G/H >= 0.633843 (at the share 0.1700, a = 0.1215)  needed 0.6221  ok
-H from 0.885703 to 0.916702  k = 21  G/H >= 0.633161 (at the share 0.1700, a = 0.1236)  needed 0.6221  ok
-H from 0.916702 to 0.948786  k = 21  G/H >= 0.632449 (at the share 0.1700, a = 0.1258)  needed 0.6221  ok
-H from 0.948786 to 0.981993  k = 22  G/H >= 0.631718 (at the share 0.1750, a = 0.1268)  needed 0.6221  ok
-H from 0.981993 to 1.016362  k = 22  G/H >= 0.630967 (at the share 0.1750, a = 0.1290)  needed 0.6221  ok
-H from 1.016362 to 1.051934  k = 22  G/H >= 0.630186 (at the share 0.1750, a = 0.1312)  needed 0.6221  ok
-H from 1.051934 to 1.088751  k = 23  G/H >= 0.629389 (at the share 0.1750, a = 0.1305)  needed 0.6221  ok
-H from 1.088751 to 1.126857  k = 23  G/H >= 0.628578 (at the share 0.1750, a = 0.1328)  needed 0.6221  ok
-H from 1.126857 to 1.166296  k = 23  G/H >= 0.627738 (at the share 0.1750, a = 0.1351)  needed 0.6221  ok
-H from 1.166296 to 1.200000  k = 24  G/H >= 0.627077 (at the share 0.1800, a = 0.1360)  needed 0.6221  ok
-H from 1.200000 to 1.224000  k = 24  G/H >= 0.626650 (at the share 0.1800, a = 0.1374)  needed 0.6221  ok
-H from 1.224000 to 1.248480  k = 24  G/H >= 0.626139 (at the share 0.1800, a = 0.1387)  needed 0.6221  ok
-H from 1.248480 to 1.273449  k = 24  G/H >= 0.626839 (at the share 0.1825, a = 0.1401)  needed 0.6221  ok
-H from 1.273449 to 1.298917  k = 25  G/H >= 0.626313 (at the share 0.1825, a = 0.1387)  needed 0.6221  ok
-H from 1.298917 to 1.324895  k = 25  G/H >= 0.626429 (at the share 0.1837, a = 0.1400)  needed 0.6221  ok
-H from 1.324895 to 1.351392  k = 25  G/H >= 0.625899 (at the share 0.1837, a = 0.1414)  needed 0.6221  ok
-H from 1.351392 to 1.378419  k = 25  G/H >= 0.625359 (at the share 0.1850, a = 0.1433)  needed 0.6221  ok
-H from 1.378419 to 1.405987  k = 26  G/H >= 0.624804 (at the share 0.1850, a = 0.1419)  needed 0.6221  ok
-H from 1.405987 to 1.434106  k = 26  G/H >= 0.624268 (at the share 0.1837, a = 0.1429)  needed 0.6221  ok
-H from 1.434106 to 1.455000  k = 26  G/H >= 0.623937 (at the share 0.1825, a = 0.1434)  needed 0.6221  ok
-smallest room 0.001837
+n >= 10400. log P(A) >= (needed + 0.0003) H(A) on every interval of H
+H from 0.204000 to 0.208037  needed 0.5990  k up to   3  cells  512  boxes    29  ok
+H from 0.208037 to 0.212154  needed 0.5990  k up to   3  cells  512  boxes    29  ok
+H from 0.212154 to 0.216352  needed 0.5990  k up to   3  cells  512  boxes    31  ok
+H from 0.216352 to 0.220634  needed 0.5990  k up to   3  cells  512  boxes    31  ok
+H from 0.220634 to 0.225000  needed 0.5990  k up to   3  cells  512  boxes    33  ok
+H from 0.225000 to 0.228986  needed 0.6070  k up to   3  cells  512  boxes    35  ok
+H from 0.228986 to 0.233042  needed 0.6070  k up to   3  cells  512  boxes    35  ok
+H from 0.233042 to 0.237171  needed 0.6070  k up to   3  cells  512  boxes    37  ok
+H from 0.237171 to 0.241372  needed 0.6070  k up to   3  cells  512  boxes    37  ok
+H from 0.241372 to 0.245648  needed 0.6070  k up to   3  cells  512  boxes    39  ok
+H from 0.245648 to 0.250000  needed 0.6070  k up to   3  cells  512  boxes    41  ok
+H from 0.250000 to 0.254811  needed 0.6150  k up to   4  cells  512  boxes    39  ok
+H from 0.254811 to 0.259715  needed 0.6150  k up to   4  cells  512  boxes    39  ok
+H from 0.259715 to 0.264713  needed 0.6150  k up to   4  cells  512  boxes    39  ok
+H from 0.264713 to 0.269808  needed 0.6150  k up to   4  cells  512  boxes    39  ok
+H from 0.269808 to 0.275000  needed 0.6150  k up to   4  cells  512  boxes    41  ok
+H from 0.275000 to 0.280456  needed 0.6221  k up to   5  cells  512  boxes    45  ok
+H from 0.280456 to 0.286019  needed 0.6221  k up to   5  cells  512  boxes    47  ok
+H from 0.286019 to 0.291693  needed 0.6221  k up to   5  cells  512  boxes    47  ok
+H from 0.291693 to 0.297480  needed 0.6221  k up to   5  cells  512  boxes    47  ok
+H from 0.297480 to 0.303382  needed 0.6221  k up to   5  cells  512  boxes    47  ok
+H from 0.303382 to 0.309400  needed 0.6221  k up to   5  cells  512  boxes    47  ok
+H from 0.309400 to 0.315538  needed 0.6221  k up to   5  cells  512  boxes    49  ok
+H from 0.315538 to 0.321798  needed 0.6221  k up to   5  cells  512  boxes    51  ok
+H from 0.321798 to 0.328182  needed 0.6221  k up to   5  cells  512  boxes    51  ok
+H from 0.328182 to 0.334692  needed 0.6221  k up to   5  cells  512  boxes    51  ok
+H from 0.334692 to 0.341332  needed 0.6221  k up to   5  cells  512  boxes    53  ok
+H from 0.341332 to 0.348104  needed 0.6221  k up to   5  cells  512  boxes    55  ok
+H from 0.348104 to 0.355009  needed 0.6221  k up to   5  cells  512  boxes    59  ok
+H from 0.355009 to 0.362052  needed 0.6221  k up to   5  cells  512  boxes    61  ok
+H from 0.362052 to 0.369235  needed 0.6221  k up to   5  cells  512  boxes    67  ok
+H from 0.369235 to 0.376560  needed 0.6221  k up to   5  cells  512  boxes    69  ok
+H from 0.376560 to 0.384030  needed 0.6221  k up to   5  cells  512  boxes    63  ok
+H from 0.384030 to 0.391648  needed 0.6221  k up to   5  cells  512  boxes    67  ok
+H from 0.391648 to 0.399418  needed 0.6221  k up to   6  cells  512  boxes    61  ok
+H from 0.399418 to 0.407342  needed 0.6221  k up to   6  cells  512  boxes    61  ok
+H from 0.407342 to 0.415423  needed 0.6221  k up to   6  cells  512  boxes    61  ok
+H from 0.415423 to 0.423664  needed 0.6221  k up to   6  cells  512  boxes    61  ok
+H from 0.423664 to 0.432069  needed 0.6221  k up to   6  cells  512  boxes    63  ok
+H from 0.432069 to 0.440640  needed 0.6221  k up to   6  cells  512  boxes    63  ok
+H from 0.440640 to 0.449382  needed 0.6221  k up to   6  cells  512  boxes    63  ok
+H from 0.449382 to 0.458297  needed 0.6221  k up to   6  cells  512  boxes    67  ok
+H from 0.458297 to 0.467389  needed 0.6221  k up to   6  cells  512  boxes    69  ok
+H from 0.467389 to 0.476661  needed 0.6221  k up to   6  cells  512  boxes    69  ok
+H from 0.476661 to 0.486117  needed 0.6221  k up to   6  cells  512  boxes    71  ok
+H from 0.486117 to 0.495761  needed 0.6221  k up to   6  cells  512  boxes    79  ok
+H from 0.495761 to 0.505596  needed 0.6221  k up to   7  cells  512  boxes    67  ok
+H from 0.505596 to 0.515626  needed 0.6221  k up to   7  cells  512  boxes    69  ok
+H from 0.515626 to 0.525855  needed 0.6221  k up to   7  cells  512  boxes    71  ok
+H from 0.525855 to 0.536287  needed 0.6221  k up to   7  cells  512  boxes    77  ok
+H from 0.536287 to 0.546926  needed 0.6221  k up to   7  cells  512  boxes    73  ok
+H from 0.546926 to 0.557776  needed 0.6221  k up to   7  cells  512  boxes    83  ok
+H from 0.557776 to 0.568842  needed 0.6221  k up to   7  cells  512  boxes    81  ok
+H from 0.568842 to 0.580126  needed 0.6221  k up to   7  cells  512  boxes    83  ok
+H from 0.580126 to 0.591635  needed 0.6221  k up to   8  cells  512  boxes    75  ok
+H from 0.591635 to 0.603372  needed 0.6221  k up to   8  cells  512  boxes    83  ok
+H from 0.603372 to 0.615342  needed 0.6221  k up to   8  cells  512  boxes    85  ok
+H from 0.615342 to 0.627549  needed 0.6221  k up to   8  cells  512  boxes    89  ok
+H from 0.627549 to 0.639999  needed 0.6221  k up to   8  cells  512  boxes    93  ok
+H from 0.639999 to 0.652695  needed 0.6221  k up to   8  cells  512  boxes    93  ok
+H from 0.652695 to 0.665644  needed 0.6221  k up to   8  cells  512  boxes    97  ok
+H from 0.665644 to 0.678849  needed 0.6221  k up to   9  cells  512  boxes    89  ok
+H from 0.678849 to 0.692316  needed 0.6221  k up to   9  cells  512  boxes    97  ok
+H from 0.692316 to 0.706051  needed 0.6221  k up to   9  cells  512  boxes    97  ok
+H from 0.706051 to 0.720057  needed 0.6221  k up to   9  cells  512  boxes    99  ok
+H from 0.720057 to 0.734342  needed 0.6221  k up to   9  cells  512  boxes   111  ok
+H from 0.734342 to 0.748910  needed 0.6221  k up to  10  cells  512  boxes   103  ok
+H from 0.748910 to 0.763767  needed 0.6221  k up to  10  cells  512  boxes   107  ok
+H from 0.763767 to 0.778919  needed 0.6221  k up to  10  cells  512  boxes   113  ok
+H from 0.778919 to 0.794371  needed 0.6221  k up to  10  cells  512  boxes   123  ok
+H from 0.794371 to 0.810130  needed 0.6221  k up to  11  cells  512  boxes   119  ok
+H from 0.810130 to 0.826202  needed 0.6221  k up to  11  cells  512  boxes   119  ok
+H from 0.826202 to 0.842593  needed 0.6221  k up to  11  cells  512  boxes   133  ok
+H from 0.842593 to 0.859308  needed 0.6221  k up to  11  cells  512  boxes   131  ok
+H from 0.859308 to 0.876355  needed 0.6221  k up to  12  cells  512  boxes   123  ok
+H from 0.876355 to 0.893741  needed 0.6221  k up to  12  cells  512  boxes   135  ok
+H from 0.893741 to 0.911471  needed 0.6221  k up to  13  cells  512  boxes   137  ok
+H from 0.911471 to 0.929553  needed 0.6221  k up to  13  cells  512  boxes   141  ok
+H from 0.929553 to 0.947994  needed 0.6221  k up to  13  cells  512  boxes   147  ok
+H from 0.947994 to 0.966800  needed 0.6221  k up to  14  cells  512  boxes   147  ok
+H from 0.966800 to 0.985980  needed 0.6221  k up to  14  cells  512  boxes   163  ok
+H from 0.985980 to 1.005540  needed 0.6221  k up to  15  cells  512  boxes   167  ok
+H from 1.005540 to 1.025488  needed 0.6221  k up to  15  cells  512  boxes   175  ok
+H from 1.025488 to 1.045832  needed 0.6221  k up to  16  cells  512  boxes   183  ok
+H from 1.045832 to 1.066580  needed 0.6221  k up to  17  cells  512  boxes   199  ok
+H from 1.066580 to 1.087739  needed 0.6221  k up to  18  cells  512  boxes   209  ok
+H from 1.087739 to 1.109318  needed 0.6221  k up to  19  cells  512  boxes   229  ok
+H from 1.109318 to 1.131325  needed 0.6221  k up to  20  cells  512  boxes   251  ok
+H from 1.131325 to 1.153768  needed 0.6221  k up to  23  cells  512  boxes   291  ok
+H from 1.153768 to 1.176657  needed 0.6221  k up to  27  cells  512  boxes   393  ok
+H from 1.176657 to 1.200000  needed 0.6221  k up to  30  cells  512  boxes   461  ok
+H from 1.200000 to 1.207088  needed 0.6221  k up to  30  cells  512  boxes   473  ok
+H from 1.207088 to 1.214218  needed 0.6221  k up to  32  cells  512  boxes   483  ok
+H from 1.214218 to 1.221389  needed 0.6221  k up to  33  cells  512  boxes   499  ok
+H from 1.221389 to 1.228604  needed 0.6221  k up to  34  cells  512  boxes   517  ok
+H from 1.228604 to 1.235860  needed 0.6221  k up to  35  cells  512  boxes   533  ok
+H from 1.235860 to 1.243160  needed 0.6221  k up to  36  cells  512  boxes   545  ok
+H from 1.243160 to 1.250503  needed 0.6221  k up to  37  cells  512  boxes   559  ok
+H from 1.250503 to 1.257889  needed 0.6221  k up to  38  cells  512  boxes   571  ok
+H from 1.257889 to 1.265319  needed 0.6221  k up to  38  cells  512  boxes   579  ok
+H from 1.265319 to 1.272792  needed 0.6221  k up to  39  cells  512  boxes   589  ok
+H from 1.272792 to 1.280310  needed 0.6221  k up to  40  cells  512  boxes   601  ok
+H from 1.280310 to 1.287872  needed 0.6221  k up to  41  cells  512  boxes   613  ok
+H from 1.287872 to 1.295479  needed 0.6221  k up to  42  cells  512  boxes   627  ok
+H from 1.295479 to 1.303131  needed 0.6221  k up to  43  cells  512  boxes   639  ok
+H from 1.303131 to 1.310828  needed 0.6221  k up to  44  cells  512  boxes   651  ok
+H from 1.310828 to 1.318570  needed 0.6221  k up to  46  cells  512  boxes   675  ok
+H from 1.318570 to 1.326358  needed 0.6221  k up to  47  cells  512  boxes   681  ok
+H from 1.326358 to 1.334193  needed 0.6221  k up to  49  cells  512  boxes   701  ok
+H from 1.334193 to 1.342073  needed 0.6221  k up to  50  cells  512  boxes   715  ok
+H from 1.342073 to 1.350000  needed 0.6221  k up to  52  cells  512  boxes   745  ok
+H from 1.350000 to 1.354020  needed 0.6221  k up to  53  cells  512  boxes   755  ok
+H from 1.354020 to 1.358053  needed 0.6221  k up to  54  cells  512  boxes   769  ok
+H from 1.358053 to 1.362097  needed 0.6221  k up to  55  cells  512  boxes   787  ok
+H from 1.362097 to 1.366154  needed 0.6221  k up to  57  cells  512  boxes   811  ok
+H from 1.366154 to 1.370222  needed 0.6221  k up to  59  cells  512  boxes   839  ok
+H from 1.370222 to 1.374303  needed 0.6221  k up to  61  cells  512  boxes   865  ok
+H from 1.374303 to 1.378396  needed 0.6221  k up to  63  cells  512  boxes   895  ok
+H from 1.378396 to 1.382501  needed 0.6221  k up to  66  cells  512  boxes   939  ok
+H from 1.382501 to 1.386618  needed 0.6221  k up to  71  cells  512  boxes  1007  ok
+H from 1.386618 to 1.390747  needed 0.6221  k up to  51  cells 1024  boxes   727  ok
+H from 1.390747 to 1.394889  needed 0.6221  k up to  52  cells 1024  boxes   741  ok
+H from 1.394889 to 1.399043  needed 0.6221  k up to  53  cells 1024  boxes   755  ok
+H from 1.399043 to 1.403210  needed 0.6221  k up to  54  cells 1024  boxes   769  ok
+H from 1.403210 to 1.407389  needed 0.6221  k up to  55  cells 1024  boxes   783  ok
+H from 1.407389 to 1.411580  needed 0.6221  k up to  57  cells 1024  boxes   811  ok
+H from 1.411580 to 1.415784  needed 0.6221  k up to  58  cells 1024  boxes   827  ok
+H from 1.415784 to 1.420000  needed 0.6221  k up to  52  cells 2048  boxes   747  ok
+H from 1.420000 to 1.421384  needed 0.6221  k up to  52  cells 2048  boxes   745  ok
+H from 1.421384 to 1.422769  needed 0.6221  k up to  53  cells 2048  boxes   755  ok
+H from 1.422769 to 1.424155  needed 0.6221  k up to  53  cells 2048  boxes   755  ok
+H from 1.424155 to 1.425543  needed 0.6221  k up to  53  cells 2048  boxes   759  ok
+H from 1.425543 to 1.426932  needed 0.6221  k up to  54  cells 2048  boxes   769  ok
+H from 1.426932 to 1.428322  needed 0.6221  k up to  54  cells 2048  boxes   769  ok
+H from 1.428322 to 1.429714  needed 0.6221  k up to  55  cells 2048  boxes   781  ok
+H from 1.429714 to 1.431107  needed 0.6221  k up to  55  cells 2048  boxes   783  ok
+H from 1.431107 to 1.432502  needed 0.6221  k up to  55  cells 2048  boxes   785  ok
+H from 1.432502 to 1.433898  needed 0.6221  k up to  56  cells 2048  boxes   797  ok
+H from 1.433898 to 1.435295  needed 0.6221  k up to  56  cells 2048  boxes   797  ok
+H from 1.435295 to 1.436694  needed 0.6221  k up to  57  cells 2048  boxes   811  ok
+H from 1.436694 to 1.438094  needed 0.6221  k up to  57  cells 2048  boxes   811  ok
+H from 1.438094 to 1.439495  needed 0.6221  k up to  58  cells 2048  boxes   823  ok
+H from 1.439495 to 1.440898  needed 0.6221  k up to  58  cells 2048  boxes   825  ok
+H from 1.440898 to 1.442302  needed 0.6221  k up to  59  cells 2048  boxes   837  ok
+H from 1.442302 to 1.443707  needed 0.6221  k up to  59  cells 2048  boxes   839  ok
+H from 1.443707 to 1.445114  needed 0.6221  k up to  60  cells 2048  boxes   853  ok
+H from 1.445114 to 1.446522  needed 0.6221  k up to  60  cells 2048  boxes   855  ok
+H from 1.446522 to 1.447932  needed 0.6221  k up to  61  cells 2048  boxes   867  ok
+H from 1.447932 to 1.449343  needed 0.6221  k up to  62  cells 2048  boxes   879  ok
+H from 1.449343 to 1.450755  needed 0.6221  k up to  62  cells 2048  boxes   881  ok
+H from 1.450755 to 1.452169  needed 0.6221  k up to  63  cells 2048  boxes   895  ok
+H from 1.452169 to 1.453584  needed 0.6221  k up to  64  cells 2048  boxes   909  ok
+H from 1.453584 to 1.455000  needed 0.6221  k up to  65  cells 2048  boxes   921  ok
 ALL CHECKS PASSED

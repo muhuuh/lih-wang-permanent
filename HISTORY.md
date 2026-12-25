@@ -21,9 +21,11 @@ All times are in UTC and come from our own work log. "Read" is the time when a s
 | **Every order from 10¹² up** | 24 December, 06:54 | 24 December, 07:30 |
 | **Every order from 5 · 10¹¹ up** | 24 December, 07:30 | 24 December, 07:33 |
 | **Every order from 100,000 up** | 24 December, 12:53 | 24 December, 13:18, by two agents, one half each |
-| **Every order from 28,000 up** | 24 December, 21:45 (Lemma 6 at 21:23) | 24 December, 21:53 |
+| **Every order from 28,000 up** | 24 December, 21:45 (the formula for the covariance at 21:23) | 24 December, 21:53 |
+| **Every order from 10,400 up** | 24 December, 23:27 (the bound for one step at 22:05) | 24 December, by 23:47, in parts, and as a whole on 25 December, 00:12 |
 | **Class (b)**, no small entries | 23 December, 22:52 | 23 December, 23:17 |
 | **Class (c)**, two kinds of rows | 23 December, 22:13 | 23 December, 23:17 |
+| **Class (c)**, at most four different rows | 24 December, 22:07 | 24 December, 23:02 |
 | **Class (d)**, small singular value | 23 December, 23:37 | 24 December, 00:20 |
 | **Class (a)**, no large entries | 24 December | 24 December, 05:16, and 09:27 for the orders 34 to 100 |
 | **Class (e)**, nearly separate groups | 24 December, 07:22 | 24 December, 08:49 |
@@ -53,7 +55,7 @@ We have not checked the texts from October to December 2026.
 
 "New" means that, in our searches up to 24 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
 
-**Result 1, every order from 28,000 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+**Result 1, every order from 10,400 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
 
 **Result 2, the orders 6 to 11.** New for each of these six orders. For the orders 6 to 10 the lower bound for the difference of the two sides is new too. It shows that for 0 < t ≤ ½ equality holds only for A = J.
 
@@ -67,7 +69,7 @@ We have not checked the texts from October to December 2026.
 
 - K.-W. Lih and E. T. H. Wang asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
 - [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work.
-- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 11, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too, except the last step of Lemma 6, which lowers its constant to B² and is by a Claude agent. It uses the far part, the certificates near J and some lemmas by Claude agents. The part near J is joint work.
+- Claude agents and OpenAI Codex found and wrote the proofs. The orders 6 to 11, the part far from J, the class of small entries at the orders 34 to 100, class (f) and most of class (g) are by Claude agents. The classes (b) to (e) and (h) to (o), and the method behind class (a), are by OpenAI Codex. The proof for the large orders is by OpenAI Codex too, except three savings by Claude agents: the second bound of Lemma 9, the step from ξ to its lower bound y in Lemma 10, and the choice of the number of first columns after looking at the matrix (Lemma 12). It uses the far part, the certificates near J and some lemmas by Claude agents. For at most four different rows, the method of separating the groups one after the other, the exact formula for the gain and the comparison of two independent copies are by OpenAI Codex. The bounds with kernels, the weights for all orders of splitting and the program are by Claude agents. The part near J is joint work.
 - Claude agents read every proof as second readers, and wrote the check programs in this form and these pages.
 
 ## How the proofs were found
@@ -82,7 +84,8 @@ We have not checked the texts from October to December 2026.
 | 24 December, morning | Treating single large entries separately, and cutting the list of rows and columns at several places, brought the size down to 10¹⁸, then to 10¹² and to 5 · 10¹¹. |
 | 24 December, noon | More classes in between, and a new proof for the large orders. It takes the average over all orders of the columns, and one bound for the covariance of the unused rows holds for every matrix. This brought the size down to 100,000. The proof for 5 · 10¹¹ is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/6ab5ccd/part6_large_orders.md). |
 | 24 December, afternoon | Order 11. The method of order 10 with other factors at the marked cells. The new certificates cover only the matrices in the middle, because the parts far from J and near J already settle the others. |
-| 24 December, evening | An exact formula for the covariance of the unused rows (Lemma 6 of part 6) makes the loss in every step much smaller. OpenAI Codex found the formula, and a Claude agent noticed that two of its terms cancel. This brought the size down to 28,000. The proof for 100,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/2518790/part6_large_orders.md). |
+| 24 December, evening | An exact formula for the covariance of the unused rows makes the loss in every step much smaller. OpenAI Codex found the formula, and a Claude agent noticed that two of its terms cancel. This brought the size down to 28,000. The proof for 100,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/2518790/part6_large_orders.md). The same evening the groups of equal rows are separated one after the other, which settles at most four different rows from order 22 on. |
+| 24 December, night | A sharper bound for one step (Lemma 8 of part 6), by OpenAI Codex. All rows are treated in the same way, large entries no longer have to be cut off at a fixed height, and the largest loss of the earlier proof disappears. Claude agents then chose the number of first columns after looking at the matrix. Together this brought the size down to 10,400. The proof for 28,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/e08fe61/part6_large_orders.md). |
 
 ## How to cite
 

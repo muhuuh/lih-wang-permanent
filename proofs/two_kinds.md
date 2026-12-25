@@ -4,6 +4,8 @@
 
 **Theorem.** Let $`n\ge11`$ and let $`A`$ be a doubly stochastic matrix of order $`n`$ that has at most two different rows, or at most two different columns. Then (LW) holds for $`A`$ and all $`0\le t\le\frac12`$. Zero entries are allowed.
 
+For three or four different rows see [part 9](../part9_few_different_rows.md). The proof there starts with the Proposition below.
+
 The proof compares the [entropy score](score.md) of such a matrix with $`H(A)`$. The comparison holds for every $`n\ge3`$. It is also used for the [nearly separate groups](groups.md).
 
 Write $`d_n=n!/n^n`$, $`P(A)=\mathrm{per}\,A/d_n`$, $`h(x)=x+(1-x)\log(1-x)`$, $`H(A)=\sum h(a_{ij})-n^2h(1/n)`$, and let $`G(A)`$ be the entropy score.

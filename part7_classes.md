@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-Theorem 1 settles all orders from $`28000`$ up, and Theorem 2 the orders 6 to 11. For the orders between them, Theorems 3 and 4 settle all matrices that are far from $`J`$ or close to $`J`$. This part collects the matrices in between for which we prove (LW).
+Theorem 1 settles all orders from $`10400`$ up, and Theorem 2 the orders 6 to 11. For the orders between them, Theorems 3 and 4 settle all matrices that are far from $`J`$ or close to $`J`$. This part collects the matrices in between for which we prove (LW).
 
 Notation: $`H(A)`$ and $`v(A)=\|A-J\|_F^2`$ are as in the [introduction](part0_intro.md#01-the-question). In every class zero entries are allowed, unless a lower bound for the entries is a condition. (LW) holds for all $`0\le t\le\frac12`$. Since $`\mathrm{per}\,A=\mathrm{per}\,A^\top`$, all statements about columns also hold for rows.
 
@@ -18,7 +18,7 @@ Notation: $`H(A)`$ and $`v(A)=\|A-J\|_F^2`$ are as in the [introduction](part0_i
 
 ## 7.2 Conditions on the structure of A
 
-**(c) Two kinds of rows or columns.** Every $`A`$ of order $`n\ge11`$ with at most two different rows, or with at most two different columns. [Statement and proof](proofs/two_kinds.md)
+**(c) Few kinds of rows or columns.** Every $`A`$ of order $`n\ge22`$ with at most four different rows, or with at most four different columns. Each row may be repeated as often as one likes. [Statement and proof](part9_few_different_rows.md). For at most two different rows or columns this holds for every $`n\ge11`$. [Statement and proof](proofs/two_kinds.md)
 
 **(d) A small largest singular value.** Let $`s`$ be the largest singular value of $`A-J`$. For every $`n\ge12`$ it is enough that $`\sqrt n\,s`$ is at most the number in the third column, or that $`v(A)\le V`$ and $`\sqrt n\,s`$ is at most the number in the second column, with $`V=.60`$ for $`n=12`$ and $`V=.70`$ for $`n\ge13`$. [Statement and proof](proofs/spectral.md)
 
@@ -79,4 +79,4 @@ The lower bounds for $`P_A(1)`$ use one of these tools:
 - the [backward step](proofs/backward_step_general.md), which reveals one more column and measures the gain,
 - the [completion of a first matching](proofs/completion.md) by a doubly stochastic matrix with small entries.
 
-The check programs for these classes are in [programs/classes](programs/classes). [How to run them](VERIFY.md)
+The check programs for these classes are in [programs/classes](programs/classes), for four different rows in [programs/few_rows](programs/few_rows). [How to run them](VERIFY.md)

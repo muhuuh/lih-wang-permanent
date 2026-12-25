@@ -12,19 +12,20 @@
 | Repeat the orders 6 to 11 | [Orders 6 to 8](#the-orders-6-to-8), from 2 minutes · [order 9](#order-9), 4 minutes · [order 10](#order-10), 10 minutes · [order 11](#order-11), 5 minutes |
 | Repeat the part far from J | [Far from J](#far-from-j) |
 | Repeat the part near J | [Near J](#near-j) |
-| Repeat the large orders | [Large orders](#large-orders), 5 minutes |
+| Repeat the large orders | [Large orders](#large-orders), 16 minutes |
+| Repeat the case of four different rows | [Four different rows](#four-different-rows), 7 minutes |
 | Repeat the classes in between | [The classes](#the-classes-in-between), most of them in seconds |
 | See what comes next | [Still to do](#still-to-do) |
 
 ## What was checked
 
-**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read by two agents: one read the bound for a single step (sections 5 and 6), the other the start, the sum over all steps and the programs (sections 4 and 7 to 9). Both derived Lemma 9. Lemma 6 in its present form, with the numbers for 28,000, was read by a further agent, which also wrote the second program. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
+**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read in parts, by different agents: the start (Lemma 5) with an earlier version, Lemma 6, the second bound of Lemma 9, the bound for a single step and its average (Lemmas 7 to 10), and the average again with the sum over all steps and the choice of the number of first columns (sections 7 to 9). The reader of the last part also wrote the calculation in the second program. A further agent then read the whole of part 6 in its final form and computed all 18,827 numbers $`R`$ of the first program again, with a plain program written from the text. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
 
 **What the programs check.** They check identities between polynomials, inequalities between numbers, and tables. The reasoning around them is written text.
 
 **What nobody has checked yet.** The proofs are not checked in Lean or another proof assistant, and no mathematician has reviewed them.
 
-**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The scalar comparisons for the large orders use whole numbers, and every step is rounded in the safe direction. A second program repeats them in floating point, with every step rounded in the safe direction. Three places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
+**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The comparisons in section 9 of part 6 use whole numbers, and every step is rounded in the safe direction. A second program repeats them in floating point, with every step rounded in the safe direction. Four places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), the sizes of the groups for [four different rows](#four-different-rows), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
 
 ## What you need
 
@@ -167,7 +168,7 @@ Everything here is computed with whole numbers and fractions, with roots and tab
 
 ## Large orders
 
-[Part 6](part6_large_orders.md). The first program takes 100 seconds, the second 3 minutes. Each must end with `ALL CHECKS PASSED`.
+[Part 6](part6_large_orders.md). Each of the two programs takes 8 minutes with one process. Each must end with `ALL CHECKS PASSED`.
 
 ```
 cd programs/large
@@ -175,7 +176,18 @@ python levels.py
 python levels_second.py
 ```
 
-`levels.py` computes the table of section 9 with whole numbers, and every step is rounded in the safe direction. `levels_second.py` was written by another agent from the formulas alone. It computes in double precision and moves every result one step in the safe direction, and it uses other cells. The proof also uses the parts far from J and near J and the constant .6221 from the next section.
+`levels.py` checks the conditions of Lemma 12 for the numbers in `thresholds.txt`. It computes with whole numbers, and every step is rounded in the safe direction. The calculation in `levels_second.py` was written by another agent from the formulas, before it had seen the first program. This program does not read `thresholds.txt` but finds its own numbers. It computes in double precision and moves every result one step in the safe direction, and it uses other intervals of H and other cells. `python levels.py 0 4` checks only every fourth interval, so four processes with the first number 0, 1, 2 and 3 share the work. The second program takes the same two numbers. The proof also uses the parts far from J and near J and the constant .6221 from [this page](proofs/enough.md). The sums for the part far from J and for .6221 are computed in floating point with a safety margin.
+
+## Four different rows
+
+[Part 9](part9_few_different_rows.md). 7 minutes, 0.25 GB of memory, measured with 2 threads. The last line must be `ALL CHECKS PASSED`.
+
+```
+cd programs/few_rows
+python check.py
+```
+
+The program goes through all sizes of four groups of equal columns for the orders 22 to 99. For each of them it confirms the lower bound for per A that is enough. `python check.py 26 29` checks only the orders 26 to 29. The program computes in floating point with a safety margin, not in exact arithmetic. It reads the numbers V₁(n), H₁(n) and c(n) from the sections above, and the [certificates](programs/few_rows/certificates). From order 100 on the proof needs no program. The second reader repeated the check of all 176,405 lists of sizes and of all 136 certificates with own programs, written from the text of part 9, and got the same result. These programs are not included.
 
 ## Which lower bound is enough
 
@@ -203,7 +215,7 @@ python single_orders.py 11 1000
 |---|---|---|
 | (a) no large entries | `small_entries_large.py` for all orders from 1000 up, `small_entries_orders.py` for every single order up to 1000, `small_entries_34_100.py` for the larger entries at the orders 34 to 100 | 2, 40 and 17 minutes |
 | (b) no small entries | `entry_floor.py` | seconds |
-| (c) two kinds of rows | a proof without a computer, apart from the numbers that are [enough](#which-lower-bound-is-enough) | |
+| (c) few kinds of rows | for two kinds a proof without a computer, apart from the numbers that are [enough](#which-lower-bound-is-enough). For three and four kinds `programs/few_rows/check.py`, see [above](#four-different-rows) | 7 minutes |
 | (d) small singular value | `spectral.py` | seconds |
 | (e) two separate groups | `groups.py` | seconds |
 | (f) a few columns with a fixed share | a proof without a computer, apart from the constants c(n) | |
@@ -218,10 +230,10 @@ Every program prints a last line in capitals that says that all comparisons hold
 
 ## Automatic checks on GitHub
 
-The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs the programs for the orders 6, 7 and 9, for order 8 only the curvature and the two inequalities in one variable, then the programs for the large orders, for the certificate of the matching bound with both programs, for a part of the checks near J, and thirteen programs for the classes. The other programs take longer and are run by hand.
+The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs the programs for the orders 6, 7 and 9, for order 8 only the curvature and the two inequalities in one variable, then the programs for the large orders and for four different rows, for the certificate of the matching bound with both programs, for a part of the checks near J, and thirteen programs for the classes. The other programs take longer and are run by hand.
 
 ## Still to do
 
 - A proof in Lean.
 - A review by a mathematician.
-- The orders from 12 up to 27,999 for general matrices.
+- The orders from 12 up to 10,399 for general matrices.

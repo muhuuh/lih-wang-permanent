@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-*Version of 24 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude and OpenAI Codex. The proofs are written proofs with computer checks. No mathematician has reviewed them yet, and they are not checked in a proof assistant.*
+*Version of 25 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude and OpenAI Codex. The proofs are written proofs with computer checks. No mathematician has reviewed them yet, and they are not checked in a proof assistant.*
 
 ## 0.1 The question
 
@@ -40,7 +40,7 @@ P(t)\ \le\ 1+t\,(P(1)-1)\qquad(0\le t\le\tfrac12).
 
 ## 0.2 Results
 
-**Theorem 1.** (LW) holds for every order $`n\ge28000`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
+**Theorem 1.** (LW) holds for every order $`n\ge10400`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
 
 **Theorem 2.** (LW) holds for the orders $`n=6,7,8,9,10,11`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. For $`n\le10`$, more exactly,
 
@@ -92,7 +92,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 |---|---|
 | No large entries: all entries are at most $`\frac1{67}`$. For smaller orders larger bounds are allowed, for example $`\frac1{25}`$ at order 34 | every $`n`$ |
 | No small entries: all entries are at least $`\frac{.36}n`$, from order 151 on. For smaller orders the constant is between .38 and .52 | every $`n\ge11`$ |
-| At most two different rows | every $`n\ge11`$ |
+| At most four different rows. For at most two different rows from order 11 on ([part 9](part9_few_different_rows.md)) | every $`n\ge22`$ |
 | The largest singular value of $`A-J`$ is small, for example at most $`\frac{1.4}{\sqrt n}`$ for $`n\ge150`$ | every $`n\ge12`$ |
 | Nearly two separate groups of rows and columns | every $`n\ge12`$ |
 | A few columns carry a fixed share of $`H(A)`$, about $`.62`$ to $`.67`$. The other entries are arbitrary | every $`n\ge11`$ |
@@ -100,7 +100,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 | Large entries in many rows and columns, in separate places, under conditions on the other entries | $`n\ge300`$ |
 | An arbitrary square block of up to $`\frac n{10}`$ rows and columns, from order 1000 on up to $`\frac n5`$, with conditions on the rest | $`n\ge160`$ |
 
-**Still open** is the inequality for general matrices of the orders $`12\le n \lt 28000`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
+**Still open** is the inequality for general matrices of the orders $`12\le n \lt 10400`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
 
 ## 0.3 What was known
 
@@ -202,14 +202,14 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 
 **The classes in between.** For each class the permanent of $`A`$ is bounded from below, and the bound is compared with a number that is [enough](proofs/enough.md) for all $`t`$. Most of these bounds use the [entropy score](proofs/score.md): the largest entropy of a random permutation whose row to column probabilities are $`A`$.
 
-**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. A few columns come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. For $`n\ge28000`$ the losses are small enough.
+**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. The columns with the largest shares of $`H(A)`$ come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. The number of first columns depends on the matrix. For $`n\ge10400`$ the losses are small enough.
 
 ## 0.7 What a reader has to trust
 
 - **Theorem 2.** Lemma 0.1, the exact identities in the certificate files, and, for orders 8 to 11, the cited theorems T1 to T3. For orders 6 and 7 no theorem is cited. In the identities of the orders 9 to 11 the cited theorems are used only for $`v(A) \gt \frac32`$. Order 11 also uses Theorem 3, with everything listed for it in the next line, and [Proposition 5.10](part5_near_J.md#56-order-11), which needs the inequality of Carlen, Lieb and Loss [CLL].
 - **Theorem 3.** T1 to T3, the negative dependence of balls in boxes [JP, DR], exact certificates for the matching bound, and sums evaluated in floating point with a safety margin. The convexity close to $`J`$ ([Proposition 5.11](part5_near_J.md#57-convexity-close-to-j)) also needs the inequality of Carlen, Lieb and Loss [CLL], two bounds of Y. Lavi [Lavi, Lemmas 3.1 and 3.2] and exact certificates. Beyond order 1000 also the theorem of Heilmann and Lieb [HL].
 - **Theorem 4.** Banach's theorem [Ba], the inequality of Carlen, Lieb and Loss [CLL] for permanents, and exact certificates.
-- **Theorem 5.** Theorems 3 and 4, the square Bethe bound T3, and for each class the arguments on its page. Many scalar comparisons are done with fractions or intervals, some with floating point and a safety margin. Each page says which.
+- **Theorem 5.** Theorems 3 and 4, the square Bethe bound T3, and for each class the arguments on its page. Many scalar comparisons are done with fractions or intervals, some with floating point and a safety margin. Each page says which. For three or four different rows also the negative association of real stable laws [BBL].
 - **Theorem 1.** Theorems 3 and 4 and the arguments in part 6.
 
 Every proof was read by a second agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. [What was recomputed, what was not, and how to repeat it](VERIFY.md)
@@ -217,6 +217,7 @@ Every proof was read by a second agent that had not written it. It derived the s
 ## References
 
 - [Ba] S. Banach, *Über homogene Polynome in (L²)*, Studia Math. 7 (1938), 36–44.
+- [BBL] J. Borcea, P. Brändén and T. M. Liggett, *Negative dependence and the geometry of polynomials*, J. Amer. Math. Soc. 22 (2009), 521–567, [arXiv 0707.2340](https://arxiv.org/abs/0707.2340).
 - [Ca] Text on matrices with per A ≥ 2^(2−n), 7 October 2026, [Zenodo 23209046](https://zenodo.org/records/23209046).
 - [CLL] E. Carlen, E. H. Lieb and M. Loss, *An inequality of Hadamard type for permanents*, Methods Appl. Anal. 13 (2006), 1–18, [arXiv math/0508096](https://arxiv.org/abs/math/0508096).
 - [Da] C. Davis, [solved-conjectures, branch research, folder minc](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/minc), 2026.
