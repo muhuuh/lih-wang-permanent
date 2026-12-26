@@ -40,7 +40,7 @@ P(t)\ \le\ 1+t\,(P(1)-1)\qquad(0\le t\le\tfrac12).
 
 ## 0.2 Results
 
-**Theorem 1.** (LW) holds for every order $`n\ge10400`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
+**Theorem 1.** (LW) holds for every order $`n\ge4300`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md))
 
 **Theorem 2.** (LW) holds for the orders $`n=6,7,8,9,10,11`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. For $`n\le10`$, more exactly,
 
@@ -100,7 +100,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 | Large entries in many rows and columns, in separate places, under conditions on the other entries | $`n\ge300`$ |
 | An arbitrary square block of up to $`\frac n{10}`$ rows and columns, from order 1000 on up to $`\frac n5`$, with conditions on the rest | $`n\ge160`$ |
 
-**Still open** is the inequality for general matrices of the orders $`12\le n \lt 10400`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
+**Still open** is the inequality for general matrices of the orders $`12\le n \lt 4300`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
 
 ## 0.3 What was known
 
@@ -202,7 +202,7 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 
 **The classes in between.** For each class the permanent of $`A`$ is bounded from below, and the bound is compared with a number that is [enough](proofs/enough.md) for all $`t`$. Most of these bounds use the [entropy score](proofs/score.md): the largest entropy of a random permutation whose row to column probabilities are $`A`$.
 
-**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. The columns with the largest shares of $`H(A)`$ come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. The number of first columns depends on the matrix. For $`n\ge10400`$ the losses are small enough.
+**Large orders.** The zone between the two is closed for large $`n`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. The columns with the largest shares of $`H(A)`$ come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. The number of first columns depends on the matrix. For $`n\ge4300`$ the losses are small enough.
 
 ## 0.7 What a reader has to trust
 

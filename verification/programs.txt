@@ -1,4 +1,4 @@
-The Lih-Wang permanent conjecture, 24 December 2026
+The Lih-Wang permanent conjecture, 25 December 2026
 The result line of every recorded run. Windows 11, Python 3.13, a laptop with 24 threads.
 SHA256SUMS.txt lists the checksums of the programs and data.
 
@@ -129,6 +129,8 @@ small_ball.py
 
 programs/large
 
+price_table.py
+    ALL CHECKS PASSED
 levels.py
     ALL CHECKS PASSED
 levels_second.py

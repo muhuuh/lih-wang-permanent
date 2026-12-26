@@ -72,7 +72,7 @@ jobs:
         if: matrix.part == 'large-orders'
         working-directory: programs/large
         run: |
-          for f in levels.py levels_second.py; do
+          for f in price_table.py levels.py levels_second.py; do
             python $f | tee result.txt
             tail -1 result.txt | grep -qx "ALL CHECKS PASSED"
           done

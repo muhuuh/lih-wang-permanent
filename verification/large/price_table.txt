@@ -1,0 +1,3 @@
+$ python price_table.py
+254 of 254 rows checked, 19188478 parts of the square
+ALL CHECKS PASSED

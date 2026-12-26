@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-Theorem 1 settles all orders from $`10400`$ up, and Theorem 2 the orders 6 to 11. For the orders between them, Theorems 3 and 4 settle all matrices that are far from $`J`$ or close to $`J`$. This part collects the matrices in between for which we prove (LW).
+Theorem 1 settles all orders from $`4300`$ up, and Theorem 2 the orders 6 to 11. For the orders between them, Theorems 3 and 4 settle all matrices that are far from $`J`$ or close to $`J`$. This part collects the matrices in between for which we prove (LW).
 
 Notation: $`H(A)`$ and $`v(A)=\|A-J\|_F^2`$ are as in the [introduction](part0_intro.md#01-the-question). In every class zero entries are allowed, unless a lower bound for the entries is a condition. (LW) holds for all $`0\le t\le\frac12`$. Since $`\mathrm{per}\,A=\mathrm{per}\,A^\top`$, all statements about columns also hold for rows.
 
