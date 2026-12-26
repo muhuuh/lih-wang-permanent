@@ -24,6 +24,7 @@ All times are in UTC and come from our own work log. "Read" is the time when a s
 | **Every order from 28,000 up** | 24 December, 21:45 (the formula for the covariance at 21:23) | 24 December, 21:53 |
 | **Every order from 10,400 up** | 24 December, 23:27 (the bound for one step at 22:05) | 24 December, by 23:47, in parts, and as a whole on 25 December, 00:12 |
 | **Every order from 4,300 up** | 25 December, by 11:21 (the halved constant in Lemma 6 by 07:06, the two further estimates by 08:38) | 25 December: the halved constant at 07:38, the two further estimates by 10:15, these and the computation by an independent second reader at 11:54, and the whole of part 6 as it stands here, with its programs, at 12:46 |
+| **Every order from 100 up** | 26 December, 11:36 (the bound for every set of columns by 09:20, the computation by 11:36) | 26 December: the bound for every set of columns at 09:40, the full text by 11:30, the second program for all orders at 11:47 |
 | **Class (b)**, no small entries | 23 December, 22:52 | 23 December, 23:17 |
 | **Class (c)**, two kinds of rows | 23 December, 22:13 | 23 December, 23:17 |
 | **Class (c)**, at most four different rows | 24 December, 22:07 | 24 December, 23:02 |
@@ -54,9 +55,9 @@ We have not checked the texts from October to December 2026.
 
 ## What can be credited to this work?
 
-"New" means that, in our searches up to 24 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
+"New" means that, in our searches up to 26 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
 
-**Result 1, every order from 4,300 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+**Result 1, every order from 100 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
 
 **Result 2, the orders 6 to 11.** New for each of these six orders. For the orders 6 to 10 the lower bound for the difference of the two sides is new too. It shows that for 0 < t ≤ ½ equality holds only for A = J.
 
@@ -88,6 +89,7 @@ We have not checked the texts from October to December 2026.
 | 24 December, evening | An exact formula for the covariance of the unused rows makes the loss in every step much smaller. OpenAI Codex found the formula, and a Claude agent noticed that two of its terms cancel. This brought the size down to 28,000. The proof for 100,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/2518790/part6_large_orders.md). The same evening the groups of equal rows are separated one after the other, which settles at most four different rows from order 22 on. |
 | 24 December, night | A sharper bound for one step (Lemma 8 of part 6), by OpenAI Codex. All rows are treated in the same way, large entries no longer have to be cut off at a fixed height, and the largest loss of the earlier proof disappears. Claude agents then chose the number of first columns after looking at the matrix. Together this brought the size down to 10,400. The proof for 28,000 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/e08fe61/part6_large_orders.md). |
 | 25 December | Three better estimates for one step, by OpenAI Codex. First the constant in Lemma 6 of part 6 was halved: a part of the loss cancels exactly, and a positive term that was left out before is used. Then this loss became smaller still for the columns with a small weight. And the price of a row (Lemma P) now takes into account how much of the row the first columns have used already. Claude agents read the proofs, wrote the price of a row in a form that is the same for all orders, and searched the numbers, wrote the programs and ran them. Together this brought the size from 10,400 down to 4,300. The proof for 10,400 is in an [earlier version of this repository](https://github.com/muhuuh/lih-wang-permanent/blob/35a620a/part6_large_orders.md). |
+| 26 December | A bound for every set of columns, by OpenAI Codex. The squared length of a column, minus its product with the average of the free columns, is the number F plus a sum over pairs of columns. For the pairs there is a bound from below (Lemma 10.5) and one from above (Lemma 10.4), and both need no condition on the matrix. Together they need only the squared lengths of the columns. Claude agents read the proofs, treated the long columns separately, combined the levels and the two uses of the bound, wrote the programs and ran them for every order. This brought the size from 4,300 down to 100. Part 6 stays as it was and covers the orders from 4,300 up. |
 
 ## How to cite
 

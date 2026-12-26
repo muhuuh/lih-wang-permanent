@@ -1,0 +1,32 @@
+check.py controls
+1. a cell is left out: must be refused
+orders 200 to 200, v >= 0.393: REFUSED (0 cells), smallest room 0.01964, 182 cells, 55332 interval tests, cover v 0.47 to 0.57, H 0.1965 to 0.425: ['m = 6, share 0.2105'], from_0200.json, 9.0 s
+2. an order for which the parameters were not made, 20 % lower: must be refused
+orders 160 to 160, v >= 0.400: REFUSED (128 cells), smallest room -0.49864, 183 cells, 30664 interval tests, cover complete, from_0200.json, 6.0 s
+3. the same with K 10 % too large: must be refused
+orders 200 to 200, v >= 0.393: REFUSED (180 cells), smallest room -2.62721, 183 cells, 27072 interval tests, cover complete, from_0200.json, 6.4 s
+controls as expected: True
+
+second.py controls
+order  100  unchanged                                      smallest room  0.001863  cover complete     certified
+order  100  the second cell of a region is missing         smallest room  0.001863  cover not complete refused
+order  100  one region is missing                          smallest room  0.001863  cover not complete refused
+order   80  an order about 20 % below the range of the file smallest room -0.352401  cover complete     refused
+order  100  K and L 10 % too large                         smallest room -0.932441  cover complete     refused
+order  100  need 20 % too large                            smallest room -0.116075  cover complete     refused
+order  100  one w below 1/2 in the second use              a parameter is not allowed: refused
+order  228  unchanged                                      smallest room  0.025960  cover complete     certified
+order  228  the second cell of a region is missing         smallest room  0.025960  cover not complete refused
+order  228  one region is missing                          smallest room  0.025960  cover not complete refused
+order  182  an order about 20 % below the range of the file smallest room -0.516494  cover not complete refused
+order  228  K and L 10 % too large                         smallest room -2.998518  cover complete     refused
+order  228  need 20 % too large                            smallest room -0.054871  cover complete     refused
+order  228  one w below 1/2 in the second use              a parameter is not allowed: refused
+order 2750  unchanged                                      smallest room  0.034229  cover complete     certified
+order 2750  the second cell of a region is missing         smallest room  0.034229  cover not complete refused
+order 2750  one region is missing                          smallest room  0.034229  cover not complete refused
+order 2200  an order about 20 % below the range of the file smallest room -0.099191  cover complete     refused
+order 2750  K and L 10 % too large                         smallest room -31.810321  cover complete     refused
+order 2750  need 20 % too large                            smallest room -0.017366  cover complete     refused
+order 2750  one w below 1/2 in the second use              a parameter is not allowed: refused
+controls as expected: True

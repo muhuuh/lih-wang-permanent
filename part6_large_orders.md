@@ -10,9 +10,9 @@ Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be
 \mathrm{per}\big((1-t)J+tA\big)\le(1-t)\mathrm{per}\,J+t\,\mathrm{per}\,A\qquad(0\le t\le\tfrac12)\qquad\text{(LW)}
 ```
 
-**Theorem 1.** (LW) holds for every $`n\ge4300`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
+**Theorem 1 for** $`n\ge4300`$. (LW) holds for every $`n\ge4300`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
 
-There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. For general matrices of the orders from 12 up to 4,299 the inequality remains open.
+There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. The orders from 100 to 4,299 follow in [part 10](part10_orders_100_to_4299.md) with a sharper bound. This page does not use part 10.
 
 **Plan.** Matrices close to $`J`$ and matrices far from $`J`$ are covered by Propositions 1 and 2. In between it is enough to prove $`\log(\mathrm{per}\,A/\mathrm{per}\,J)\ge .6221\,H(A)`$, where $`H`$ is a relative entropy defined below (Proposition 3). The left side is at least the *score* $`G(A)`$, which is computed from the random permutation with the largest entropy whose probabilities are $`A`$.
 
@@ -734,7 +734,7 @@ For $`k=0`$ only $`b_-=b_+=0`$ has to be checked. For $`k\ge1`$ the program divi
 | 1.3300 to 1.4099 | 14 | .6221 | .6224 | 116 | 768 | 5,882 |
 | 1.4099 to 1.4550 | 17 | .6221 | .6224 | 123 | 1,536 | 7,379 |
 
-So $`\log P(A)`$ is larger than what Proposition 3 needs for all positive $`A`$ in the range (3.1) and every $`n\ge4300`$. With the reduction in section 3, Theorem 1 follows. $`\blacksquare`$
+So $`\log P(A)`$ is larger than what Proposition 3 needs for all positive $`A`$ in the range (3.1) and every $`n\ge4300`$. With the reduction in section 3, Theorem 1 follows for $`n\ge4300`$. $`\blacksquare`$
 
 The upper end of $`H`$ decides the limit. There the first program uses up to 123 first columns, and for $`H\le.275`$ at most 4.
 

@@ -1,0 +1,561 @@
+orders  100- 100  smallest room 0.001863 (order 100)  cells   661  cover complete  CERTIFIED  2 s
+orders  101- 101  smallest room 0.002067 (order 101)  cells   665  cover complete  CERTIFIED  2 s
+orders  102- 102  smallest room 0.001439 (order 102)  cells   666  cover complete  CERTIFIED  2 s
+orders  103- 103  smallest room 0.001679 (order 103)  cells   667  cover complete  CERTIFIED  2 s
+orders  104- 104  smallest room 0.001598 (order 104)  cells   685  cover complete  CERTIFIED  2 s
+orders  105- 105  smallest room 0.000692 (order 105)  cells   689  cover complete  CERTIFIED  2 s
+orders  106- 106  smallest room 0.001210 (order 106)  cells   689  cover complete  CERTIFIED  2 s
+orders  107- 107  smallest room 0.001366 (order 107)  cells   646  cover complete  CERTIFIED  2 s
+orders  108- 108  smallest room 0.002241 (order 108)  cells   643  cover complete  CERTIFIED  4 s
+orders  109- 109  smallest room 0.001544 (order 109)  cells   643  cover complete  CERTIFIED  4 s
+orders  110- 110  smallest room 0.001774 (order 110)  cells   645  cover complete  CERTIFIED  4 s
+orders  111- 111  smallest room 0.001839 (order 111)  cells   652  cover complete  CERTIFIED  4 s
+orders  112- 112  smallest room 0.002066 (order 112)  cells   656  cover complete  CERTIFIED  4 s
+orders  113- 113  smallest room 0.001978 (order 113)  cells   635  cover complete  CERTIFIED  4 s
+orders  114- 114  smallest room 0.001608 (order 114)  cells   639  cover complete  CERTIFIED  4 s
+orders  115- 115  smallest room 0.001799 (order 115)  cells   641  cover complete  CERTIFIED  4 s
+orders  116- 116  smallest room 0.001990 (order 116)  cells   641  cover complete  CERTIFIED  6 s
+orders  117- 117  smallest room 0.001950 (order 117)  cells   641  cover complete  CERTIFIED  6 s
+orders  118- 118  smallest room 0.002402 (order 118)  cells   617  cover complete  CERTIFIED  6 s
+orders  119- 119  smallest room 0.001910 (order 119)  cells   621  cover complete  CERTIFIED  6 s
+orders  120- 120  smallest room 0.002068 (order 120)  cells   621  cover complete  CERTIFIED  6 s
+orders  121- 121  smallest room 0.002276 (order 121)  cells   621  cover complete  CERTIFIED  6 s
+orders  122- 122  smallest room 0.002451 (order 122)  cells   627  cover complete  CERTIFIED  6 s
+orders  123- 123  smallest room 0.006408 (order 123)  cells   901  cover complete  CERTIFIED  6 s
+orders  124- 124  smallest room 0.004341 (order 124)  cells   901  cover complete  CERTIFIED  8 s
+orders  125- 125  smallest room 0.004762 (order 125)  cells   901  cover complete  CERTIFIED  8 s
+orders  126- 126  smallest room 0.005176 (order 126)  cells   901  cover complete  CERTIFIED  8 s
+orders  127- 127  smallest room 0.005627 (order 127)  cells   901  cover complete  CERTIFIED  8 s
+orders  128- 128  smallest room 0.005965 (order 128)  cells   901  cover complete  CERTIFIED  8 s
+orders  129- 129  smallest room 0.006219 (order 129)  cells   901  cover complete  CERTIFIED  8 s
+orders  130- 130  smallest room 0.006618 (order 130)  cells   901  cover complete  CERTIFIED  8 s
+orders  131- 131  smallest room 0.005998 (order 131)  cells   901  cover complete  CERTIFIED  7 s
+orders  132- 132  smallest room 0.006175 (order 132)  cells   901  cover complete  CERTIFIED  9 s
+orders  133- 133  smallest room 0.006566 (order 133)  cells   901  cover complete  CERTIFIED  9 s
+orders  134- 134  smallest room 0.006951 (order 134)  cells   901  cover complete  CERTIFIED  9 s
+orders  135- 135  smallest room 0.007117 (order 135)  cells   901  cover complete  CERTIFIED  9 s
+orders  136- 136  smallest room 0.007281 (order 136)  cells   901  cover complete  CERTIFIED  9 s
+orders  137- 137  smallest room 0.007372 (order 137)  cells   901  cover complete  CERTIFIED  9 s
+orders  138- 138  smallest room 0.007740 (order 138)  cells   901  cover complete  CERTIFIED  9 s
+orders  139- 139  smallest room 0.005555 (order 139)  cells   901  cover complete  CERTIFIED  8 s
+orders  140- 140  smallest room 0.005725 (order 140)  cells   901  cover complete  CERTIFIED  10 s
+orders  141- 141  smallest room 0.005757 (order 141)  cells   901  cover complete  CERTIFIED  10 s
+orders  142- 142  smallest room 0.006126 (order 142)  cells   901  cover complete  CERTIFIED  10 s
+orders  143- 143  smallest room 0.006489 (order 143)  cells   901  cover complete  CERTIFIED  10 s
+orders  144- 144  smallest room 0.006848 (order 144)  cells   901  cover complete  CERTIFIED  10 s
+orders  145- 145  smallest room 0.007003 (order 145)  cells   901  cover complete  CERTIFIED  10 s
+orders  146- 146  smallest room 0.007148 (order 146)  cells   901  cover complete  CERTIFIED  10 s
+orders  147- 147  smallest room 0.006584 (order 147)  cells   901  cover complete  CERTIFIED  9 s
+orders  148- 148  smallest room 0.006560 (order 148)  cells   901  cover complete  CERTIFIED  11 s
+orders  149- 149  smallest room 0.006714 (order 149)  cells   901  cover complete  CERTIFIED  11 s
+orders  150- 150  smallest room 0.010771 (order 150)  cells   291  cover complete  CERTIFIED  11 s
+orders  151- 151  smallest room 0.010215 (order 151)  cells   291  cover complete  CERTIFIED  11 s
+orders  152- 152  smallest room 0.010338 (order 152)  cells   291  cover complete  CERTIFIED  11 s
+orders  153- 153  smallest room 0.010445 (order 153)  cells   291  cover complete  CERTIFIED  11 s
+orders  154- 154  smallest room 0.009055 (order 154)  cells   291  cover complete  CERTIFIED  11 s
+orders  155- 155  smallest room 0.009147 (order 155)  cells   291  cover complete  CERTIFIED  10 s
+orders  156- 156  smallest room 0.009255 (order 156)  cells   291  cover complete  CERTIFIED  12 s
+orders  157- 157  smallest room 0.009235 (order 157)  cells   291  cover complete  CERTIFIED  12 s
+orders  158- 158  smallest room 0.011115 (order 158)  cells   291  cover complete  CERTIFIED  11 s
+orders  159- 159  smallest room 0.011172 (order 159)  cells   291  cover complete  CERTIFIED  11 s
+orders  160- 160  smallest room 0.011241 (order 160)  cells   291  cover complete  CERTIFIED  12 s
+orders  161- 161  smallest room 0.011256 (order 161)  cells   291  cover complete  CERTIFIED  11 s
+orders  162- 162  smallest room 0.011301 (order 162)  cells   291  cover complete  CERTIFIED  11 s
+orders  163- 163  smallest room 0.010004 (order 163)  cells   291  cover complete  CERTIFIED  11 s
+orders  164- 164  smallest room 0.009983 (order 164)  cells   291  cover complete  CERTIFIED  13 s
+orders  165- 165  smallest room 0.010073 (order 165)  cells   291  cover complete  CERTIFIED  13 s
+orders  166- 166  smallest room 0.010178 (order 166)  cells   291  cover complete  CERTIFIED  12 s
+orders  167- 167  smallest room 0.010213 (order 167)  cells   291  cover complete  CERTIFIED  12 s
+orders  168- 168  smallest room 0.010188 (order 168)  cells   291  cover complete  CERTIFIED  12 s
+orders  169- 169  smallest room 0.010212 (order 169)  cells   291  cover complete  CERTIFIED  12 s
+orders  170- 170  smallest room 0.011925 (order 170)  cells   291  cover complete  CERTIFIED  12 s
+orders  171- 171  smallest room 0.011934 (order 171)  cells   291  cover complete  CERTIFIED  11 s
+orders  172- 172  smallest room 0.011586 (order 172)  cells   291  cover complete  CERTIFIED  13 s
+orders  173- 173  smallest room 0.010420 (order 173)  cells   291  cover complete  CERTIFIED  13 s
+orders  174- 174  smallest room 0.010472 (order 174)  cells   291  cover complete  CERTIFIED  13 s
+orders  175- 175  smallest room 0.010487 (order 175)  cells   291  cover complete  CERTIFIED  12 s
+orders  176- 176  smallest room 0.010411 (order 176)  cells   291  cover complete  CERTIFIED  13 s
+orders  177- 177  smallest room 0.010505 (order 177)  cells   291  cover complete  CERTIFIED  12 s
+orders  178- 178  smallest room 0.010472 (order 178)  cells   291  cover complete  CERTIFIED  12 s
+orders  179- 179  smallest room 0.010514 (order 179)  cells   291  cover complete  CERTIFIED  12 s
+orders  180- 180  smallest room 0.010610 (order 180)  cells   291  cover complete  CERTIFIED  14 s
+orders  181- 181  smallest room 0.010669 (order 181)  cells   291  cover complete  CERTIFIED  14 s
+orders  182- 182  smallest room 0.010914 (order 182)  cells   291  cover complete  CERTIFIED  13 s
+orders  183- 183  smallest room 0.011055 (order 183)  cells   291  cover complete  CERTIFIED  13 s
+orders  184- 184  smallest room 0.011080 (order 184)  cells   291  cover complete  CERTIFIED  13 s
+orders  185- 185  smallest room 0.011016 (order 185)  cells   291  cover complete  CERTIFIED  13 s
+orders  186- 186  smallest room 0.011098 (order 186)  cells   291  cover complete  CERTIFIED  13 s
+orders  187- 187  smallest room 0.011169 (order 187)  cells   291  cover complete  CERTIFIED  12 s
+orders  188- 188  smallest room 0.011054 (order 188)  cells   291  cover complete  CERTIFIED  14 s
+orders  189- 189  smallest room 0.011019 (order 189)  cells   291  cover complete  CERTIFIED  14 s
+orders  190- 190  smallest room 0.011092 (order 190)  cells   291  cover complete  CERTIFIED  14 s
+orders  191- 191  smallest room 0.011141 (order 191)  cells   291  cover complete  CERTIFIED  13 s
+orders  192- 192  smallest room 0.010004 (order 192)  cells   291  cover complete  CERTIFIED  14 s
+orders  193- 193  smallest room 0.009674 (order 193)  cells   291  cover complete  CERTIFIED  13 s
+orders  194- 194  smallest room 0.011096 (order 194)  cells   291  cover complete  CERTIFIED  13 s
+orders  195- 195  smallest room 0.011225 (order 195)  cells   291  cover complete  CERTIFIED  13 s
+orders  196- 196  smallest room 0.011268 (order 196)  cells   291  cover complete  CERTIFIED  15 s
+orders  197- 197  smallest room 0.011273 (order 197)  cells   291  cover complete  CERTIFIED  15 s
+orders  198- 198  smallest room 0.011315 (order 198)  cells   291  cover complete  CERTIFIED  14 s
+orders  199- 199  smallest room 0.011305 (order 199)  cells   291  cover complete  CERTIFIED  14 s
+orders  200- 200  smallest room 0.023657 (order 200)  cells   183  cover complete  CERTIFIED  14 s
+orders  201- 201  smallest room 0.022324 (order 201)  cells   183  cover complete  CERTIFIED  14 s
+orders  202- 202  smallest room 0.022528 (order 202)  cells   183  cover complete  CERTIFIED  14 s
+orders  203- 203  smallest room 0.022871 (order 203)  cells   183  cover complete  CERTIFIED  13 s
+orders  204- 204  smallest room 0.022930 (order 204)  cells   183  cover complete  CERTIFIED  15 s
+orders  205- 205  smallest room 0.023268 (order 205)  cells   183  cover complete  CERTIFIED  15 s
+orders  206- 206  smallest room 0.023463 (order 206)  cells   183  cover complete  CERTIFIED  15 s
+orders  207- 207  smallest room 0.023638 (order 207)  cells   183  cover complete  CERTIFIED  15 s
+orders  208- 208  smallest room 0.023848 (order 208)  cells   183  cover complete  CERTIFIED  15 s
+orders  209- 209  smallest room 0.024019 (order 209)  cells   183  cover complete  CERTIFIED  15 s
+orders  210- 210  smallest room 0.022680 (order 210)  cells   183  cover complete  CERTIFIED  15 s
+orders  211- 211  smallest room 0.022979 (order 211)  cells   183  cover complete  CERTIFIED  14 s
+orders  212- 212  smallest room 0.023189 (order 212)  cells   183  cover complete  CERTIFIED  16 s
+orders  213- 213  smallest room 0.023360 (order 213)  cells   183  cover complete  CERTIFIED  16 s
+orders  214- 214  smallest room 0.023414 (order 214)  cells   183  cover complete  CERTIFIED  15 s
+orders  215- 215  smallest room 0.023734 (order 215)  cells   183  cover complete  CERTIFIED  15 s
+orders  216- 216  smallest room 0.023919 (order 216)  cells   183  cover complete  CERTIFIED  15 s
+orders  217- 217  smallest room 0.023969 (order 217)  cells   183  cover complete  CERTIFIED  15 s
+orders  218- 218  smallest room 0.024151 (order 218)  cells   183  cover complete  CERTIFIED  15 s
+orders  219- 219  smallest room 0.024331 (order 219)  cells   183  cover complete  CERTIFIED  14 s
+orders  220- 220  smallest room 0.023034 (order 220)  cells   183  cover complete  CERTIFIED  16 s
+orders  221- 221  smallest room 0.023200 (order 221)  cells   183  cover complete  CERTIFIED  16 s
+orders  222- 222  smallest room 0.023399 (order 222)  cells   183  cover complete  CERTIFIED  16 s
+orders  223- 223  smallest room 0.023519 (order 223)  cells   183  cover complete  CERTIFIED  16 s
+orders  224- 224  smallest room 0.023587 (order 224)  cells   183  cover complete  CERTIFIED  16 s
+orders  225- 225  smallest room 0.023874 (order 225)  cells   183  cover complete  CERTIFIED  15 s
+orders  226- 226  smallest room 0.023813 (order 226)  cells   183  cover complete  CERTIFIED  15 s
+orders  227- 227  smallest room 0.024097 (order 227)  cells   183  cover complete  CERTIFIED  15 s
+orders  228- 228  smallest room 0.025959 (order 228)  cells   200  cover complete  CERTIFIED  17 s
+orders  229- 229  smallest room 0.025626 (order 229)  cells   200  cover complete  CERTIFIED  17 s
+orders  230- 230  smallest room 0.025654 (order 230)  cells   200  cover complete  CERTIFIED  16 s
+orders  231- 231  smallest room 0.025700 (order 231)  cells   200  cover complete  CERTIFIED  16 s
+orders  232- 232  smallest room 0.025703 (order 232)  cells   200  cover complete  CERTIFIED  16 s
+orders  233- 233  smallest room 0.025664 (order 233)  cells   200  cover complete  CERTIFIED  16 s
+orders  234- 234  smallest room 0.025712 (order 234)  cells   200  cover complete  CERTIFIED  16 s
+orders  235- 235  smallest room 0.025776 (order 235)  cells   200  cover complete  CERTIFIED  16 s
+orders  236- 236  smallest room 0.025782 (order 236)  cells   200  cover complete  CERTIFIED  18 s
+orders  237- 237  smallest room 0.026115 (order 237)  cells   200  cover complete  CERTIFIED  17 s
+orders  238- 238  smallest room 0.026140 (order 238)  cells   200  cover complete  CERTIFIED  17 s
+orders  239- 239  smallest room 0.026095 (order 239)  cells   200  cover complete  CERTIFIED  17 s
+orders  240- 240  smallest room 0.026136 (order 240)  cells   200  cover complete  CERTIFIED  17 s
+orders  241- 241  smallest room 0.026170 (order 241)  cells   200  cover complete  CERTIFIED  17 s
+orders  242- 242  smallest room 0.026229 (order 242)  cells   200  cover complete  CERTIFIED  17 s
+orders  243- 243  smallest room 0.026238 (order 243)  cells   200  cover complete  CERTIFIED  16 s
+orders  244- 244  smallest room 0.026183 (order 244)  cells   200  cover complete  CERTIFIED  18 s
+orders  245- 245  smallest room 0.026222 (order 245)  cells   200  cover complete  CERTIFIED  18 s
+orders  246- 246  smallest room 0.026262 (order 246)  cells   200  cover complete  CERTIFIED  17 s
+orders  247- 247  smallest room 0.026301 (order 247)  cells   200  cover complete  CERTIFIED  17 s
+orders  248- 248  smallest room 0.026339 (order 248)  cells   200  cover complete  CERTIFIED  17 s
+orders  249- 249  smallest room 0.026306 (order 249)  cells   200  cover complete  CERTIFIED  17 s
+orders  250- 250  smallest room 0.026319 (order 250)  cells   200  cover complete  CERTIFIED  17 s
+orders  251- 251  smallest room 0.026344 (order 251)  cells   200  cover complete  CERTIFIED  17 s
+orders  252- 252  smallest room 0.026388 (order 252)  cells   200  cover complete  CERTIFIED  19 s
+orders  253- 253  smallest room 0.026434 (order 253)  cells   200  cover complete  CERTIFIED  18 s
+orders  254- 254  smallest room 0.026394 (order 254)  cells   200  cover complete  CERTIFIED  18 s
+orders  255- 255  smallest room 0.026413 (order 255)  cells   200  cover complete  CERTIFIED  18 s
+orders  256- 256  smallest room 0.026452 (order 256)  cells   200  cover complete  CERTIFIED  18 s
+orders  257- 257  smallest room 0.026436 (order 257)  cells   200  cover complete  CERTIFIED  18 s
+orders  258- 258  smallest room 0.026459 (order 258)  cells   200  cover complete  CERTIFIED  18 s
+orders  259- 259  smallest room 0.026441 (order 259)  cells   200  cover complete  CERTIFIED  17 s
+orders  260- 260  smallest room 0.026464 (order 260)  cells   200  cover complete  CERTIFIED  19 s
+orders  261- 261  smallest room 0.026493 (order 261)  cells   200  cover complete  CERTIFIED  19 s
+orders  262- 262  smallest room 0.026531 (order 262)  cells   200  cover complete  CERTIFIED  18 s
+orders  263- 263  smallest room 0.026554 (order 263)  cells   200  cover complete  CERTIFIED  18 s
+orders  264- 264  smallest room 0.026522 (order 264)  cells   200  cover complete  CERTIFIED  18 s
+orders  265- 265  smallest room 0.026506 (order 265)  cells   200  cover complete  CERTIFIED  18 s
+orders  266- 266  smallest room 0.026558 (order 266)  cells   200  cover complete  CERTIFIED  18 s
+orders  267- 267  smallest room 0.026583 (order 267)  cells   200  cover complete  CERTIFIED  18 s
+orders  268- 268  smallest room 0.026595 (order 268)  cells   200  cover complete  CERTIFIED  20 s
+orders  269- 269  smallest room 0.026580 (order 269)  cells   200  cover complete  CERTIFIED  19 s
+orders  270- 270  smallest room 0.026545 (order 270)  cells   200  cover complete  CERTIFIED  19 s
+orders  271- 271  smallest room 0.026573 (order 271)  cells   200  cover complete  CERTIFIED  19 s
+orders  272- 272  smallest room 0.026610 (order 272)  cells   200  cover complete  CERTIFIED  19 s
+orders  273- 273  smallest room 0.026661 (order 273)  cells   200  cover complete  CERTIFIED  19 s
+orders  274- 274  smallest room 0.026632 (order 274)  cells   200  cover complete  CERTIFIED  19 s
+orders  275- 275  smallest room 0.026617 (order 275)  cells   200  cover complete  CERTIFIED  18 s
+orders  276- 276  smallest room 0.026651 (order 276)  cells   200  cover complete  CERTIFIED  20 s
+orders  277- 277  smallest room 0.026689 (order 277)  cells   200  cover complete  CERTIFIED  20 s
+orders  278- 278  smallest room 0.026085 (order 278)  cells   200  cover complete  CERTIFIED  19 s
+orders  279- 279  smallest room 0.026076 (order 279)  cells   200  cover complete  CERTIFIED  19 s
+orders  280- 280  smallest room 0.026099 (order 280)  cells   200  cover complete  CERTIFIED  19 s
+orders  281- 281  smallest room 0.026057 (order 281)  cells   200  cover complete  CERTIFIED  19 s
+orders  282- 282  smallest room 0.026089 (order 282)  cells   200  cover complete  CERTIFIED  19 s
+orders  283- 283  smallest room 0.026086 (order 283)  cells   200  cover complete  CERTIFIED  19 s
+orders  284- 284  smallest room 0.026752 (order 284)  cells   200  cover complete  CERTIFIED  21 s
+orders  285- 285  smallest room 0.026737 (order 285)  cells   200  cover complete  CERTIFIED  20 s
+orders  286- 286  smallest room 0.026644 (order 286)  cells   200  cover complete  CERTIFIED  20 s
+orders  287- 287  smallest room 0.026725 (order 287)  cells   200  cover complete  CERTIFIED  20 s
+orders  288- 288  smallest room 0.026774 (order 288)  cells   200  cover complete  CERTIFIED  20 s
+orders  289- 289  smallest room 0.026761 (order 289)  cells   200  cover complete  CERTIFIED  20 s
+orders  290- 290  smallest room 0.026747 (order 290)  cells   200  cover complete  CERTIFIED  20 s
+orders  291- 291  smallest room 0.026703 (order 291)  cells   200  cover complete  CERTIFIED  19 s
+orders  292- 292  smallest room 0.026794 (order 292)  cells   200  cover complete  CERTIFIED  21 s
+orders  293- 293  smallest room 0.026831 (order 293)  cells   200  cover complete  CERTIFIED  21 s
+orders  294- 294  smallest room 0.026791 (order 294)  cells   200  cover complete  CERTIFIED  20 s
+orders  295- 295  smallest room 0.026778 (order 295)  cells   200  cover complete  CERTIFIED  20 s
+orders  296- 296  smallest room 0.026581 (order 296)  cells   200  cover complete  CERTIFIED  20 s
+orders  297- 297  smallest room 0.026565 (order 297)  cells   200  cover complete  CERTIFIED  20 s
+orders  298- 298  smallest room 0.026584 (order 298)  cells   200  cover complete  CERTIFIED  20 s
+orders  299- 299  smallest room 0.026533 (order 299)  cells   200  cover complete  CERTIFIED  20 s
+orders  300- 300  smallest room 0.026521 (order 300)  cells   200  cover complete  CERTIFIED  22 s
+orders  301- 301  smallest room 0.026531 (order 301)  cells   200  cover complete  CERTIFIED  21 s
+orders  302- 302  smallest room 0.026551 (order 302)  cells   200  cover complete  CERTIFIED  21 s
+orders  303- 303  smallest room 0.026520 (order 303)  cells   200  cover complete  CERTIFIED  21 s
+orders  304- 304  smallest room 0.026554 (order 304)  cells   200  cover complete  CERTIFIED  21 s
+orders  305- 305  smallest room 0.026493 (order 305)  cells   200  cover complete  CERTIFIED  21 s
+orders  306- 306  smallest room 0.026528 (order 306)  cells   200  cover complete  CERTIFIED  21 s
+orders  307- 307  smallest room 0.026476 (order 307)  cells   200  cover complete  CERTIFIED  20 s
+orders  308- 308  smallest room 0.030367 (order 308)  cells   214  cover complete  CERTIFIED  22 s
+orders  309- 309  smallest room 0.030077 (order 309)  cells   214  cover complete  CERTIFIED  22 s
+orders  310- 310  smallest room 0.030111 (order 310)  cells   214  cover complete  CERTIFIED  22 s
+orders  311- 311  smallest room 0.030135 (order 311)  cells   214  cover complete  CERTIFIED  22 s
+orders  312- 312  smallest room 0.030066 (order 312)  cells   214  cover complete  CERTIFIED  22 s
+orders  313- 313  smallest room 0.030129 (order 313)  cells   214  cover complete  CERTIFIED  22 s
+orders  314- 314  smallest room 0.030146 (order 314)  cells   214  cover complete  CERTIFIED  22 s
+orders  315- 315  smallest room 0.030077 (order 315)  cells   214  cover complete  CERTIFIED  21 s
+orders  316- 316  smallest room 0.029713 (order 316)  cells   214  cover complete  CERTIFIED  23 s
+orders  317- 317  smallest room 0.029750 (order 317)  cells   214  cover complete  CERTIFIED  23 s
+orders  318- 318  smallest room 0.029794 (order 318)  cells   214  cover complete  CERTIFIED  23 s
+orders  319- 319  smallest room 0.029822 (order 319)  cells   214  cover complete  CERTIFIED  22 s
+orders  320- 320  smallest room 0.029815 (order 320)  cells   214  cover complete  CERTIFIED  23 s
+orders  321- 321  smallest room 0.029852 (order 321)  cells   214  cover complete  CERTIFIED  22 s
+orders  322- 322  smallest room 0.029896 (order 322)  cells   214  cover complete  CERTIFIED  22 s
+orders  323- 323  smallest room 0.029932 (order 323)  cells   214  cover complete  CERTIFIED  22 s
+orders  324- 324  smallest room 0.029969 (order 324)  cells   214  cover complete  CERTIFIED  23 s
+orders  325- 325  smallest room 0.030002 (order 325)  cells   214  cover complete  CERTIFIED  23 s
+orders  326- 326  smallest room 0.029994 (order 326)  cells   214  cover complete  CERTIFIED  23 s
+orders  327- 327  smallest room 0.030026 (order 327)  cells   214  cover complete  CERTIFIED  23 s
+orders  328- 328  smallest room 0.030061 (order 328)  cells   214  cover complete  CERTIFIED  23 s
+orders  329- 329  smallest room 0.030093 (order 329)  cells   214  cover complete  CERTIFIED  23 s
+orders  330- 330  smallest room 0.030120 (order 330)  cells   214  cover complete  CERTIFIED  23 s
+orders  331- 331  smallest room 0.030153 (order 331)  cells   214  cover complete  CERTIFIED  22 s
+orders  332- 332  smallest room 0.030045 (order 332)  cells   214  cover complete  CERTIFIED  24 s
+orders  333- 333  smallest room 0.030024 (order 333)  cells   214  cover complete  CERTIFIED  24 s
+orders  334- 334  smallest room 0.030058 (order 334)  cells   214  cover complete  CERTIFIED  24 s
+orders  335- 335  smallest room 0.030050 (order 335)  cells   214  cover complete  CERTIFIED  23 s
+orders  336- 336  smallest room 0.030059 (order 336)  cells   214  cover complete  CERTIFIED  24 s
+orders  337- 337  smallest room 0.030078 (order 337)  cells   214  cover complete  CERTIFIED  23 s
+orders  338- 338  smallest room 0.030007 (order 338)  cells   214  cover complete  CERTIFIED  23 s
+orders  339- 339  smallest room 0.030165 (order 339)  cells   214  cover complete  CERTIFIED  23 s
+orders  340- 340  smallest room 0.030196 (order 340)  cells   214  cover complete  CERTIFIED  25 s
+orders  341- 341  smallest room 0.030225 (order 341)  cells   214  cover complete  CERTIFIED  24 s
+orders  342- 342  smallest room 0.030265 (order 342)  cells   214  cover complete  CERTIFIED  24 s
+orders  343- 343  smallest room 0.030278 (order 343)  cells   214  cover complete  CERTIFIED  24 s
+orders  344- 344  smallest room 0.030272 (order 344)  cells   214  cover complete  CERTIFIED  24 s
+orders  345- 345  smallest room 0.030301 (order 345)  cells   214  cover complete  CERTIFIED  24 s
+orders  346- 346  smallest room 0.030341 (order 346)  cells   214  cover complete  CERTIFIED  24 s
+orders  347- 347  smallest room 0.030360 (order 347)  cells   214  cover complete  CERTIFIED  23 s
+orders  348- 348  smallest room 0.030398 (order 348)  cells   214  cover complete  CERTIFIED  25 s
+orders  349- 349  smallest room 0.030428 (order 349)  cells   214  cover complete  CERTIFIED  25 s
+orders  350- 350  smallest room 0.030415 (order 350)  cells   214  cover complete  CERTIFIED  25 s
+orders  351- 351  smallest room 0.030436 (order 351)  cells   214  cover complete  CERTIFIED  24 s
+orders  352- 352  smallest room 0.030465 (order 352)  cells   214  cover complete  CERTIFIED  25 s
+orders  353- 353  smallest room 0.030476 (order 353)  cells   214  cover complete  CERTIFIED  24 s
+orders  354- 354  smallest room 0.030501 (order 354)  cells   214  cover complete  CERTIFIED  24 s
+orders  355- 355  smallest room 0.030514 (order 355)  cells   214  cover complete  CERTIFIED  24 s
+orders  356- 356  smallest room 0.030507 (order 356)  cells   214  cover complete  CERTIFIED  26 s
+orders  357- 357  smallest room 0.030512 (order 357)  cells   214  cover complete  CERTIFIED  26 s
+orders  358- 358  smallest room 0.030487 (order 358)  cells   214  cover complete  CERTIFIED  25 s
+orders  359- 359  smallest room 0.030515 (order 359)  cells   214  cover complete  CERTIFIED  25 s
+orders  360- 360  smallest room 0.030505 (order 360)  cells   214  cover complete  CERTIFIED  25 s
+orders  361- 361  smallest room 0.030442 (order 361)  cells   214  cover complete  CERTIFIED  25 s
+orders  362- 362  smallest room 0.029678 (order 362)  cells   214  cover complete  CERTIFIED  25 s
+orders  363- 363  smallest room 0.029708 (order 363)  cells   214  cover complete  CERTIFIED  24 s
+orders  364- 364  smallest room 0.029745 (order 364)  cells   214  cover complete  CERTIFIED  26 s
+orders  365- 365  smallest room 0.029765 (order 365)  cells   214  cover complete  CERTIFIED  26 s
+orders  366- 366  smallest room 0.029790 (order 366)  cells   214  cover complete  CERTIFIED  26 s
+orders  367- 367  smallest room 0.029821 (order 367)  cells   214  cover complete  CERTIFIED  26 s
+orders  368- 368  smallest room 0.029806 (order 368)  cells   214  cover complete  CERTIFIED  26 s
+orders  369- 369  smallest room 0.030639 (order 369)  cells   214  cover complete  CERTIFIED  25 s
+orders  370- 370  smallest room 0.030664 (order 370)  cells   214  cover complete  CERTIFIED  25 s
+orders  371- 371  smallest room 0.030688 (order 371)  cells   214  cover complete  CERTIFIED  25 s
+orders  372- 372  smallest room 0.030713 (order 372)  cells   214  cover complete  CERTIFIED  27 s
+orders  373- 373  smallest room 0.030737 (order 373)  cells   214  cover complete  CERTIFIED  27 s
+orders  374- 374  smallest room 0.030720 (order 374)  cells   214  cover complete  CERTIFIED  26 s
+orders  375- 375  smallest room 0.030743 (order 375)  cells   214  cover complete  CERTIFIED  26 s
+orders  376- 376  smallest room 0.030779 (order 376)  cells   214  cover complete  CERTIFIED  26 s
+orders  377- 377  smallest room 0.030788 (order 377)  cells   214  cover complete  CERTIFIED  26 s
+orders  378- 378  smallest room 0.030823 (order 378)  cells   214  cover complete  CERTIFIED  26 s
+orders  379- 379  smallest room 0.030850 (order 379)  cells   214  cover complete  CERTIFIED  25 s
+orders  380- 380  smallest room 0.030822 (order 380)  cells   214  cover complete  CERTIFIED  27 s
+orders  381- 381  smallest room 0.030835 (order 381)  cells   214  cover complete  CERTIFIED  27 s
+orders  382- 382  smallest room 0.030272 (order 382)  cells   214  cover complete  CERTIFIED  27 s
+orders  383- 383  smallest room 0.030297 (order 383)  cells   214  cover complete  CERTIFIED  27 s
+orders  384- 384  smallest room 0.030039 (order 384)  cells   214  cover complete  CERTIFIED  27 s
+orders  385- 385  smallest room 0.030066 (order 385)  cells   214  cover complete  CERTIFIED  27 s
+orders  386- 386  smallest room 0.030001 (order 386)  cells   214  cover complete  CERTIFIED  26 s
+orders  387- 387  smallest room 0.030025 (order 387)  cells   214  cover complete  CERTIFIED  26 s
+orders  388- 388  smallest room 0.030061 (order 388)  cells   214  cover complete  CERTIFIED  28 s
+orders  389- 389  smallest room 0.030085 (order 389)  cells   214  cover complete  CERTIFIED  28 s
+orders  390- 390  smallest room 0.030120 (order 390)  cells   214  cover complete  CERTIFIED  27 s
+orders  391- 391  smallest room 0.030096 (order 391)  cells   214  cover complete  CERTIFIED  27 s
+orders  392- 392  smallest room 0.030132 (order 392)  cells   214  cover complete  CERTIFIED  27 s
+orders  393- 393  smallest room 0.030137 (order 393)  cells   214  cover complete  CERTIFIED  27 s
+orders  394- 394  smallest room 0.030170 (order 394)  cells   214  cover complete  CERTIFIED  27 s
+orders  395- 395  smallest room 0.030196 (order 395)  cells   214  cover complete  CERTIFIED  26 s
+orders  396- 396  smallest room 0.030222 (order 396)  cells   214  cover complete  CERTIFIED  28 s
+orders  397- 397  smallest room 0.030181 (order 397)  cells   214  cover complete  CERTIFIED  28 s
+orders  398- 398  smallest room 0.030213 (order 398)  cells   214  cover complete  CERTIFIED  28 s
+orders  399- 399  smallest room 0.030239 (order 399)  cells   214  cover complete  CERTIFIED  28 s
+orders  400- 404  smallest room 0.036496 (order 400)  cells   395  cover complete  CERTIFIED  29 s
+orders  405- 409  smallest room 0.036970 (order 407)  cells   395  cover complete  CERTIFIED  29 s
+orders  410- 414  smallest room 0.037025 (order 410)  cells   395  cover complete  CERTIFIED  29 s
+orders  415- 419  smallest room 0.036190 (order 415)  cells   395  cover complete  CERTIFIED  28 s
+orders  420- 424  smallest room 0.036234 (order 420)  cells   395  cover complete  CERTIFIED  30 s
+orders  425- 429  smallest room 0.036289 (order 426)  cells   395  cover complete  CERTIFIED  30 s
+orders  430- 434  smallest room 0.036328 (order 432)  cells   395  cover complete  CERTIFIED  30 s
+orders  435- 439  smallest room 0.036398 (order 435)  cells   395  cover complete  CERTIFIED  29 s
+orders  440- 444  smallest room 0.036427 (order 440)  cells   395  cover complete  CERTIFIED  30 s
+orders  445- 449  smallest room 0.036743 (order 445)  cells   395  cover complete  CERTIFIED  30 s
+orders  450- 454  smallest room 0.036779 (order 451)  cells   395  cover complete  CERTIFIED  30 s
+orders  455- 459  smallest room 0.036826 (order 458)  cells   395  cover complete  CERTIFIED  30 s
+orders  460- 464  smallest room 0.036862 (order 460)  cells   395  cover complete  CERTIFIED  31 s
+orders  465- 469  smallest room 0.036907 (order 465)  cells   395  cover complete  CERTIFIED  31 s
+orders  470- 474  smallest room 0.036140 (order 470)  cells   395  cover complete  CERTIFIED  31 s
+orders  475- 479  smallest room 0.036191 (order 477)  cells   395  cover complete  CERTIFIED  31 s
+orders  480- 484  smallest room 0.036230 (order 483)  cells   395  cover complete  CERTIFIED  32 s
+orders  485- 489  smallest room 0.036259 (order 485)  cells   395  cover complete  CERTIFIED  32 s
+orders  490- 494  smallest room 0.037310 (order 490)  cells   395  cover complete  CERTIFIED  32 s
+orders  495- 499  smallest room 0.036698 (order 498)  cells   395  cover complete  CERTIFIED  31 s
+orders  500- 504  smallest room 0.036663 (order 502)  cells   395  cover complete  CERTIFIED  33 s
+orders  505- 509  smallest room 0.036700 (order 508)  cells   395  cover complete  CERTIFIED  33 s
+orders  510- 514  smallest room 0.036729 (order 510)  cells   395  cover complete  CERTIFIED  33 s
+orders  515- 519  smallest room 0.036728 (order 515)  cells   395  cover complete  CERTIFIED  33 s
+orders  520- 524  smallest room 0.036760 (order 521)  cells   395  cover complete  CERTIFIED  34 s
+orders  525- 529  smallest room 0.036134 (order 527)  cells   395  cover complete  CERTIFIED  33 s
+orders  530- 534  smallest room 0.036184 (order 530)  cells   395  cover complete  CERTIFIED  33 s
+orders  535- 539  smallest room 0.037136 (order 535)  cells   395  cover complete  CERTIFIED  33 s
+orders  540- 544  smallest room 0.037153 (order 540)  cells   395  cover complete  CERTIFIED  35 s
+orders  545- 549  smallest room 0.037181 (order 547)  cells   395  cover complete  CERTIFIED  35 s
+orders  550- 554  smallest room 0.036544 (order 554)  cells   395  cover complete  CERTIFIED  34 s
+orders  555- 559  smallest room 0.036562 (order 555)  cells   395  cover complete  CERTIFIED  34 s
+orders  560- 564  smallest room 0.036583 (order 560)  cells   395  cover complete  CERTIFIED  35 s
+orders  565- 569  smallest room 0.036621 (order 566)  cells   395  cover complete  CERTIFIED  35 s
+orders  570- 574  smallest room 0.036653 (order 572)  cells   395  cover complete  CERTIFIED  35 s
+orders  575- 575  smallest room 0.036693 (order 575)  cells    79  cover complete  CERTIFIED  33 s
+orders  576- 580  smallest room 0.039097 (order 576)  cells   410  cover complete  CERTIFIED  36 s
+orders  581- 585  smallest room 0.039413 (order 585)  cells   410  cover complete  CERTIFIED  37 s
+orders  586- 590  smallest room 0.039415 (order 587)  cells   410  cover complete  CERTIFIED  36 s
+orders  591- 595  smallest room 0.039420 (order 593)  cells   410  cover complete  CERTIFIED  36 s
+orders  596- 600  smallest room 0.039419 (order 597)  cells   410  cover complete  CERTIFIED  37 s
+orders  601- 605  smallest room 0.040297 (order 602)  cells   410  cover complete  CERTIFIED  37 s
+orders  606- 610  smallest room 0.039813 (order 609)  cells   410  cover complete  CERTIFIED  37 s
+orders  611- 615  smallest room 0.039831 (order 614)  cells   410  cover complete  CERTIFIED  35 s
+orders  616- 620  smallest room 0.039825 (order 618)  cells   410  cover complete  CERTIFIED  38 s
+orders  621- 625  smallest room 0.039823 (order 622)  cells   410  cover complete  CERTIFIED  38 s
+orders  626- 630  smallest room 0.039843 (order 627)  cells   410  cover complete  CERTIFIED  38 s
+orders  631- 635  smallest room 0.039355 (order 634)  cells   410  cover complete  CERTIFIED  38 s
+orders  636- 640  smallest room 0.040171 (order 638)  cells   410  cover complete  CERTIFIED  39 s
+orders  641- 645  smallest room 0.040164 (order 642)  cells   410  cover complete  CERTIFIED  39 s
+orders  646- 650  smallest room 0.040176 (order 647)  cells   410  cover complete  CERTIFIED  39 s
+orders  651- 655  smallest room 0.039727 (order 655)  cells   410  cover complete  CERTIFIED  37 s
+orders  656- 660  smallest room 0.039710 (order 659)  cells   410  cover complete  CERTIFIED  40 s
+orders  661- 665  smallest room 0.039707 (order 663)  cells   410  cover complete  CERTIFIED  40 s
+orders  666- 670  smallest room 0.039705 (order 667)  cells   410  cover complete  CERTIFIED  40 s
+orders  671- 675  smallest room 0.039720 (order 672)  cells   410  cover complete  CERTIFIED  40 s
+orders  676- 680  smallest room 0.040042 (order 679)  cells   410  cover complete  CERTIFIED  41 s
+orders  681- 685  smallest room 0.040035 (order 683)  cells   410  cover complete  CERTIFIED  40 s
+orders  686- 690  smallest room 0.040037 (order 688)  cells   410  cover complete  CERTIFIED  40 s
+orders  691- 695  smallest room 0.040018 (order 692)  cells   410  cover complete  CERTIFIED  38 s
+orders  696- 700  smallest room 0.040019 (order 697)  cells   410  cover complete  CERTIFIED  42 s
+orders  701- 705  smallest room 0.039590 (order 702)  cells   410  cover complete  CERTIFIED  42 s
+orders  706- 710  smallest room 0.039584 (order 708)  cells   410  cover complete  CERTIFIED  42 s
+orders  711- 715  smallest room 0.040311 (order 712)  cells   410  cover complete  CERTIFIED  41 s
+orders  716- 720  smallest room 0.040314 (order 717)  cells   410  cover complete  CERTIFIED  43 s
+orders  721- 725  smallest room 0.039873 (order 725)  cells   410  cover complete  CERTIFIED  42 s
+orders  726- 730  smallest room 0.039873 (order 729)  cells   410  cover complete  CERTIFIED  42 s
+orders  731- 735  smallest room 0.039874 (order 733)  cells   410  cover complete  CERTIFIED  40 s
+orders  736- 740  smallest room 0.039860 (order 737)  cells   410  cover complete  CERTIFIED  44 s
+orders  741- 745  smallest room 0.039858 (order 742)  cells   410  cover complete  CERTIFIED  44 s
+orders  746- 750  smallest room 0.039872 (order 747)  cells   410  cover complete  CERTIFIED  43 s
+orders  751- 755  smallest room 0.040147 (order 753)  cells   410  cover complete  CERTIFIED  43 s
+orders  756- 760  smallest room 0.040139 (order 758)  cells   410  cover complete  CERTIFIED  44 s
+orders  761- 765  smallest room 0.040137 (order 762)  cells   410  cover complete  CERTIFIED  44 s
+orders  766- 770  smallest room 0.040143 (order 767)  cells   410  cover complete  CERTIFIED  44 s
+orders  771- 775  smallest room 0.039744 (order 774)  cells   410  cover complete  CERTIFIED  42 s
+orders  776- 777  smallest room 0.039742 (order 777)  cells   164  cover complete  CERTIFIED  44 s
+orders  778- 782  smallest room 0.041692 (order 778)  cells   435  cover complete  CERTIFIED  46 s
+orders  783- 787  smallest room 0.042743 (order 783)  cells   435  cover complete  CERTIFIED  46 s
+orders  788- 792  smallest room 0.042492 (order 790)  cells   435  cover complete  CERTIFIED  45 s
+orders  793- 797  smallest room 0.042464 (order 797)  cells   435  cover complete  CERTIFIED  46 s
+orders  798- 802  smallest room 0.042461 (order 801)  cells   435  cover complete  CERTIFIED  46 s
+orders  803- 807  smallest room 0.042434 (order 807)  cells   435  cover complete  CERTIFIED  46 s
+orders  808- 812  smallest room 0.042121 (order 808)  cells   435  cover complete  CERTIFIED  44 s
+orders  813- 817  smallest room 0.042522 (order 813)  cells   435  cover complete  CERTIFIED  46 s
+orders  818- 822  smallest room 0.042741 (order 822)  cells   435  cover complete  CERTIFIED  48 s
+orders  823- 827  smallest room 0.042435 (order 827)  cells   435  cover complete  CERTIFIED  47 s
+orders  828- 832  smallest room 0.042428 (order 831)  cells   435  cover complete  CERTIFIED  47 s
+orders  833- 837  smallest room 0.042413 (order 834)  cells   435  cover complete  CERTIFIED  48 s
+orders  838- 842  smallest room 0.042401 (order 838)  cells   435  cover complete  CERTIFIED  48 s
+orders  843- 847  smallest room 0.042724 (order 843)  cells   435  cover complete  CERTIFIED  48 s
+orders  848- 852  smallest room 0.042723 (order 849)  cells   435  cover complete  CERTIFIED  46 s
+orders  853- 857  smallest room 0.042697 (order 856)  cells   435  cover complete  CERTIFIED  48 s
+orders  858- 862  smallest room 0.042686 (order 860)  cells   435  cover complete  CERTIFIED  50 s
+orders  863- 867  smallest room 0.042397 (order 864)  cells   435  cover complete  CERTIFIED  49 s
+orders  868- 872  smallest room 0.042386 (order 868)  cells   435  cover complete  CERTIFIED  49 s
+orders  873- 877  smallest room 0.042912 (order 873)  cells   435  cover complete  CERTIFIED  50 s
+orders  878- 882  smallest room 0.042941 (order 882)  cells   435  cover complete  CERTIFIED  50 s
+orders  883- 887  smallest room 0.042674 (order 886)  cells   435  cover complete  CERTIFIED  50 s
+orders  888- 892  smallest room 0.042655 (order 890)  cells   435  cover complete  CERTIFIED  48 s
+orders  893- 897  smallest room 0.042643 (order 894)  cells   435  cover complete  CERTIFIED  50 s
+orders  898- 902  smallest room 0.042615 (order 901)  cells   435  cover complete  CERTIFIED  52 s
+orders  903- 907  smallest room 0.042686 (order 903)  cells   435  cover complete  CERTIFIED  51 s
+orders  908- 912  smallest room 0.042754 (order 908)  cells   435  cover complete  CERTIFIED  51 s
+orders  913- 917  smallest room 0.042802 (order 913)  cells   435  cover complete  CERTIFIED  52 s
+orders  918- 922  smallest room 0.042620 (order 921)  cells   435  cover complete  CERTIFIED  52 s
+orders  923- 927  smallest room 0.042585 (order 927)  cells   435  cover complete  CERTIFIED  52 s
+orders  928- 932  smallest room 0.042577 (order 931)  cells   435  cover complete  CERTIFIED  50 s
+orders  933- 937  smallest room 0.042865 (order 933)  cells   435  cover complete  CERTIFIED  52 s
+orders  938- 942  smallest room 0.042860 (order 942)  cells   435  cover complete  CERTIFIED  54 s
+orders  943- 947  smallest room 0.042849 (order 946)  cells   435  cover complete  CERTIFIED  54 s
+orders  948- 952  smallest room 0.042840 (order 951)  cells   435  cover complete  CERTIFIED  53 s
+orders  953- 957  smallest room 0.042820 (order 953)  cells   435  cover complete  CERTIFIED  55 s
+orders  958- 962  smallest room 0.042546 (order 958)  cells   435  cover complete  CERTIFIED  54 s
+orders  963- 967  smallest room 0.043048 (order 963)  cells   435  cover complete  CERTIFIED  54 s
+orders  968- 972  smallest room 0.043106 (order 969)  cells   435  cover complete  CERTIFIED  52 s
+orders  973- 977  smallest room 0.042838 (order 977)  cells   435  cover complete  CERTIFIED  54 s
+orders  978- 982  smallest room 0.042824 (order 980)  cells   435  cover complete  CERTIFIED  56 s
+orders  983- 987  smallest room 0.042804 (order 987)  cells   435  cover complete  CERTIFIED  56 s
+orders  988- 992  smallest room 0.042796 (order 991)  cells   435  cover complete  CERTIFIED  55 s
+orders  993- 997  smallest room 0.042850 (order 994)  cells   435  cover complete  CERTIFIED  57 s
+orders  998-1000  smallest room 0.042903 (order 998)  cells   261  cover complete  CERTIFIED  56 s
+orders 1001-1012  smallest room 0.032132 (order 1001)  cells  1068  cover complete  CERTIFIED  59 s
+orders 1013-1024  smallest room 0.032924 (order 1014)  cells  1068  cover complete  CERTIFIED  57 s
+orders 1025-1036  smallest room 0.033135 (order 1036)  cells  1068  cover complete  CERTIFIED  60 s
+orders 1037-1048  smallest room 0.033137 (order 1037)  cells  1068  cover complete  CERTIFIED  61 s
+orders 1049-1060  smallest room 0.033173 (order 1049)  cells  1068  cover complete  CERTIFIED  61 s
+orders 1061-1072  smallest room 0.033345 (order 1064)  cells  1068  cover complete  CERTIFIED  61 s
+orders 1073-1084  smallest room 0.033112 (order 1080)  cells  1068  cover complete  CERTIFIED  62 s
+orders 1085-1096  smallest room 0.033131 (order 1085)  cells  1068  cover complete  CERTIFIED  61 s
+orders 1097-1108  smallest room 0.033298 (order 1102)  cells  1068  cover complete  CERTIFIED  65 s
+orders 1109-1120  smallest room 0.033327 (order 1109)  cells  1068  cover complete  CERTIFIED  62 s
+orders 1121-1132  smallest room 0.033088 (order 1127)  cells  1068  cover complete  CERTIFIED  65 s
+orders 1133-1144  smallest room 0.033509 (order 1133)  cells  1068  cover complete  CERTIFIED  67 s
+orders 1145-1156  smallest room 0.033266 (order 1146)  cells  1068  cover complete  CERTIFIED  66 s
+orders 1157-1168  smallest room 0.033300 (order 1157)  cells  1068  cover complete  CERTIFIED  66 s
+orders 1169-1173  smallest room 0.033440 (order 1169)  cells   445  cover complete  CERTIFIED  65 s
+orders 1174-1185  smallest room 0.033616 (order 1174)  cells  1140  cover complete  CERTIFIED  67 s
+orders 1186-1197  smallest room 0.033857 (order 1196)  cells  1140  cover complete  CERTIFIED  70 s
+orders 1198-1209  smallest room 0.033678 (order 1204)  cells  1140  cover complete  CERTIFIED  68 s
+orders 1210-1221  smallest room 0.033899 (order 1221)  cells  1140  cover complete  CERTIFIED  71 s
+orders 1222-1233  smallest room 0.033851 (order 1233)  cells  1140  cover complete  CERTIFIED  73 s
+orders 1234-1245  smallest room 0.033823 (order 1238)  cells  1140  cover complete  CERTIFIED  73 s
+orders 1246-1257  smallest room 0.034003 (order 1257)  cells  1140  cover complete  CERTIFIED  72 s
+orders 1258-1269  smallest room 0.033827 (order 1268)  cells  1140  cover complete  CERTIFIED  70 s
+orders 1270-1281  smallest room 0.033842 (order 1270)  cells  1140  cover complete  CERTIFIED  73 s
+orders 1282-1293  smallest room 0.033989 (order 1291)  cells  1140  cover complete  CERTIFIED  76 s
+orders 1294-1305  smallest room 0.033825 (order 1299)  cells  1140  cover complete  CERTIFIED  74 s
+orders 1306-1317  smallest room 0.033995 (order 1317)  cells  1140  cover complete  CERTIFIED  77 s
+orders 1318-1329  smallest room 0.033955 (order 1328)  cells  1140  cover complete  CERTIFIED  78 s
+orders 1330-1341  smallest room 0.033940 (order 1332)  cells  1140  cover complete  CERTIFIED  79 s
+orders 1342-1353  smallest room 0.034093 (order 1351)  cells  1140  cover complete  CERTIFIED  78 s
+orders 1354-1365  smallest room 0.033922 (order 1362)  cells  1140  cover complete  CERTIFIED  76 s
+orders 1366-1377  smallest room 0.034091 (order 1377)  cells  1140  cover complete  CERTIFIED  79 s
+orders 1378-1389  smallest room 0.034035 (order 1389)  cells  1140  cover complete  CERTIFIED  82 s
+orders 1390-1401  smallest room 0.034032 (order 1392)  cells  1140  cover complete  CERTIFIED  80 s
+orders 1402-1413  smallest room 0.034167 (order 1411)  cells  1140  cover complete  CERTIFIED  83 s
+orders 1414-1425  smallest room 0.033987 (order 1423)  cells  1140  cover complete  CERTIFIED  85 s
+orders 1426-1437  smallest room 0.034161 (order 1437)  cells  1140  cover complete  CERTIFIED  85 s
+orders 1438-1449  smallest room 0.034103 (order 1449)  cells  1140  cover complete  CERTIFIED  84 s
+orders 1450-1461  smallest room 0.033962 (order 1454)  cells  1140  cover complete  CERTIFIED  83 s
+orders 1462-1473  smallest room 0.034092 (order 1472)  cells  1140  cover complete  CERTIFIED  85 s
+orders 1474-1485  smallest room 0.034051 (order 1483)  cells  1140  cover complete  CERTIFIED  89 s
+orders 1486-1497  smallest room 0.034036 (order 1487)  cells  1140  cover complete  CERTIFIED  86 s
+orders 1498-1509  smallest room 0.034170 (order 1509)  cells  1140  cover complete  CERTIFIED  89 s
+orders 1510-1521  smallest room 0.034009 (order 1517)  cells  1140  cover complete  CERTIFIED  91 s
+orders 1522-1533  smallest room 0.034160 (order 1532)  cells  1140  cover complete  CERTIFIED  91 s
+orders 1534-1545  smallest room 0.034115 (order 1543)  cells  1140  cover complete  CERTIFIED  91 s
+orders 1546-1557  smallest room 0.034100 (order 1547)  cells  1140  cover complete  CERTIFIED  89 s
+orders 1558-1569  smallest room 0.034112 (order 1569)  cells  1140  cover complete  CERTIFIED  91 s
+orders 1570-1581  smallest room 0.034073 (order 1580)  cells  1140  cover complete  CERTIFIED  95 s
+orders 1582-1593  smallest room 0.034209 (order 1593)  cells  1140  cover complete  CERTIFIED  93 s
+orders 1594-1605  smallest room 0.034171 (order 1604)  cells  1140  cover complete  CERTIFIED  96 s
+orders 1606-1617  smallest room 0.034039 (order 1611)  cells  1140  cover complete  CERTIFIED  97 s
+orders 1618-1629  smallest room 0.034173 (order 1629)  cells  1140  cover complete  CERTIFIED  98 s
+orders 1630-1641  smallest room 0.034127 (order 1641)  cells  1140  cover complete  CERTIFIED  97 s
+orders 1642-1650  smallest room 0.034115 (order 1642)  cells   855  cover complete  CERTIFIED  94 s
+orders 1651-1675  smallest room 0.032337 (order 1651)  cells  2425  cover complete  CERTIFIED  106 s
+orders 1676-1700  smallest room 0.034059 (order 1693)  cells  2425  cover complete  CERTIFIED  110 s
+orders 1701-1725  smallest room 0.034070 (order 1703)  cells  2425  cover complete  CERTIFIED  108 s
+orders 1726-1750  smallest room 0.034034 (order 1741)  cells  2425  cover complete  CERTIFIED  111 s
+orders 1751-1775  smallest room 0.034120 (order 1762)  cells  2425  cover complete  CERTIFIED  113 s
+orders 1776-1800  smallest room 0.034139 (order 1777)  cells  2425  cover complete  CERTIFIED  114 s
+orders 1801-1825  smallest room 0.034091 (order 1810)  cells  2425  cover complete  CERTIFIED  113 s
+orders 1826-1850  smallest room 0.034177 (order 1842)  cells  2425  cover complete  CERTIFIED  110 s
+orders 1851-1875  smallest room 0.034193 (order 1851)  cells  2425  cover complete  CERTIFIED  123 s
+orders 1876-1900  smallest room 0.034144 (order 1879)  cells  2425  cover complete  CERTIFIED  126 s
+orders 1901-1925  smallest room 0.034116 (order 1925)  cells  2425  cover complete  CERTIFIED  124 s
+orders 1926-1950  smallest room 0.034114 (order 1927)  cells  2425  cover complete  CERTIFIED  128 s
+orders 1951-1975  smallest room 0.034193 (order 1953)  cells  2425  cover complete  CERTIFIED  130 s
+orders 1976-2000  smallest room 0.032628 (order 1976)  cells  2575  cover complete  CERTIFIED  132 s
+orders 2001-2025  smallest room 0.034292 (order 2025)  cells  2575  cover complete  CERTIFIED  132 s
+orders 2026-2050  smallest room 0.034269 (order 2032)  cells  2575  cover complete  CERTIFIED  129 s
+orders 2051-2075  smallest room 0.034256 (order 2065)  cells  2575  cover complete  CERTIFIED  141 s
+orders 2076-2100  smallest room 0.034314 (order 2095)  cells  2575  cover complete  CERTIFIED  144 s
+orders 2101-2125  smallest room 0.034310 (order 2125)  cells  2575  cover complete  CERTIFIED  142 s
+orders 2126-2150  smallest room 0.034295 (order 2129)  cells  2575  cover complete  CERTIFIED  146 s
+orders 2151-2175  smallest room 0.034269 (order 2161)  cells  2575  cover complete  CERTIFIED  149 s
+orders 2176-2200  smallest room 0.034326 (order 2193)  cells  2575  cover complete  CERTIFIED  151 s
+orders 2201-2225  smallest room 0.034307 (order 2224)  cells  2575  cover complete  CERTIFIED  150 s
+orders 2226-2250  smallest room 0.034310 (order 2226)  cells  2575  cover complete  CERTIFIED  148 s
+orders 2251-2275  smallest room 0.034366 (order 2258)  cells  2575  cover complete  CERTIFIED  161 s
+orders 2276-2300  smallest room 0.034341 (order 2290)  cells  2575  cover complete  CERTIFIED  165 s
+orders 2301-2325  smallest room 0.034318 (order 2322)  cells  2575  cover complete  CERTIFIED  163 s
+orders 2326-2350  smallest room 0.034383 (order 2350)  cells  2575  cover complete  CERTIFIED  166 s
+orders 2351-2375  smallest room 0.034370 (order 2354)  cells  2575  cover complete  CERTIFIED  169 s
+orders 2376-2400  smallest room 0.034351 (order 2385)  cells  2575  cover complete  CERTIFIED  172 s
+orders 2401-2425  smallest room 0.034400 (order 2419)  cells  2575  cover complete  CERTIFIED  171 s
+orders 2426-2450  smallest room 0.034388 (order 2450)  cells  2575  cover complete  CERTIFIED  168 s
+orders 2451-2475  smallest room 0.034375 (order 2452)  cells  2575  cover complete  CERTIFIED  181 s
+orders 2476-2500  smallest room 0.034345 (order 2484)  cells  2575  cover complete  CERTIFIED  185 s
+orders 2501-2525  smallest room 0.034399 (order 2515)  cells  2575  cover complete  CERTIFIED  184 s
+orders 2526-2550  smallest room 0.034376 (order 2549)  cells  2575  cover complete  CERTIFIED  187 s
+orders 2551-2575  smallest room 0.034437 (order 2575)  cells  2575  cover complete  CERTIFIED  190 s
+orders 2576-2600  smallest room 0.034424 (order 2581)  cells  2575  cover complete  CERTIFIED  192 s
+orders 2601-2625  smallest room 0.034402 (order 2613)  cells  2575  cover complete  CERTIFIED  191 s
+orders 2626-2650  smallest room 0.034382 (order 2645)  cells  2575  cover complete  CERTIFIED  189 s
+orders 2651-2675  smallest room 0.034437 (order 2673)  cells  2575  cover complete  CERTIFIED  202 s
+orders 2676-2700  smallest room 0.034432 (order 2676)  cells  2575  cover complete  CERTIFIED  207 s
+orders 2701-2725  smallest room 0.034412 (order 2710)  cells  2575  cover complete  CERTIFIED  205 s
+orders 2726-2749  smallest room 0.034456 (order 2742)  cells  2472  cover complete  CERTIFIED  208 s
+orders 2750-2789  smallest room 0.034229 (order 2750)  cells  4440  cover complete  CERTIFIED  225 s
+orders 2790-2829  smallest room 0.034718 (order 2805)  cells  4440  cover complete  CERTIFIED  228 s
+orders 2830-2869  smallest room 0.034747 (order 2869)  cells  4440  cover complete  CERTIFIED  226 s
+orders 2870-2909  smallest room 0.034726 (order 2901)  cells  4440  cover complete  CERTIFIED  224 s
+orders 2910-2949  smallest room 0.034779 (order 2929)  cells  4440  cover complete  CERTIFIED  240 s
+orders 2950-2989  smallest room 0.034760 (order 2964)  cells  4440  cover complete  CERTIFIED  245 s
+orders 2990-3029  smallest room 0.034782 (order 3025)  cells  4440  cover complete  CERTIFIED  243 s
+orders 3030-3069  smallest room 0.034759 (order 3057)  cells  4440  cover complete  CERTIFIED  247 s
+orders 3070-3109  smallest room 0.034803 (order 3089)  cells  4440  cover complete  CERTIFIED  264 s
+orders 3110-3149  smallest room 0.034783 (order 3121)  cells  4440  cover complete  CERTIFIED  267 s
+orders 3150-3189  smallest room 0.034802 (order 3185)  cells  4440  cover complete  CERTIFIED  265 s
+orders 3190-3229  smallest room 0.034788 (order 3213)  cells  4440  cover complete  CERTIFIED  263 s
+orders 3230-3269  smallest room 0.034829 (order 3245)  cells  4440  cover complete  CERTIFIED  279 s
+orders 3270-3309  smallest room 0.034808 (order 3277)  cells  4440  cover complete  CERTIFIED  284 s
+orders 3310-3349  smallest room 0.034825 (order 3341)  cells  4440  cover complete  CERTIFIED  283 s
+orders 3350-3389  smallest room 0.034806 (order 3373)  cells  4440  cover complete  CERTIFIED  288 s
+orders 3390-3429  smallest room 0.034843 (order 3405)  cells  4440  cover complete  CERTIFIED  306 s
+orders 3430-3469  smallest room 0.034826 (order 3437)  cells  4440  cover complete  CERTIFIED  310 s
+orders 3470-3509  smallest room 0.034845 (order 3497)  cells  4440  cover complete  CERTIFIED  308 s
+orders 3510-3549  smallest room 0.034826 (order 3529)  cells  4440  cover complete  CERTIFIED  307 s
+orders 3550-3589  smallest room 0.034847 (order 3589)  cells  4440  cover complete  CERTIFIED  322 s
+orders 3590-3629  smallest room 0.034842 (order 3593)  cells  4440  cover complete  CERTIFIED  327 s
+orders 3630-3669  smallest room 0.034860 (order 3657)  cells  4440  cover complete  CERTIFIED  326 s
+orders 3670-3709  smallest room 0.034841 (order 3689)  cells  4440  cover complete  CERTIFIED  330 s
+orders 3710-3749  smallest room 0.034864 (order 3749)  cells  4440  cover complete  CERTIFIED  348 s
+orders 3750-3789  smallest room 0.034862 (order 3752)  cells  4440  cover complete  CERTIFIED  351 s
+orders 3790-3829  smallest room 0.034878 (order 3813)  cells  4440  cover complete  CERTIFIED  350 s
+orders 3830-3869  smallest room 0.034862 (order 3845)  cells  4440  cover complete  CERTIFIED  348 s
+orders 3870-3909  smallest room 0.034876 (order 3909)  cells  4440  cover complete  CERTIFIED  366 s
+orders 3910-3949  smallest room 0.034885 (order 3910)  cells  4440  cover complete  CERTIFIED  373 s
+orders 3950-3989  smallest room 0.034890 (order 3973)  cells  4440  cover complete  CERTIFIED  374 s
+orders 3990-4029  smallest room 0.034872 (order 4005)  cells  4440  cover complete  CERTIFIED  379 s
+orders 4030-4069  smallest room 0.034890 (order 4065)  cells  4440  cover complete  CERTIFIED  396 s
+orders 4070-4109  smallest room 0.034923 (order 4097)  cells  4440  cover complete  CERTIFIED  398 s
+orders 4110-4149  smallest room 0.034907 (order 4128)  cells  4440  cover complete  CERTIFIED  397 s
+orders 4150-4189  smallest room 0.034892 (order 4160)  cells  4440  cover complete  CERTIFIED  396 s
+orders 4190-4229  smallest room 0.034909 (order 4224)  cells  4440  cover complete  CERTIFIED  408 s
+orders 4230-4269  smallest room 0.034935 (order 4256)  cells  4440  cover complete  CERTIFIED  412 s
+orders 4270-4299  smallest room 0.034917 (order 4288)  cells  3330  cover complete  CERTIFIED  406 s
+4200 orders, 488478 cells, smallest room 0.000692 (order 105), all certified: True

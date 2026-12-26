@@ -13,19 +13,20 @@
 | Repeat the part far from J | [Far from J](#far-from-j) |
 | Repeat the part near J | [Near J](#near-j) |
 | Repeat the large orders | [Large orders](#large-orders), 27 minutes |
+| Repeat the orders 100 to 4,299 | [Orders 100 to 4,299](#orders-100-to-4299), about 14 and 7 minutes for the two programs with 8 parts side by side |
 | Repeat the case of four different rows | [Four different rows](#four-different-rows), 7 minutes |
 | Repeat the classes in between | [The classes](#the-classes-in-between), most of them in seconds |
 | See what comes next | [Still to do](#still-to-do) |
 
 ## What was checked
 
-**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read in parts, by different agents: the start (Lemma 5) with an earlier version, Lemma 6, the second bound of Lemma 9, the bound for a single step and its average (Lemmas 7 to 10), and the average again with the sum over all steps and the choice of the number of first columns (sections 7 to 9). A further agent read the whole of part 6 in the version for 10,400. Three estimates are new since then: the bound 2W and the smaller budget in Lemma 6, and the price of a row (Lemma P). Each of them, with its use in Lemmas 8 and 10, was derived again by two agents. One of them also gave the bounds (6.2) and (6.3) their present form and wrote the programs for section 9. The other one, a Claude agent too, worked independently. It proved the 254 rows of the table by a second method, computed the number R at 300 random places with a third program, and checked the step from the order 4,300 to all larger orders. It found no error. After that, another agent derived every step of part 6 again from the page as it stands here and read the programs for section 9 line by line. It found no error either. All these programs evaluate the same formulas. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
+**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read in parts, by different agents: the start (Lemma 5) with an earlier version, Lemma 6, the second bound of Lemma 9, the bound for a single step and its average (Lemmas 7 to 10), and the average again with the sum over all steps and the choice of the number of first columns (sections 7 to 9). A further agent read the whole of part 6 in the version for 10,400. Three estimates are new since then: the bound 2W and the smaller budget in Lemma 6, and the price of a row (Lemma P). Each of them, with its use in Lemmas 8 and 10, was derived again by two agents. One of them also gave the bounds (6.2) and (6.3) their present form and wrote the programs for section 9. The other one, a Claude agent too, worked independently. It proved the 254 rows of the table by a second method, computed the number R at 300 random places with a third program, and checked the step from the order 4,300 to all larger orders. It found no error. After that, another agent derived every step of part 6 again from the page as it stands here and read the programs for section 9 line by line. It found no error either. All these programs evaluate the same formulas. The proof for the orders 100 to 4,299 (part 10) was read by two agents. The first derived the bound for every set of columns from the notes of its author. The second derived every step from the page as it stands here and compared the page with the first program. It also tested the formulas on small matrices, where the permanents can be computed exactly, and found no violation. The second program was written by another agent from the page, the notes for the first program and the format of the parameter files. It did not open the first program. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
 
 **What the programs check.** They check identities between polynomials, inequalities between numbers, and tables. The reasoning around them is written text.
 
 **What nobody has checked yet.** The proofs are not checked in Lean or another proof assistant, and no mathematician has reviewed them.
 
-**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The numbers R in section 9 of part 6 and the table for the price of a row are computed with whole numbers, and every step is rounded in the safe direction. Floating point only proposes constants there, and the program checks that they are allowed. A second program repeats the comparisons in floating point, with every step rounded in the safe direction. Four places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), the sizes of the groups for [four different rows](#four-different-rows), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
+**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The numbers R in section 9 of part 6 and the table for the price of a row are computed with whole numbers, and every step is rounded in the safe direction. Floating point only proposes constants there, and the program checks that they are allowed. A second program repeats the comparisons in floating point, with every step rounded in the safe direction. The inequalities for the orders 100 to 4,299 are checked in floating point by two separately written programs with the same parameters. The first one rounds every step in the safe direction, the second one carries a bound for the rounding error. Four places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), the sizes of the groups for [four different rows](#four-different-rows), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
 
 ## What you need
 
@@ -183,6 +184,23 @@ python levels_second.py
 
 `python levels.py 0 4` checks only every fourth interval, so four processes with the first number 0, 1, 2 and 3 share the work. The other two programs take the same two numbers. The proof also uses the parts far from J and near J and the constant .6221 from [this page](proofs/enough.md). The sums for the part far from J and for .6221 are computed in floating point with a safety margin.
 
+## Orders 100 to 4,299
+
+[Part 10](part10_orders_100_to_4299.md). The first program takes about 14 minutes with 8 parts side by side, and about 106 minutes on one core. The second one takes about 7 minutes with 8 parts side by side.
+
+```
+cd programs/middle
+python check.py list
+python check.py all 1/8
+python check.py controls
+python second.py all 1/8
+python second.py controls
+```
+
+`check.py list` shows the blocks of orders and that no order is missing. `check.py all 1/8` checks part 1 of 8 of all blocks, and the parts 1/8 to 8/8 can run side by side. The last line must end with `all certified: True`. `check.py 200 210` checks only these orders. `check.py controls` makes runs that must fail, for example without a cell that is needed, and says at the end whether they do.
+
+`second.py` was written from the text of part 10 and shares no code with the first program. Both use the same parameters, the same tables and the formula (10.20). The two tests (10.18) and (10.19) are done by another method. The second program treats every order and every level alone, so it does not use Lemma 10.9. The minimum over $`F`$ is taken exactly. For $`\delta`$ it uses fixed points, and between two points a bound for the second derivative. Every array carries a bound for its rounding error (the rules are in the class `Num` of the program), and the logarithm is computed from its series. So the program only assumes that the four basic operations and the square root are rounded correctly (IEEE 754).
+
 ## Four different rows
 
 [Part 9](part9_few_different_rows.md). 7 minutes, 0.25 GB of memory, measured with 2 threads. The last line must be `ALL CHECKS PASSED`.
@@ -235,10 +253,10 @@ Every program prints a last line in capitals that says that all comparisons hold
 
 ## Automatic checks on GitHub
 
-The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs the programs for the orders 6, 7 and 9, for order 8 only the curvature and the two inequalities in one variable, then the programs for the large orders and for four different rows, for the certificate of the matching bound with both programs, for a part of the checks near J, and thirteen programs for the classes. The other programs take longer and are run by hand.
+The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs the programs for the orders 6, 7 and 9, for order 8 only the curvature and the two inequalities in one variable, then the programs for the large orders and for four different rows, both programs for a part of the orders 100 to 4,299, for the certificate of the matching bound with both programs, for a part of the checks near J, and thirteen programs for the classes. The other programs take longer and are run by hand.
 
 ## Still to do
 
 - A proof in Lean.
 - A review by a mathematician.
-- The orders from 12 up to 4,299 for general matrices.
+- The orders from 12 up to 99 for general matrices.
