@@ -96,7 +96,7 @@ As in [part 2](part2_order_9.md#24-the-lines), with $`H=H(A)`$ and $`d_m=m!/m^m`
 - $`m_1`$: $`(\frac{11099}{2000000},\ \frac{10233}{50000000},\ \frac{1507}{100000000})`$,
 - $`m_2`$: $`(\frac{276963}{50000000},\ \frac{19793}{100000000},\ \frac{929}{50000000})`$.
 
-With $`s=\frac X9\in[-\frac19,1]`$ the condition is $`\mathcal G(s)\ge90(c_0+9c_1s+81c_2s^2)`$ for the series $`\mathcal G`$ of part 2. It is proved by a partial sum up to an odd power and Bernstein coefficients. Each line is used with both minorants.
+With $`s=\frac X9\in[-\frac19,1]`$ the condition is $`𝒢(s)\ge90(c_0+9c_1s+81c_2s^2)`$ for the series $`𝒢`$ of part 2. It is proved by a partial sum up to an odd power and Bernstein coefficients. Each line is used with both minorants.
 
 | range | $`k`$ | $`Z`$ | $`\alpha`$ |
 |---|---|---|---|

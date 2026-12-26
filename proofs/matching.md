@@ -4,10 +4,10 @@
 
 The proof uses theorem T3 of the [introduction](../part0_intro.md#05-a-lower-bound-for-the-permanent-of-a), the square Bethe bound of Schrijver and Gurvits, and Birkhoff's theorem.
 
-**Theorem.** Let $`x=(x_{ij})`$ be nonnegative and substochastic on both sides, with row and column deficits $`r_i,c_j`$ of common total M. On its support take a law $`\nu`$ of maximum entropy among partial matchings with these edge marginals. Write $`\phi(z)=(1-z)\log(1-z)`$ and $`\mathcal H`$ for Shannon entropy. Then
+**Theorem.** Let $`x=(x_{ij})`$ be nonnegative and substochastic on both sides, with row and column deficits $`r_i,c_j`$ of common total M. On its support take a law $`\nu`$ of maximum entropy among partial matchings with these edge marginals. Write $`\phi(z)=(1-z)\log(1-z)`$ and $`ℋ`$ for Shannon entropy. Then
 
 ```math
-\mathcal H(\nu)+\sum x_{ij}\log x_{ij}\ \ge\
+ℋ(\nu)+\sum x_{ij}\log x_{ij}\ \ge\
 \sum\phi(x_{ij})-\sum r_i\log r_i-\sum c_j\log c_j .\qquad\text{(M)}
 ```
 
@@ -53,7 +53,7 @@ since $`\phi(a)\ge-a`$. On fixing the diagonal matchings, every row and column s
 p^{-1}\log E\frac{N!}{[(p-1)M]^N}.
 ```
 
-Compare, let p grow, and substitute $`\mathcal H(\nu)=\log Z-\sum x\log w`$. This proves (M). ∎
+Compare, let p grow, and substitute $`ℋ(\nu)=\log Z-\sum x\log w`$. This proves (M). ∎
 
 ## A lower bound for the matching polynomial
 

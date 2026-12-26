@@ -137,7 +137,7 @@ The logarithms in the checker use powers of two to reduce the argument to $`[1,2
 
 ## 6. Why a large singular value suffices
 
-Let $`K=A^\top A`$, a symmetric stochastic matrix. On $`\mathbf1^\perp`$ its largest eigenvalue is $`s^2`$. For a corresponding eigenvector y subtract a median. Use either the positive part or the negative part, choosing a nonzero vector g supported on at most $`n/2`$ coordinates with
+Let $`K=A^\top A`$, a symmetric stochastic matrix. On $`𝟏^\perp`$ its largest eigenvalue is $`s^2`$. For a corresponding eigenvector y subtract a median. Use either the positive part or the negative part, choosing a nonzero vector g supported on at most $`n/2`$ coordinates with
 $`g^\top(I-K)g\le(1-s^2)\|g\|^2`$.
 Indeed the two parts have total energy at most the original energy by nonnegativity of K, while their squared norms sum to at least the original squared norm.
 

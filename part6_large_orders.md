@@ -38,16 +38,16 @@ Conventions: $`0\log0=0`$, $`h(1)=1`$. All column sums are 1, so the linear term
 H(A)=\sum_jH_j,\qquad H_j=\sum_i\beta_n(a_{ij})\ge0 .\qquad\text{(2.1)}
 ```
 
-For a column $`j`$ let $`b_j=a_j-\frac1n\mathbf 1`$ and $`v_j=\|b_j\|^2=\|a_j\|^2-\frac1n`$, where $`\mathbf 1`$ is the vector of ones and $`\|\cdot\|`$ the Euclidean norm. Then $`\sum_jv_j=v`$. Since $`h''(x)=\frac1{1-x}\ge1`$,
+For a column $`j`$ let $`b_j=a_j-\frac1n𝟏`$ and $`v_j=\|b_j\|^2=\|a_j\|^2-\frac1n`$, where $`𝟏`$ is the vector of ones and $`\|\cdot\|`$ the Euclidean norm. Then $`\sum_jv_j=v`$. Since $`h''(x)=\frac1{1-x}\ge1`$,
 
 ```math
 v_j\le2H_j,\qquad v\le2H(A).\qquad\text{(2.2)}
 ```
 
-**The score.** For a random permutation $`\sigma`$ with $`\Pr(\sigma(i)=j)=a_{ij}`$ for all $`i,j`$ we say that its law has marginals $`A`$. Let $`\mathcal H`$ denote Shannon entropy and
+**The score.** For a random permutation $`\sigma`$ with $`\Pr(\sigma(i)=j)=a_{ij}`$ for all $`i,j`$ we say that its law has marginals $`A`$. Let $`ℋ`$ denote Shannon entropy and
 
 ```math
-G(A)=\max_{\text{laws with marginals }A}\mathcal H(\sigma)+\sum a_{ij}\log a_{ij}-\log d_n .
+G(A)=\max_{\text{laws with marginals }A}ℋ(\sigma)+\sum a_{ij}\log a_{ij}-\log d_n .
 ```
 
 We write $`P(A)=\mathrm{per}\,A/d_n`$. For a vector $`x`$ let $`D_x`$ be the diagonal matrix with the entries of $`x`$. For a symmetric matrix $`M`$ write $`M[x]=x^\top Mx`$, and $`M\preceq M'`$ if $`M'-M`$ is positive semidefinite. For a real number $`x`$ let $`x_+=\max(x,0)`$.
@@ -90,7 +90,7 @@ G(A^F)\ge bH-\frac{k^2}{4nN}.\qquad\text{(4.1)}
 *Proof.* For $`k=0`$ we have $`A^F=J`$, and both sides are 0. Let $`k\ge1`$. Let $`r_i`$ be the mass of row $`i`$ outside $`S`$, and let $`\nu`$ be the law of largest entropy among the injections of $`S`$ into the rows with the marginals $`a_{ij}`$, $`j\in S`$. By step 1 on the page of the [entropy score](proofs/score.md)
 
 ```math
-G(A^F)=\mathcal H(\nu)+\sum_i\sum_{j\in S}a_{ij}\log a_{ij}+\sum_ir_i\log r_i+\log d_N-\log d_n .
+G(A^F)=ℋ(\nu)+\sum_i\sum_{j\in S}a_{ij}\log a_{ij}+\sum_ir_i\log r_i+\log d_N-\log d_n .
 ```
 
 Add $`N`$ columns of zeros, so that the row deficits $`r_i`$ and the column deficits, 0 in $`S`$ and 1 in the added columns, have the same sum $`N`$. The [theorem on random partial matchings](proofs/matching.md) then bounds the first two terms from below by $`\sum_{i}\sum_{j\in S}(1-a_{ij})\log(1-a_{ij})-\sum_ir_i\log r_i`$. So $`G(A^F)`$ is at least $`\log d_N-\log d_n+\sum_i\sum_{j\in S}(1-a_{ij})\log(1-a_{ij})`$. By the computation in the proof of Proposition 2 on the page [a few rows or columns](proofs/few_lines.md) this number is at least $`\sum_{j\in S}H_j-\frac{k^2}{4nN}`$. $`\square`$
@@ -132,16 +132,16 @@ h_j=s^j-z,\qquad w_j=C_j[t^j],\qquad M_j=D_{a_j}-a_ja_j^\top,\qquad W=\sum_{j\in
 The following facts are proved in sections 1 to 3 of the page [a common lower bound for the backward steps](proofs/common_curvature.md), in the parts that need no condition on the entries.
 
 1. $`a_{ij}=s^j_it^j_i`$, $`h_j=C_jt^j\ge0`$ and $`\sum_ih_{ij}=1`$.
-2. $`C`$ and $`C_j`$ are positive semidefinite with nonnegative entries, and $`C_j\preceq D_{s^j}`$. Their row sums are $`C\mathbf 1=z`$ and $`C_j\mathbf 1=s^j`$. The diagonal entries of $`C`$ are $`z_i^2`$, those of $`C_j`$ are $`(s^j_i)^2`$.
-3. For every $`j\in T`$ there is a symmetric trilinear form $`\mathcal B_j(x,y,y')`$ with $`\mathcal B_j(\mathbf 1,y,y')=y^\top C_jy'`$, with $`\mathcal B_j(x,y,y)\ge0`$ for every vector $`x`$ with nonnegative entries, and with
+2. $`C`$ and $`C_j`$ are positive semidefinite with nonnegative entries, and $`C_j\preceq D_{s^j}`$. Their row sums are $`C𝟏=z`$ and $`C_j𝟏=s^j`$. The diagonal entries of $`C`$ are $`z_i^2`$, those of $`C_j`$ are $`(s^j_i)^2`$.
+3. For every $`j\in T`$ there is a symmetric trilinear form $`ℬ_j(x,y,y')`$ with $`ℬ_j(𝟏,y,y')=y^\top C_jy'`$, with $`ℬ_j(x,y,y)\ge0`$ for every vector $`x`$ with nonnegative entries, and with
 
 ```math
-C_j[y]=C[y]+2\mathcal B_j(t^j,y,y)-(h_j^\top y)^2 .\qquad\text{(5.1)}
+C_j[y]=C[y]+2ℬ_j(t^j,y,y)-(h_j^\top y)^2 .\qquad\text{(5.1)}
 ```
 
 4. $`\displaystyle D_z=C+\sum_{j\in T}M_jD_{s^j}^{-1}C_j .`$
 
-In fact $`\mathcal B_j(x,y,y')`$ is half the third derivative of the logarithm of the generating polynomial of the unused rows, in the law without the column $`j`$, at $`\mathbf 1`$, in the directions $`x,y,y'`$. We write $`\mathbf e_i`$ for the $`i`$-th unit vector.
+In fact $`ℬ_j(x,y,y')`$ is half the third derivative of the logarithm of the generating polynomial of the unused rows, in the law without the column $`j`$, at $`𝟏`$, in the directions $`x,y,y'`$. We write $`𝐞_i`$ for the $`i`$-th unit vector.
 
 Since the diagonal entries of $`C`$ are $`z_i^2`$, the number $`C[x]-\sum_iz_i^2x_i^2`$ is the part of $`C[x]`$ outside the diagonal. The next lemma says that it is nonnegative up to a correction on the diagonal with a small sum. Put
 
@@ -149,43 +149,43 @@ Since the diagonal entries of $`C`$ are $`z_i^2`$, the number $`C[x]-\sum_iz_i^2
 d_{ij}=t^j_i\,h_{ij}\ge0 ,\qquad\text{so}\quad\sum_id_{ij}=w_j .
 ```
 
-Letters in Fraktur, like $`\mathfrak c`$ and $`\mathfrak w`$, stand for constants that may be chosen freely within the stated limits. Every choice gives a valid bound.
+Letters in Fraktur, like $`𝔠`$ and $`𝔴`$, stand for constants that may be chosen freely within the stated limits. Every choice gives a valid bound.
 
-**Lemma 6.** Let $`T_0\subset T`$, and let $`\mathfrak c\ge0`$ and $`0\lt\mathfrak w\lt1`$ be numbers with $`\mathfrak c\mathfrak w\lt1`$ and $`w_j\le\mathfrak w^2`$ for all $`j\in T_0`$. Put
+**Lemma 6.** Let $`T_0\subset T`$, and let $`𝔠\ge0`$ and $`0\lt 𝔴\lt1`$ be numbers with $`𝔠𝔴\lt1`$ and $`w_j\le 𝔴^2`$ for all $`j\in T_0`$. Put
 
 ```math
-\Psi(x)=\frac1{1+\mathfrak c}+2x+(\mathfrak c-2)x^2+\frac{\mathfrak w\,\big(1+(\mathfrak c-1)x\big)^2}{1-\mathfrak c\mathfrak w},\qquad Z=2\sum_{j\in T\setminus T_0}w_j+\sum_{j\in T_0}\sum_id_{ij}\,\Psi(z_i) .
+\Psi(x)=\frac1{1+𝔠}+2x+(𝔠-2)x^2+\frac{𝔴\,\big(1+(𝔠-1)x\big)^2}{1-𝔠𝔴},\qquad Z=2\sum_{j\in T\setminus T_0}w_j+\sum_{j\in T_0}\sum_id_{ij}\,\Psi(z_i) .
 ```
 
-Then there are numbers $`\rho_1,\dots,\rho_n\ge0`$, which depend only on $`A,T,T_0,\mathfrak c,\mathfrak w`$, with $`\sum_i\rho_i\le Z`$ and
+Then there are numbers $`\rho_1,\dots,\rho_n\ge0`$, which depend only on $`A,T,T_0,𝔠,𝔴`$, with $`\sum_i\rho_i\le Z`$ and
 
 ```math
-C[x]\ \ge\ \sum_iz_i^2x_i^2-\sum_i\rho_ix_i^2\qquad\text{for all }x\in\mathbb R^n .\qquad\text{(5.2)}
+C[x]\ \ge\ \sum_iz_i^2x_i^2-\sum_i\rho_ix_i^2\qquad\text{for all }x\in ℝ^n .\qquad\text{(5.2)}
 ```
 
 If $`T_0`$ is empty, then $`Z=2W`$. We call $`Z`$ the *budget*.
 
-*Proof.* *Step 1: an exact formula for one vector $`x`$.* Let $`\mathbf A`$ be the matrix with the columns $`a_j`$, $`j\in T`$. Put $`y=D_z^{-1}Cx`$, $`\zeta=D_zx`$ and $`\eta_j=h_j^\top x`$. Let $`d_j`$ be the vector with the entries $`d_{ij}`$, and $`F_j(x)`$ the vector with the entries $`t^j_i\,\mathcal B_j(t^j,x,\mathbf e_i)`$.
+*Proof.* *Step 1: an exact formula for one vector $`x`$.* Let $`𝐀`$ be the matrix with the columns $`a_j`$, $`j\in T`$. Put $`y=D_z^{-1}Cx`$, $`\zeta=D_zx`$ and $`\eta_j=h_j^\top x`$. Let $`d_j`$ be the vector with the entries $`d_{ij}`$, and $`F_j(x)`$ the vector with the entries $`t^j_i\,ℬ_j(t^j,x,𝐞_i)`$.
 
-For every vector $`g`$ we have $`M_jD_{s^j}^{-1}g=D_{t^j}g-(g^\top t^j)\,a_j`$. For $`g=C_jx`$ the last bracket is $`\eta_j`$, since $`C_jt^j=h_j`$. By (5.1) $`C_jx=D_zy+2\mathcal B_j(t^j,x,\cdot)-\eta_jh_j`$. Finally $`D_{t^j}D_z=D_{t^j}(D_{s^j}-D_{h_j})=D_{a_j}-D_{d_j}`$. Together
-
-```math
-D_{t^j}C_jx=D_{a_j}y+E_j,\qquad E_j=2F_j(x)-D_{d_j}(y+\eta_j\mathbf 1).\qquad\text{(5.3)}
-```
-
-Put $`E=\sum_{j\in T}E_j`$. Fact 4 applied to $`x`$ says $`\zeta=D_zy+\sum_j(D_{a_j}y+E_j-\eta_ja_j)`$. Since $`z+\sum_{j\in T}a_j=\mathbf 1`$, this is $`\zeta=y+E-\mathbf A\eta`$. The sum of all entries in (5.3) gives $`\eta_j=a_j^\top y+\mathbf 1^\top E_j`$. Put $`\mu=\mathbf A\eta-\zeta`$. As $`C[x]=\zeta^\top y=\|\zeta\|^2+\zeta^\top(\mathbf A\eta-E)`$ and $`a_j^\top\zeta=\eta_j-\mathbf 1^\top E_j+a_j^\top(E-\mathbf A\eta)`$, we get
+For every vector $`g`$ we have $`M_jD_{s^j}^{-1}g=D_{t^j}g-(g^\top t^j)\,a_j`$. For $`g=C_jx`$ the last bracket is $`\eta_j`$, since $`C_jt^j=h_j`$. By (5.1) $`C_jx=D_zy+2ℬ_j(t^j,x,\cdot)-\eta_jh_j`$. Finally $`D_{t^j}D_z=D_{t^j}(D_{s^j}-D_{h_j})=D_{a_j}-D_{d_j}`$. Together
 
 ```math
-C[x]-\|\zeta\|^2=\|\eta\|^2-\|\mathbf A\eta\|^2+\sum_{j\in T}E_j^\top(\mu-\eta_j\mathbf 1) .\qquad\text{(5.4)}
+D_{t^j}C_jx=D_{a_j}y+E_j,\qquad E_j=2F_j(x)-D_{d_j}(y+\eta_j𝟏).\qquad\text{(5.3)}
 ```
 
-*Step 2: several vectors at once.* Let $`x^1,\dots,x^m\in\mathbb R^n`$ be vectors with $`\sum_c(x^c_i)^2\le1`$ for every $`i`$. We claim
+Put $`E=\sum_{j\in T}E_j`$. Fact 4 applied to $`x`$ says $`\zeta=D_zy+\sum_j(D_{a_j}y+E_j-\eta_ja_j)`$. Since $`z+\sum_{j\in T}a_j=𝟏`$, this is $`\zeta=y+E-𝐀\eta`$. The sum of all entries in (5.3) gives $`\eta_j=a_j^\top y+𝟏^\top E_j`$. Put $`\mu=𝐀\eta-\zeta`$. As $`C[x]=\zeta^\top y=\|\zeta\|^2+\zeta^\top(𝐀\eta-E)`$ and $`a_j^\top\zeta=\eta_j-𝟏^\top E_j+a_j^\top(E-𝐀\eta)`$, we get
+
+```math
+C[x]-\|\zeta\|^2=\|\eta\|^2-\|𝐀\eta\|^2+\sum_{j\in T}E_j^\top(\mu-\eta_j𝟏) .\qquad\text{(5.4)}
+```
+
+*Step 2: several vectors at once.* Let $`x^1,\dots,x^m\in ℝ^n`$ be vectors with $`\sum_c(x^c_i)^2\le1`$ for every $`i`$. We claim
 
 ```math
 \sum_{c=1}^m\Big(C[x^c]-\sum_iz_i^2(x^c_i)^2\Big)\ \ge\ -Z .\qquad\text{(5.5)}
 ```
 
-Write $`y^c,\eta^c,\mu^c`$ for the vectors of step 1 that belong to $`x^c`$, and collect the $`i`$-th entries in vectors of $`\mathbb R^m`$: $`\vec x_i=(x^c_i)_c`$, $`\vec y_i=(y^c_i)_c`$, $`\vec\mu_i=(\mu^c_i)_c`$, and $`\vec\eta_j=(\eta^c_j)_c`$. By assumption $`|\vec x_i|\le1`$. The vector $`\vec\eta_j=\sum_ih_{ij}\vec x_i`$ is a weighted mean of the $`\vec x_i`$, so $`|\vec\eta_j|\le1`$. Put
+Write $`y^c,\eta^c,\mu^c`$ for the vectors of step 1 that belong to $`x^c`$, and collect the $`i`$-th entries in vectors of $`ℝ^m`$: $`\vec x_i=(x^c_i)_c`$, $`\vec y_i=(y^c_i)_c`$, $`\vec\mu_i=(\mu^c_i)_c`$, and $`\vec\eta_j=(\eta^c_j)_c`$. By assumption $`|\vec x_i|\le1`$. The vector $`\vec\eta_j=\sum_ih_{ij}\vec x_i`$ is a weighted mean of the $`\vec x_i`$, so $`|\vec\eta_j|\le1`$. Put
 
 ```math
 \varphi_i=1-z_i=\sum_{j\in T}a_{ij},\qquad\vec\alpha_i=\sum_{j\in T}a_{ij}\vec\eta_j,\qquad\vec r_{ij}=\vec\mu_i-\vec\eta_j,\qquad\Delta_j=\sum_id_{ij}|\vec r_{ij}|^2 .
@@ -193,19 +193,19 @@ Write $`y^c,\eta^c,\mu^c`$ for the vectors of step 1 that belong to $`x^c`$, and
 
 Then $`0\lt\varphi_i\lt1`$ and $`\vec\mu_i=\vec\alpha_i-z_i\vec x_i`$.
 
-*The terms of the sum in (5.4).* Fix $`j\in T`$. By (5.3) and $`\vec y_i+\vec\eta_j=\vec y_i+\vec\mu_i-\vec r_{ij}`$ the sum over $`c`$ of the $`j`$-th terms $`E_j^\top(\mu-\eta_j\mathbf 1)`$ is
+*The terms of the sum in (5.4).* Fix $`j\in T`$. By (5.3) and $`\vec y_i+\vec\eta_j=\vec y_i+\vec\mu_i-\vec r_{ij}`$ the sum over $`c`$ of the $`j`$-th terms $`E_j^\top(\mu-\eta_j𝟏)`$ is
 
 ```math
-2\sum_{i,c}x^c_i\,\mathcal B_j(\mathbf e_i,\,t^j,\,D_{t^j}r^c)\;-\;\sum_id_{ij}\,\vec r_{ij}\cdot(\vec y_i+\vec\mu_i)\;+\;\Delta_j ,\qquad\text{(5.6)}
+2\sum_{i,c}x^c_i\,ℬ_j(𝐞_i,\,t^j,\,D_{t^j}r^c)\;-\;\sum_id_{ij}\,\vec r_{ij}\cdot(\vec y_i+\vec\mu_i)\;+\;\Delta_j ,\qquad\text{(5.6)}
 ```
 
-where $`r^c`$ is the vector with the entries $`\mu^c_i-\eta^c_j`$. For the first term we use that $`\mathcal B_j(\mathbf e_i,\cdot,\cdot)`$ is a positive semidefinite form. By Cauchy's inequality for the sum of these forms over $`i`$ and $`c`$ its absolute value is at most twice the square root of
+where $`r^c`$ is the vector with the entries $`\mu^c_i-\eta^c_j`$. For the first term we use that $`ℬ_j(𝐞_i,\cdot,\cdot)`$ is a positive semidefinite form. By Cauchy's inequality for the sum of these forms over $`i`$ and $`c`$ its absolute value is at most twice the square root of
 
 ```math
-\Big(\sum_i|\vec x_i|^2\,\mathcal B_j(\mathbf e_i,t^j,t^j)\Big)\Big(\sum_c\sum_i\mathcal B_j(\mathbf e_i,D_{t^j}r^c,D_{t^j}r^c)\Big) .
+\Big(\sum_i|\vec x_i|^2\,ℬ_j(𝐞_i,t^j,t^j)\Big)\Big(\sum_c\sum_iℬ_j(𝐞_i,D_{t^j}r^c,D_{t^j}r^c)\Big) .
 ```
 
-The first bracket is at most $`\mathcal B_j(\mathbf 1,t^j,t^j)=C_j[t^j]=w_j`$. The second one is $`\sum_cC_j[D_{t^j}r^c]`$. Since $`C_j`$ has nonnegative entries and $`2\,\vec r_{ij}\cdot\vec r_{i'j}\le|\vec r_{ij}|^2+|\vec r_{i'j}|^2`$, it is at most $`\sum_i|\vec r_{ij}|^2\,t^j_i\,(C_jt^j)_i=\Delta_j`$. So the first term of (5.6) is at least $`-2\sqrt{w_j\Delta_j}`$, and (5.6) is at least
+The first bracket is at most $`ℬ_j(𝟏,t^j,t^j)=C_j[t^j]=w_j`$. The second one is $`\sum_cC_j[D_{t^j}r^c]`$. Since $`C_j`$ has nonnegative entries and $`2\,\vec r_{ij}\cdot\vec r_{i'j}\le|\vec r_{ij}|^2+|\vec r_{i'j}|^2`$, it is at most $`\sum_i|\vec r_{ij}|^2\,t^j_i\,(C_jt^j)_i=\Delta_j`$. So the first term of (5.6) is at least $`-2\sqrt{w_j\Delta_j}`$, and (5.6) is at least
 
 ```math
 -2\sqrt{w_j\Delta_j}+\Delta_j-\sum_id_{ij}\,\vec r_{ij}\cdot(\vec y_i+\vec\mu_i) .\qquad\text{(5.7)}
@@ -257,19 +257,19 @@ So the square bracket in (5.10) is at most $`d_{ij}\,\psi(\varphi_i,R_{ij})`$ wi
 
 Since $`\sum_id_{ij}=w_j`$, this gives $`K_j\le2w_j`$.
 
-*The columns in $`T_0`$.* By fact 2 the matrix $`C_j`$ is positive semidefinite with the diagonal entries $`(s^j_i)^2`$. So Cauchy's inequality for the form $`y^\top C_jy'`$ gives $`h_{ij}=\mathbf e_i^\top C_jt^j\le s^j_i\sqrt{w_j}`$, and $`d_{ij}\le a_{ij}\sqrt{w_j}\le\mathfrak w\,a_{ij}`$ for $`j\in T_0`$. Moreover $`2\sqrt{w_j\Delta_j}\le\frac{w_j}{1+\mathfrak c}+(1+\mathfrak c)\Delta_j`$. Hence
+*The columns in $`T_0`$.* By fact 2 the matrix $`C_j`$ is positive semidefinite with the diagonal entries $`(s^j_i)^2`$. So Cauchy's inequality for the form $`y^\top C_jy'`$ gives $`h_{ij}=𝐞_i^\top C_jt^j\le s^j_i\sqrt{w_j}`$, and $`d_{ij}\le a_{ij}\sqrt{w_j}\le 𝔴\,a_{ij}`$ for $`j\in T_0`$. Moreover $`2\sqrt{w_j\Delta_j}\le\frac{w_j}{1+𝔠}+(1+𝔠)\Delta_j`$. Hence
 
 ```math
-K_j\ \le\ \sum_id_{ij}\Big[\frac1{1+\mathfrak c}+\mathfrak c\,R_{ij}^2+2(1-z_i)R_{ij}-\frac1{\mathfrak w}(R_{ij}-z_i)_+^2\Big] .
+K_j\ \le\ \sum_id_{ij}\Big[\frac1{1+𝔠}+𝔠\,R_{ij}^2+2(1-z_i)R_{ij}-\frac1{𝔴}(R_{ij}-z_i)_+^2\Big] .
 ```
 
 It remains to show that this square bracket is at most $`\Psi(z_i)`$. For $`R_{ij}\le z_i`$ it does not fall when $`R_{ij}`$ rises. So let $`R_{ij}=z_i+s`$ with $`s\ge0`$. Then it is
 
 ```math
-\frac1{1+\mathfrak c}+2z_i+(\mathfrak c-2)z_i^2+2\big(1+(\mathfrak c-1)z_i\big)s-\Big(\frac1{\mathfrak w}-\mathfrak c\Big)s^2 ,
+\frac1{1+𝔠}+2z_i+(𝔠-2)z_i^2+2\big(1+(𝔠-1)z_i\big)s-\Big(\frac1{𝔴}-𝔠\Big)s^2 ,
 ```
 
-and since $`\frac1{\mathfrak w}-\mathfrak c\gt0`$, the largest value of $`2us-(\frac1{\mathfrak w}-\mathfrak c)s^2`$ for a fixed number $`u`$ is $`u^2\big/(\frac1{\mathfrak w}-\mathfrak c)=\frac{\mathfrak w\,u^2}{1-\mathfrak c\mathfrak w}`$. With $`u=1+(\mathfrak c-1)z_i`$ this is $`\Psi(z_i)`$. The bracket is positive for $`R_{ij}=0`$, so $`\Psi(z_i)\gt0`$ and $`Z\ge0`$. This proves (5.5).
+and since $`\frac1{𝔴}-𝔠\gt0`$, the largest value of $`2us-(\frac1{𝔴}-𝔠)s^2`$ for a fixed number $`u`$ is $`u^2\big/(\frac1{𝔴}-𝔠)=\frac{𝔴\,u^2}{1-𝔠𝔴}`$. With $`u=1+(𝔠-1)z_i`$ this is $`\Psi(z_i)`$. The bracket is positive for $`R_{ij}=0`$, so $`\Psi(z_i)\gt0`$ and $`Z\ge0`$. This proves (5.5).
 
 *Step 3: one correction for all vectors.* Put $`M=D_z^2-C`$. Every positive semidefinite matrix $`Y`$ of order $`n`$ with diagonal entries at most 1 has the form $`\sum_cx^c(x^c)^\top`$ with vectors as in step 2, and $`Z`$ does not depend on these vectors. So (5.5) says
 
@@ -277,14 +277,14 @@ and since $`\frac1{\mathfrak w}-\mathfrak c\gt0`$, the largest value of $`2us-(\
 \mathrm{tr}(MY)\le Z\qquad\text{for all positive semidefinite }Y\text{ with }Y_{ii}\le1 .\qquad\text{(5.11)}
 ```
 
-Suppose that $`D_\rho-M`$ is not positive semidefinite for any $`\rho`$ in the compact convex set $`\mathcal P`$ of all $`\rho\ge0`$ with $`\sum\rho_i\le Z`$. Then the compact convex set of these matrices and the closed convex cone of the positive semidefinite matrices can be strictly separated. So there is a symmetric matrix $`Y`$ with $`\mathrm{tr}(YX)\ge0`$ for every positive semidefinite $`X`$ and $`\mathrm{tr}(Y(D_\rho-M))\lt0`$ for every $`\rho\in\mathcal P`$. The first property says that $`Y`$ is positive semidefinite. The second one with $`\rho=0`$ gives $`\mathrm{tr}(YM)\gt0`$. So $`Y\ne0`$, and we may scale $`Y`$ such that its largest diagonal entry is 1. Take for $`\rho`$ the vector with the entry $`Z`$ at this place and zeros elsewhere. Then $`\mathrm{tr}(YM)\gt Z`$, which contradicts (5.11). $`\square`$
+Suppose that $`D_\rho-M`$ is not positive semidefinite for any $`\rho`$ in the compact convex set $`𝒫`$ of all $`\rho\ge0`$ with $`\sum\rho_i\le Z`$. Then the compact convex set of these matrices and the closed convex cone of the positive semidefinite matrices can be strictly separated. So there is a symmetric matrix $`Y`$ with $`\mathrm{tr}(YX)\ge0`$ for every positive semidefinite $`X`$ and $`\mathrm{tr}(Y(D_\rho-M))\lt0`$ for every $`\rho\in 𝒫`$. The first property says that $`Y`$ is positive semidefinite. The second one with $`\rho=0`$ gives $`\mathrm{tr}(YM)\gt0`$. So $`Y\ne0`$, and we may scale $`Y`$ such that its largest diagonal entry is 1. Take for $`\rho`$ the vector with the entry $`Z`$ at this place and zeros elsewhere. Then $`\mathrm{tr}(YM)\gt Z`$, which contradicts (5.11). $`\square`$
 
 ## 6. One step
 
 Keep the setting of section 5 and let $`j\in T`$. We compare $`A^F`$ with $`A^{F\cup j}`$. Put
 
 ```math
-p=\frac ln,\quad m=l+1,\quad\sigma=\|z-p\mathbf 1\|^2,\quad Q_j=w_j-\frac1m,\quad\delta_j=\Big\|a_j-\frac1lz\Big\|^2,\quad\Lambda(y)=\frac{y-\log(1+y)}{y^2}=\int_0^1\frac x{1+xy}\,dx .
+p=\frac ln,\quad m=l+1,\quad\sigma=\|z-p𝟏\|^2,\quad Q_j=w_j-\frac1m,\quad\delta_j=\Big\|a_j-\frac1lz\Big\|^2,\quad\Lambda(y)=\frac{y-\log(1+y)}{y^2}=\int_0^1\frac x{1+xy}\,dx .
 ```
 
 So $`\delta_j`$ is the squared distance between the column $`a_j`$ and the average column in $`F`$. The function $`\Lambda`$ decreases, $`\Lambda(0)=\frac12`$ and $`\Lambda(1)=1-\log2`$.
@@ -311,25 +311,25 @@ Since $`\Lambda`$ decreases and $`y_i\le\sqrt{Q_j}`$, we have $`g_j\ge \Lambda(\
 \pi=\min_{0\le\theta\le1}\Big[(1-\theta)(1-z)(\chi-z)+\theta^2\,\frac{s^2}{z^2}\Big] .
 ```
 
-(a) For all $`0\lt p\lt1`$ and $`\frac12\le\mathfrak q\lt1`$
+(a) For all $`0\lt p\lt1`$ and $`\frac12\le 𝔮\lt1`$
 
 ```math
-\pi\ \le\ \frac{4\sqrt{\mathfrak q}}{(1+2\mathfrak q)^{3/2}}\cdot\frac{1-p}p\,s+\frac{(p-z)^2}{p^2(1+2\mathfrak q)(1-\mathfrak q)} .\qquad\text{(6.2)}
+\pi\ \le\ \frac{4\sqrt{𝔮}}{(1+2𝔮)^{3/2}}\cdot\frac{1-p}p\,s+\frac{(p-z)^2}{p^2(1+2𝔮)(1-𝔮)} .\qquad\text{(6.2)}
 ```
 
-(b) Let $`0\lt t\lt1`$, and let $`\mathfrak a_0\ge1`$ and $`\mathfrak a_1,\mathfrak a_2,\mathfrak a_3\ge0`$ be numbers with
+(b) Let $`0\lt t\lt1`$, and let $`𝔞_0\ge1`$ and $`𝔞_1,𝔞_2,𝔞_3\ge0`$ be numbers with
 
 ```math
-x-(\mathfrak a_0xu)^{2/3}\ \le\ \mathfrak a_1(x-u)^2+\mathfrak a_2(1-x)^2+\mathfrak a_3(1-x)\Big(1+\frac{t\,u}{1-t}\Big)\qquad\text{for all }0\le x\le1,\ u\ge0 .\qquad\text{(6.3)}
+x-(𝔞_0xu)^{2/3}\ \le\ 𝔞_1(x-u)^2+𝔞_2(1-x)^2+𝔞_3(1-x)\Big(1+\frac{t\,u}{1-t}\Big)\qquad\text{for all }0\le x\le1,\ u\ge0 .\qquad\text{(6.3)}
 ```
 
 Then
 
 ```math
-\pi\ \le\ \gamma\,\mathfrak a_0\,\frac{1-t}t\,s+\frac{\mathfrak a_1}{t^2}(z-t\chi)^2+\mathfrak a_2(1-\chi)^2+\mathfrak a_3(1-\chi) .\qquad\text{(6.4)}
+\pi\ \le\ \gamma\,𝔞_0\,\frac{1-t}t\,s+\frac{𝔞_1}{t^2}(z-t\chi)^2+𝔞_2(1-\chi)^2+𝔞_3(1-\chi) .\qquad\text{(6.4)}
 ```
 
-If (6.3) holds for some $`t`$, it holds for every larger $`t\lt1`$. Its right side does not fall when $`t`$ rises, because $`\mathfrak a_3\ge0`$.
+If (6.3) holds for some $`t`$, it holds for every larger $`t\lt1`$. Its right side does not fall when $`t`$ rises, because $`𝔞_3\ge0`$.
 
 *Proof.* Put $`U=(1-z)(\chi-z)`$. First we show for every $`\lambda\gt0`$
 
@@ -345,10 +345,10 @@ If $`s=0`$, take $`\theta=1`$. Let first $`s\gt0`$ and $`s^2\ge\frac12Uz^2`$. Th
 
 and (6.5) follows. Now let $`s^2\lt\frac12Uz^2`$. The choice $`\theta=1`$ gives $`\pi-\lambda s\le\frac{s^2}{z^2}-\lambda s`$. This is a convex function of $`s`$. It is 0 at $`s=0`$. At the other end $`s^2=\frac12Uz^2`$ it is $`\frac U2-\lambda s=U-\frac{U^2z^2}{4s^2}-\lambda s`$, which was just treated. So it is at most the bracket $`[\,\cdot\,]_+`$ in (6.5).
 
-*Part (b).* Take $`\lambda=\gamma\,\mathfrak a_0\frac{1-t}t`$ and put $`x=\frac{\chi-z}{1-z}`$, $`u=\frac{z(1-t)}{(1-z)t}`$. So $`0\le x\le1`$ and $`U=(1-z)^2x`$. Since $`3(\frac\gamma4)^{2/3}=1`$,
+*Part (b).* Take $`\lambda=\gamma\,𝔞_0\frac{1-t}t`$ and put $`x=\frac{\chi-z}{1-z}`$, $`u=\frac{z(1-t)}{(1-z)t}`$. So $`0\le x\le1`$ and $`U=(1-z)^2x`$. Since $`3(\frac\gamma4)^{2/3}=1`$,
 
 ```math
-U-3\,U^{2/3}\Big(\frac{\lambda z}4\Big)^{2/3}=(1-z)^2\big[x-(\mathfrak a_0xu)^{2/3}\big] .
+U-3\,U^{2/3}\Big(\frac{\lambda z}4\Big)^{2/3}=(1-z)^2\big[x-(𝔞_0xu)^{2/3}\big] .
 ```
 
 We multiply (6.3) by $`(1-z)^2`$ and use
@@ -359,19 +359,19 @@ We multiply (6.3) by $`(1-z)^2`$ and use
 
 The right side becomes the sum of the last three terms in (6.4). It is nonnegative, so (6.4) follows from (6.5).
 
-*Part (a).* Put $`\mathfrak g=\frac{3\,\mathfrak q^{1/3}}{1+2\mathfrak q}`$. For all $`u\ge0`$
+*Part (a).* Put $`𝔤=\frac{3\,𝔮^{1/3}}{1+2𝔮}`$. For all $`u\ge0`$
 
 ```math
-1-\mathfrak g\,u^{2/3}\ \le\ \frac{(1-u)^2}{(1+2\mathfrak q)(1-\mathfrak q)} .
+1-𝔤\,u^{2/3}\ \le\ \frac{(1-u)^2}{(1+2𝔮)(1-𝔮)} .
 ```
 
-Indeed, with $`u=X^3`$ and $`\mathfrak q=Y^3`$ we have
+Indeed, with $`u=X^3`$ and $`𝔮=Y^3`$ we have
 
 ```math
 (1-X^3)^2-(1+2Y^3)(1-Y^3)+3Y(1-Y^3)X^2=(X-Y)^2\big[X^4+2YX^3+3Y^2X^2+(4Y^3-2)X+Y(2Y^3-1)\big],
 ```
 
-and $`2Y^3\ge1`$, so no coefficient in the square bracket is negative. Now take $`\lambda=\gamma\,\mathfrak g^{3/2}\,\frac{1-p}p`$, which is the factor of $`s`$ in (6.2), and $`u=\frac{z(1-p)}{(1-z)p}`$. The bracket $`[\,\cdot\,]_+`$ in (6.5) is $`U^{2/3}\big[U^{1/3}-3(\frac{\lambda z}4)^{2/3}\big]_+`$, so it does not fall when $`U`$ rises. As $`U\le(1-z)^2`$, it is at most $`(1-z)^2\big[1-\mathfrak g\,u^{2/3}\big]_+`$. With $`(1-z)(1-u)=\frac{p-z}p`$ this gives (6.2). $`\square`$
+and $`2Y^3\ge1`$, so no coefficient in the square bracket is negative. Now take $`\lambda=\gamma\,𝔤^{3/2}\,\frac{1-p}p`$, which is the factor of $`s`$ in (6.2), and $`u=\frac{z(1-p)}{(1-z)p}`$. The bracket $`[\,\cdot\,]_+`$ in (6.5) is $`U^{2/3}\big[U^{1/3}-3(\frac{\lambda z}4)^{2/3}\big]_+`$, so it does not fall when $`U`$ rises. As $`U\le(1-z)^2`$, it is at most $`(1-z)^2\big[1-𝔤\,u^{2/3}\big]_+`$. With $`(1-z)(1-u)=\frac{p-z}p`$ this gives (6.2). $`\square`$
 
 Now let $`S\subset T`$ be the set of the $`k`$ first columns, and let $`r=|T\setminus S|=N-l\ge1`$. A bar denotes the mean over the $`r`$ columns $`j\in T\setminus S`$. Let $`0\lt t\lt1`$, and put
 
@@ -381,22 +381,22 @@ W_S=\sum_{j\in S}w_j,\qquad c_0=2(1-\log2),\qquad\chi_i=1-\sum_{j\in S}a_{ij},\q
 
 So $`\chi_i`$ is the mass of row $`i`$ outside the first columns, $`z_i\le\chi_i\le1`$ and $`\sum_i(1-\chi_i)=k`$.
 
-**The constants of the budget.** Let $`\mathfrak c\ge0`$ and $`\frac1{\sqrt m}\lt\mathfrak w\lt1`$ with $`\mathfrak c\mathfrak w\lt1`$, let $`\Psi`$ be the function of Lemma 6, and let $`0\le\mathfrak b_0\le2`$ and $`\mathfrak b_1,\mathfrak b_2\ge0`$ be numbers with
+**The constants of the budget.** Let $`𝔠\ge0`$ and $`\frac1{\sqrt m}\lt 𝔴\lt1`$ with $`𝔠𝔴\lt1`$, let $`\Psi`$ be the function of Lemma 6, and let $`0\le 𝔟_0\le2`$ and $`𝔟_1,𝔟_2\ge0`$ be numbers with
 
 ```math
-\Psi(x)\ \le\ \mathfrak b_0+\mathfrak b_1(x-t)_++\mathfrak b_2(x-t)_+^2\qquad(0\le x\le1) .\qquad\text{(6.6)}
+\Psi(x)\ \le\ 𝔟_0+𝔟_1(x-t)_++𝔟_2(x-t)_+^2\qquad(0\le x\le1) .\qquad\text{(6.6)}
 ```
 
-The function $`\Psi`$ is a polynomial $`f_0+f_1x+f_2x^2`$ with $`f_0=\frac1{1+\mathfrak c}+\frac{\mathfrak w}{1-\mathfrak c\mathfrak w}`$, $`f_1=\frac{2(1-\mathfrak w)}{1-\mathfrak c\mathfrak w}`$ and $`f_2=\frac{\mathfrak c-2+\mathfrak w}{1-\mathfrak c\mathfrak w}`$. The programs use the following numbers, provided that they lie in the allowed ranges:
+The function $`\Psi`$ is a polynomial $`f_0+f_1x+f_2x^2`$ with $`f_0=\frac1{1+𝔠}+\frac{𝔴}{1-𝔠𝔴}`$, $`f_1=\frac{2(1-𝔴)}{1-𝔠𝔴}`$ and $`f_2=\frac{𝔠-2+𝔴}{1-𝔠𝔴}`$. The programs use the following numbers, provided that they lie in the allowed ranges:
 
 ```math
 \begin{aligned}
-f_2\le0:&\quad\mathfrak b_1=\Psi'(\mathfrak v),\ \ \mathfrak b_0=\Psi(\mathfrak v)+\Psi'(\mathfrak v)(t-\mathfrak v),\ \ \mathfrak b_2=0\ \ \text{with some }0\le\mathfrak v\le1 ,\\
-f_2\gt0:&\quad\mathfrak b_0=\max(\Psi(0),\Psi(t)),\ \ \mathfrak b_1=\Psi'(t),\ \ \mathfrak b_2=f_2 .
+f_2\le0:&\quad 𝔟_1=\Psi'(𝔳),\ \ 𝔟_0=\Psi(𝔳)+\Psi'(𝔳)(t-𝔳),\ \ 𝔟_2=0\ \ \text{with some }0\le 𝔳\le1 ,\\
+f_2\gt0:&\quad 𝔟_0=\max(\Psi(0),\Psi(t)),\ \ 𝔟_1=\Psi'(t),\ \ 𝔟_2=f_2 .
 \end{aligned}\qquad\text{(6.7)}
 ```
 
-In the first case $`\Psi`$ lies below its tangent at $`\mathfrak v`$. In the second case $`\Psi`$ is convex, so it is at most $`\mathfrak b_0`$ on $`[0,t]`$, and $`\Psi(x)=\Psi(t)+\mathfrak b_1(x-t)+\mathfrak b_2(x-t)^2`$. So (6.6) holds in both cases.
+In the first case $`\Psi`$ lies below its tangent at $`𝔳`$. In the second case $`\Psi`$ is convex, so it is at most $`𝔟_0`$ on $`[0,t]`$, and $`\Psi(x)=\Psi(t)+𝔟_1(x-t)+𝔟_2(x-t)^2`$. So (6.6) holds in both cases.
 
 **Lemma 8.** Let $`\delta_j\le c^2`$ for all $`j\in T\setminus S`$, let $`0\lt L\le2\Lambda(c)`$, let the constants be as above, and put
 
@@ -405,23 +405,23 @@ W^{\ast}=W_S+r\Big(\frac1m+\frac{L\,\bar\delta}{c_0}\Big),
 ```
 
 ```math
-Z^{\ast}=\min\Big(2W^{\ast},\ \mathfrak b_0W^{\ast}+(2-\mathfrak b_0)\min\Big(W^{\ast},\,W_S+\frac{\mathfrak w^2}{\mathfrak w^2-\frac1m}\cdot\frac{r\,L\,\bar\delta}{c_0}\Big)+\mathfrak b_1\sqrt{\mathfrak w\,W^{\ast}\sigma_0}+\mathfrak b_2\,\mathfrak w\,\sigma_0\Big) .\qquad\text{(6.8)}
+Z^{\ast}=\min\Big(2W^{\ast},\ 𝔟_0W^{\ast}+(2-𝔟_0)\min\Big(W^{\ast},\,W_S+\frac{𝔴^2}{𝔴^2-\frac1m}\cdot\frac{r\,L\,\bar\delta}{c_0}\Big)+𝔟_1\sqrt{𝔴\,W^{\ast}\sigma_0}+𝔟_2\,𝔴\,\sigma_0\Big) .\qquad\text{(6.8)}
 ```
 
-Then there is a number $`\mathcal R\ge0`$ with
+Then there is a number $`ℛ\ge0`$ with
 
 ```math
-\bar g\ \ge\ \frac L2\Big[\ \bar\delta-\overline{\Big(\delta_j+\frac1m\Big)^2}-\frac2l\Big(\bar\delta+\frac1m\Big)-\frac{Z^{\ast}}{l^2}-\frac{\mathcal R}r\ \Big],\qquad\text{(6.9)}
+\bar g\ \ge\ \frac L2\Big[\ \bar\delta-\overline{\Big(\delta_j+\frac1m\Big)^2}-\frac2l\Big(\bar\delta+\frac1m\Big)-\frac{Z^{\ast}}{l^2}-\frac{ℛ}r\ \Big],\qquad\text{(6.9)}
 ```
 
-and for every $`\frac12\le\mathfrak q\lt1`$ and all $`\mathfrak a_0\ge1`$, $`\mathfrak a_1,\mathfrak a_2,\mathfrak a_3\ge0`$ with (6.3)
+and for every $`\frac12\le 𝔮\lt1`$ and all $`𝔞_0\ge1`$, $`𝔞_1,𝔞_2,𝔞_3\ge0`$ with (6.3)
 
 ```math
-\mathcal R\ \le\ \frac{4\sqrt{\mathfrak q}}{(1+2\mathfrak q)^{3/2}}\cdot\frac{1-p}p\sqrt{\frac{2\,Z^{\ast}\,r\bar\delta}l}+\frac2l\cdot\frac{\sigma}{p^2(1+2\mathfrak q)(1-\mathfrak q)} ,\qquad\text{(6.10)}
+ℛ\ \le\ \frac{4\sqrt{𝔮}}{(1+2𝔮)^{3/2}}\cdot\frac{1-p}p\sqrt{\frac{2\,Z^{\ast}\,r\bar\delta}l}+\frac2l\cdot\frac{\sigma}{p^2(1+2𝔮)(1-𝔮)} ,\qquad\text{(6.10)}
 ```
 
 ```math
-\mathcal R\ \le\ \gamma\,\mathfrak a_0\,\frac{1-t}t\sqrt{\frac{2\,Z^{\ast}\,r\bar\delta}l}+\frac2l\Big[\frac{\mathfrak a_1\sigma_0}{t^2}+\mathfrak a_2\sum_i(1-\chi_i)^2+\mathfrak a_3k\Big] .\qquad\text{(6.11)}
+ℛ\ \le\ \gamma\,𝔞_0\,\frac{1-t}t\sqrt{\frac{2\,Z^{\ast}\,r\bar\delta}l}+\frac2l\Big[\frac{𝔞_1\sigma_0}{t^2}+𝔞_2\sum_i(1-\chi_i)^2+𝔞_3k\Big] .\qquad\text{(6.11)}
 ```
 
 *Proof.* *Step 1: smaller weights.* Let $`j\in T\setminus S`$, and write $`t_i,s_i,h_i`$ for the entries of $`t^j,s^j,h_j`$. We claim that for every vector $`x`$ with $`0\le x_i\le t_i`$
@@ -433,10 +433,10 @@ w_j+w_j^2\ \ge\ \|a_j\|^2+C[x]-\sum_iz_i^2x_i^2 .\qquad\text{(6.12)}
 First let $`x_i=t_i`$ for the rows $`i`$ in a set $`\Gamma`$ and $`x_i=0`$ for all others. Put $`f=t^j-x`$ and $`\ell_i=(C_jx)_i/s_i`$. All entries of $`C_j`$ are nonnegative and its diagonal entries are $`s_i^2`$. So $`C_j[f]\ge\sum_{i\notin\Gamma}s_i^2t_i^2=\sum_{i\notin\Gamma}a_{ij}^2`$, and with (5.1)
 
 ```math
-w_j=C_j[x]+2x^\top C_jf+C_j[f]\ \ge\ C[x]+2\mathcal B_j(t^j,x,x)-(h_j^\top x)^2+2x^\top C_jf+\sum_{i\notin\Gamma}a_{ij}^2 .
+w_j=C_j[x]+2x^\top C_jf+C_j[f]\ \ge\ C[x]+2ℬ_j(t^j,x,x)-(h_j^\top x)^2+2x^\top C_jf+\sum_{i\notin\Gamma}a_{ij}^2 .
 ```
 
-By Cauchy's inequality for the form $`\mathcal B_j(\mathbf e_i,\cdot,\cdot)`$ and the vectors $`x`$ and $`\mathbf 1`$ we have $`(C_jx)_i^2=\mathcal B_j(\mathbf e_i,\mathbf 1,x)^2\le s_i\,\mathcal B_j(\mathbf e_i,x,x)`$. Hence $`\mathcal B_j(t^j,x,x)\ge\sum_{i\in\Gamma}t_is_i\ell_i^2=\sum_{i\in\Gamma}a_{ij}\ell_i^2`$. Moreover $`0\le h_j^\top x\le h_j^\top t^j=w_j`$. So (6.12) follows if
+By Cauchy's inequality for the form $`ℬ_j(𝐞_i,\cdot,\cdot)`$ and the vectors $`x`$ and $`𝟏`$ we have $`(C_jx)_i^2=ℬ_j(𝐞_i,𝟏,x)^2\le s_i\,ℬ_j(𝐞_i,x,x)`$. Hence $`ℬ_j(t^j,x,x)\ge\sum_{i\in\Gamma}t_is_i\ell_i^2=\sum_{i\in\Gamma}a_{ij}\ell_i^2`$. Moreover $`0\le h_j^\top x\le h_j^\top t^j=w_j`$. So (6.12) follows if
 
 ```math
 2\sum_{i\in\Gamma}a_{ij}\ell_i^2+2x^\top C_jf\ \ge\ \sum_{i\in\Gamma}\big(a_{ij}^2-z_i^2t_i^2\big).
@@ -446,7 +446,7 @@ To see this, note $`a_{ij}^2-z_i^2t_i^2=(s_i^2-z_i^2)t_i^2\le2s_ih_it_i^2=2a_{ij
 
 Now let $`x`$ be arbitrary with $`0\le x_i\le t_i`$. The right side of (6.12) is $`\|a_j\|^2+\sum_{i\ne i'}C_{ii'}x_ix_{i'}`$, which is linear in every single $`x_i`$. So it is the mean of its values at the random vectors that have the entries $`t_i`$ with probability $`x_i/t_i`$ and 0 otherwise, independently for all $`i`$. For each of these vectors (6.12) is proved.
 
-*Step 2: the distance $`\delta_j`$ appears.* Let $`T_1`$ be the set of all $`j\in T\setminus S`$ with $`w_j\le\mathfrak w^2`$. Of the two budgets in Lemma 6 with $`T_0=\emptyset`$ and with $`T_0=T_1`$ let $`Z`$ be the smaller one, and take the numbers $`\rho_i`$ that belong to it. Apply Lemma 6 to $`x-\frac1l\mathbf 1`$. Since $`C\mathbf 1=z`$ and $`\sum z_i=l`$, we have $`C[x]=C[x-\frac1l\mathbf 1]+\frac2l\sum z_ix_i-\frac1l`$. So (6.12) gives
+*Step 2: the distance $`\delta_j`$ appears.* Let $`T_1`$ be the set of all $`j\in T\setminus S`$ with $`w_j\le 𝔴^2`$. Of the two budgets in Lemma 6 with $`T_0=\emptyset`$ and with $`T_0=T_1`$ let $`Z`$ be the smaller one, and take the numbers $`\rho_i`$ that belong to it. Apply Lemma 6 to $`x-\frac1l𝟏`$. Since $`C𝟏=z`$ and $`\sum z_i=l`$, we have $`C[x]=C[x-\frac1l𝟏]+\frac2l\sum z_ix_i-\frac1l`$. So (6.12) gives
 
 ```math
 w_j+w_j^2\ \ge\ \|a_j\|^2+\frac2l\sum_iz_i(1-z_i)x_i-\frac1{l^2}\sum_iz_i(1-z_i)-\sum_i\rho_i\Big(x_i-\frac1l\Big)^2 .
@@ -487,10 +487,10 @@ with the same square bracket. This is clear if $`Q_j\ge\delta_j`$, because every
 *Step 4: the price of the rows.* The sum of the square brackets of row $`i`$ over all $`j\in T\setminus S`$ is $`(1-\theta_i)P_i+\theta_i^2R_i`$ with
 
 ```math
-P_i=\frac2l(1-z_i)\sum_{j\in T\setminus S}e_{ij},\qquad R_i=\frac{\rho_i}{z_i^2}\mathcal E_i,\qquad\mathcal E_i=\sum_{j\in T\setminus S}e_{ij}^2 .
+P_i=\frac2l(1-z_i)\sum_{j\in T\setminus S}e_{ij},\qquad R_i=\frac{\rho_i}{z_i^2}ℰ_i,\qquad ℰ_i=\sum_{j\in T\setminus S}e_{ij}^2 .
 ```
 
-Choose $`\theta_i`$ such that this price is smallest, and call the smallest value $`\pi_i`$. Row $`i`$ of $`A`$ has the mass $`\chi_i-z_i`$ in the columns of $`T\setminus S`$. So $`\sum_je_{ij}\le\chi_i-z_i`$, and with $`\hat s_i=\sqrt{\frac l2\,\rho_i\mathcal E_i}`$
+Choose $`\theta_i`$ such that this price is smallest, and call the smallest value $`\pi_i`$. Row $`i`$ of $`A`$ has the mass $`\chi_i-z_i`$ in the columns of $`T\setminus S`$. So $`\sum_je_{ij}\le\chi_i-z_i`$, and with $`\hat s_i=\sqrt{\frac l2\,\rho_iℰ_i}`$
 
 ```math
 P_i\le\frac2l(1-z_i)(\chi_i-z_i),\qquad R_i=\frac2l\cdot\frac{\hat s_i^2}{z_i^2} .
@@ -499,29 +499,29 @@ P_i\le\frac2l(1-z_i)(\chi_i-z_i),\qquad R_i=\frac2l\cdot\frac{\hat s_i^2}{z_i^2}
 Therefore $`\pi_i`$ is at most $`\frac2l`$ times the number $`\pi`$ of Lemma P for $`z=z_i`$, $`\chi=\chi_i`$ and $`s=\hat s_i`$. We take the sum over $`i`$. By Cauchy's inequality
 
 ```math
-\sum_i\hat s_i\ \le\ \sqrt{\frac l2\sum_i\rho_i\sum_i\mathcal E_i}\ \le\ \sqrt{\frac l2\,Z\,r\bar\delta} ,
+\sum_i\hat s_i\ \le\ \sqrt{\frac l2\sum_i\rho_i\sum_iℰ_i}\ \le\ \sqrt{\frac l2\,Z\,r\bar\delta} ,
 ```
 
-because $`\sum_i\rho_i\le Z`$ and $`\sum_i\mathcal E_i\le\sum_{j\in T\setminus S}\delta_j=r\bar\delta`$. So (6.2) and (6.4) give (6.10) and (6.11) for the number $`\sum_i\pi_i`$ in place of $`\mathcal R`$ and $`Z`$ in place of $`Z^{\ast}`$.
+because $`\sum_i\rho_i\le Z`$ and $`\sum_iℰ_i\le\sum_{j\in T\setminus S}\delta_j=r\bar\delta`$. So (6.2) and (6.4) give (6.10) and (6.11) for the number $`\sum_i\pi_i`$ in place of $`ℛ`$ and $`Z`$ in place of $`Z^{\ast}`$.
 
-*Step 5: two cases.* Let first $`\bar Q\ge L\bar\delta/c_0`$. By Lemma 7 $`\bar g\ge\frac{c_0}2\bar Q\ge\frac L2\bar\delta`$, and (6.9) to (6.11) hold with $`\mathcal R=0`$. Now let $`\bar Q\lt L\bar\delta/c_0`$, and put $`\mathcal R=\sum_i\pi_i`$. We show $`Z\le Z^{\ast}`$. Then (6.10) and (6.11) follow from step 4, and the mean of (6.15) over $`j\in T\setminus S`$ is at least the square bracket of (6.9). By Lemma 7 $`\bar g\ge\Lambda(c)\,\overline{\min(Q_j,\delta_j)}\ge\frac L2\,\overline{\min(Q_j,\delta_j)}`$, which gives (6.9).
+*Step 5: two cases.* Let first $`\bar Q\ge L\bar\delta/c_0`$. By Lemma 7 $`\bar g\ge\frac{c_0}2\bar Q\ge\frac L2\bar\delta`$, and (6.9) to (6.11) hold with $`ℛ=0`$. Now let $`\bar Q\lt L\bar\delta/c_0`$, and put $`ℛ=\sum_i\pi_i`$. We show $`Z\le Z^{\ast}`$. Then (6.10) and (6.11) follow from step 4, and the mean of (6.15) over $`j\in T\setminus S`$ is at least the square bracket of (6.9). By Lemma 7 $`\bar g\ge\Lambda(c)\,\overline{\min(Q_j,\delta_j)}\ge\frac L2\,\overline{\min(Q_j,\delta_j)}`$, which gives (6.9).
 
-First, $`W=W_S+r(\bar Q+\frac1m)\le W^{\ast}`$, so the budget $`2W`$ for $`T_0=\emptyset`$ is at most $`2W^{\ast}`$. Now let $`T_0=T_1`$, and let $`T_2`$ be the set of the columns in $`T\setminus S`$ with $`w_j\gt\mathfrak w^2`$. For $`j\in T_2`$ we have $`w_j\gt\mathfrak w^2\gt\frac1m`$ and hence $`\frac{w_j}{Q_j}=\frac{w_j}{w_j-1/m}\le\frac{\mathfrak w^2}{\mathfrak w^2-1/m}`$. All $`Q_j`$ are nonnegative, so
+First, $`W=W_S+r(\bar Q+\frac1m)\le W^{\ast}`$, so the budget $`2W`$ for $`T_0=\emptyset`$ is at most $`2W^{\ast}`$. Now let $`T_0=T_1`$, and let $`T_2`$ be the set of the columns in $`T\setminus S`$ with $`w_j\gt 𝔴^2`$. For $`j\in T_2`$ we have $`w_j\gt 𝔴^2\gt\frac1m`$ and hence $`\frac{w_j}{Q_j}=\frac{w_j}{w_j-1/m}\le\frac{𝔴^2}{𝔴^2-1/m}`$. All $`Q_j`$ are nonnegative, so
 
 ```math
-\sum_{j\in T_2}w_j\ \le\ \frac{\mathfrak w^2}{\mathfrak w^2-\frac1m}\,r\bar Q\ \le\ \frac{\mathfrak w^2}{\mathfrak w^2-\frac1m}\cdot\frac{r\,L\,\bar\delta}{c_0} .
+\sum_{j\in T_2}w_j\ \le\ \frac{𝔴^2}{𝔴^2-\frac1m}\,r\bar Q\ \le\ \frac{𝔴^2}{𝔴^2-\frac1m}\cdot\frac{r\,L\,\bar\delta}{c_0} .
 ```
 
-Put $`D_i=\sum_{j\in T_1}d_{ij}`$. In the proof of Lemma 6 we saw $`d_{ij}\le\mathfrak w\,a_{ij}`$ for $`j\in T_1`$. So $`D_i\le\mathfrak w`$, $`\sum_iD_i=\sum_{j\in T_1}w_j\le W`$ and $`\sum_iD_i^2\le\mathfrak w\,W`$. Moreover $`0\le(z_i-t)_+\le|z_i-t\chi_i|`$, because $`\chi_i\le1`$. By (6.6) and Cauchy's inequality
+Put $`D_i=\sum_{j\in T_1}d_{ij}`$. In the proof of Lemma 6 we saw $`d_{ij}\le 𝔴\,a_{ij}`$ for $`j\in T_1`$. So $`D_i\le 𝔴`$, $`\sum_iD_i=\sum_{j\in T_1}w_j\le W`$ and $`\sum_iD_i^2\le 𝔴\,W`$. Moreover $`0\le(z_i-t)_+\le|z_i-t\chi_i|`$, because $`\chi_i\le1`$. By (6.6) and Cauchy's inequality
 
 ```math
-\sum_iD_i\,\Psi(z_i)\ \le\ \mathfrak b_0\sum_{j\in T_1}w_j+\mathfrak b_1\sqrt{\mathfrak w\,W\sigma_0}+\mathfrak b_2\,\mathfrak w\,\sigma_0 .
+\sum_iD_i\,\Psi(z_i)\ \le\ 𝔟_0\sum_{j\in T_1}w_j+𝔟_1\sqrt{𝔴\,W\sigma_0}+𝔟_2\,𝔴\,\sigma_0 .
 ```
 
 The budget for $`T_0=T_1`$ is $`2W_S+2\sum_{j\in T_2}w_j+\sum_iD_i\Psi(z_i)`$. As $`\sum_{j\in T_1}w_j=W-W_S-\sum_{j\in T_2}w_j`$, it is at most
 
 ```math
-\mathfrak b_0W+(2-\mathfrak b_0)\Big(W_S+\sum_{j\in T_2}w_j\Big)+\mathfrak b_1\sqrt{\mathfrak w\,W\sigma_0}+\mathfrak b_2\,\mathfrak w\,\sigma_0 .
+𝔟_0W+(2-𝔟_0)\Big(W_S+\sum_{j\in T_2}w_j\Big)+𝔟_1\sqrt{𝔴\,W\sigma_0}+𝔟_2\,𝔴\,\sigma_0 .
 ```
 
 The bracket is at most $`W\le W^{\ast}`$, and by the bound for $`T_2`$ also at most the second number in the inner minimum of (6.8). So this budget is at most the second number in the outer minimum of (6.8). $`\square`$
@@ -554,24 +554,24 @@ Let $`A`$ be positive with $`H\gt0`$, and let $`S,k,N,b,q,a,v_{\ast}`$ be as in 
 t=\frac lN,\qquad p=\frac ln=\frac{tN}n,\qquad a_+=a+\min\Big(a,\sqrt{\frac1l-\frac1n}\Big),\qquad y=\frac q{\kappa(a)}-\frac{kb}N ,
 ```
 
-and let $`y\gt0`$. Let $`L`$ be a number with $`0\lt L\le2\Lambda(a_+)`$. It appears in several places below, and it has to be the same number there. Choose constants $`\mathfrak c\ge0`$, $`0\lt\mathfrak w\lt1`$, $`0\le\mathfrak b_0\le2`$ and $`\mathfrak b_1,\mathfrak b_2\ge0`$ with $`\mathfrak c\mathfrak w\lt1`$, with $`\mathfrak w^2\gt\frac1l`$ and with (6.6) for this $`t`$. Choose a number $`\frac12\le\mathfrak q\lt1`$ and numbers $`\mathfrak a_0\ge1`$ and $`\mathfrak a_1,\mathfrak a_2,\mathfrak a_3\ge0`$ with (6.3) for this $`t`$. They may depend on $`l`$, but not on the order of the columns. Put
+and let $`y\gt0`$. Let $`L`$ be a number with $`0\lt L\le2\Lambda(a_+)`$. It appears in several places below, and it has to be the same number there. Choose constants $`𝔠\ge0`$, $`0\lt 𝔴\lt1`$, $`0\le 𝔟_0\le2`$ and $`𝔟_1,𝔟_2\ge0`$ with $`𝔠𝔴\lt1`$, with $`𝔴^2\gt\frac1l`$ and with (6.6) for this $`t`$. Choose a number $`\frac12\le 𝔮\lt1`$ and numbers $`𝔞_0\ge1`$ and $`𝔞_1,𝔞_2,𝔞_3\ge0`$ with (6.3) for this $`t`$. They may depend on $`l`$, but not on the order of the columns. Put
 
 ```math
 \begin{aligned}
-\Omega&=b+\frac k{nV},\qquad\Phi=\frac{n^2}{N^2}\Big(kb+\frac{1-t}t\,y\Big),\qquad\mathcal K=\min\Big(\frac kV,\ \frac\Omega p+\sqrt{k\,\Omega\,\Phi}\Big),\\
-\mathcal X&=\min\Big(\frac kV,\ kb+\frac{k^2}{nV}\Big),\qquad\mathcal W=\mathcal K+(1-t)\Big(\frac1{tV}+\frac{L\,y}{c_0}\Big),\\
-\mathcal Z&=\min\Big(2\mathcal W,\ \mathfrak b_0\mathcal W+(2-\mathfrak b_0)\min\Big(\mathcal W,\,\mathcal K+\frac{\mathfrak w^2}{\mathfrak w^2-\frac1l}\,(1-t)\frac{L\,y}{c_0}\Big)\\
-&\qquad\qquad+\mathfrak b_1\sqrt{\mathfrak w\,\mathcal W\,t(1-t)\,y}+\mathfrak b_2\,\mathfrak w\,t(1-t)\,y\Big),\\
-\zeta&=\sqrt{\frac{2(1-t)\,\mathcal Z\,y}l} ,
+\Omega&=b+\frac k{nV},\qquad\Phi=\frac{n^2}{N^2}\Big(kb+\frac{1-t}t\,y\Big),\qquad 𝒦=\min\Big(\frac kV,\ \frac\Omega p+\sqrt{k\,\Omega\,\Phi}\Big),\\
+𝒳&=\min\Big(\frac kV,\ kb+\frac{k^2}{nV}\Big),\qquad 𝒲=𝒦+(1-t)\Big(\frac1{tV}+\frac{L\,y}{c_0}\Big),\\
+𝒵&=\min\Big(2𝒲,\ 𝔟_0𝒲+(2-𝔟_0)\min\Big(𝒲,\,𝒦+\frac{𝔴^2}{𝔴^2-\frac1l}\,(1-t)\frac{L\,y}{c_0}\Big)\\
+&\qquad\qquad+𝔟_1\sqrt{𝔴\,𝒲\,t(1-t)\,y}+𝔟_2\,𝔴\,t(1-t)\,y\Big),\\
+\zeta&=\sqrt{\frac{2(1-t)\,𝒵\,y}l} ,
 \end{aligned}\qquad\text{(7.1)}
 ```
 
-and let $`\mathcal M`$ be the smaller one of the two numbers
+and let $`ℳ`$ be the smaller one of the two numbers
 
 ```math
 \begin{aligned}
-&\frac{4\sqrt{\mathfrak q}}{(1+2\mathfrak q)^{3/2}}\cdot\frac{1-p}p\,\zeta+\frac2l\cdot\frac{\Phi}{(1+2\mathfrak q)(1-\mathfrak q)} ,\\
-&\gamma\,\mathfrak a_0\,\frac{1-t}t\,\zeta+\frac2l\Big[\mathfrak a_1\,\frac{1-t}t\,y+\mathfrak a_2\,\mathcal X+\mathfrak a_3\,\frac kV\Big] .
+&\frac{4\sqrt{𝔮}}{(1+2𝔮)^{3/2}}\cdot\frac{1-p}p\,\zeta+\frac2l\cdot\frac{\Phi}{(1+2𝔮)(1-𝔮)} ,\\
+&\gamma\,𝔞_0\,\frac{1-t}t\,\zeta+\frac2l\Big[𝔞_1\,\frac{1-t}t\,y+𝔞_2\,𝒳+𝔞_3\,\frac kV\Big] .
 \end{aligned}\qquad\text{(7.2)}
 ```
 
@@ -580,11 +580,11 @@ The first line of (7.2) treats a row by its distance from the mean of all rows. 
 **Lemma 10.** The mean gain of this step satisfies
 
 ```math
-N\,E\,g_j\ \ge\ H\,L\,\max\big(0,\ y-\mathcal D\big),\qquad\text{(7.3)}
+N\,E\,g_j\ \ge\ H\,L\,\max\big(0,\ y-𝒟\big),\qquad\text{(7.3)}
 ```
 
 ```math
-\mathcal D=\frac2l\Big(\frac1{tV}+y\Big)+\Big(a_+^2+\frac2l\Big)y+\frac1{t^2N}\Big(\frac1V+\mathcal Z\Big)+\frac{\mathcal M}{1-t} .\qquad\text{(7.4)}
+𝒟=\frac2l\Big(\frac1{tV}+y\Big)+\Big(a_+^2+\frac2l\Big)y+\frac1{t^2N}\Big(\frac1V+𝒵\Big)+\frac{ℳ}{1-t} .\qquad\text{(7.4)}
 ```
 
 *Proof.* *Step 1: the means over the order.* Put $`X=\big\|\sum_{j'\notin S}b_{j'}\big\|^2`$. All vectors $`b_{j'}`$ together have the sum 0, so $`X=\big\|\sum_{j'\in S}b_{j'}\big\|^2\le k\sum_{j'\in S}v_{j'}\le kbV`$. Let $`\bar b`$ be the mean of the $`b_{j'}`$, $`j'\notin S`$, and $`V_0=\sum_{j'\notin S}\|b_{j'}-\bar b\|^2=v_{\ast}-\frac XN`$. Put
@@ -593,7 +593,7 @@ N\,E\,g_j\ \ge\ H\,L\,\max\big(0,\ y-\mathcal D\big),\qquad\text{(7.3)}
 \xi=\Big(1+\frac1l\Big)\frac N{N-1}\cdot\frac{V_0}V .
 ```
 
-Given $`F`$, the column $`j`$ is uniformly distributed over the $`r=N-l`$ columns of $`T\setminus S`$. The vectors $`b_{j'}-\bar b`$, $`j'\notin S`$, have the sum 0. For two different columns drawn at random the mean of their inner product is $`-\frac{V_0}{N(N-1)}`$. Since $`a_j-\frac1lz=(b_j-\bar b)-\frac1l\sum_{j'\in F}(b_{j'}-\bar b)`$ and $`z-p\mathbf 1=l\,\bar b+\sum_{j'\in F}(b_{j'}-\bar b)`$, we get
+Given $`F`$, the column $`j`$ is uniformly distributed over the $`r=N-l`$ columns of $`T\setminus S`$. The vectors $`b_{j'}-\bar b`$, $`j'\notin S`$, have the sum 0. For two different columns drawn at random the mean of their inner product is $`-\frac{V_0}{N(N-1)}`$. Since $`a_j-\frac1lz=(b_j-\bar b)-\frac1l\sum_{j'\in F}(b_{j'}-\bar b)`$ and $`z-p𝟏=l\,\bar b+\sum_{j'\in F}(b_{j'}-\bar b)`$, we get
 
 ```math
 E\,\bar\delta=E\,\delta_j=\frac{V_0}N\Big[1+\frac2{N-1}+\frac{N-l}{l(N-1)}\Big]=\frac{\xi V}N,
@@ -603,7 +603,7 @@ E\,\bar\delta=E\,\delta_j=\frac{V_0}N\Big[1+\frac2{N-1}+\frac{N-l}{l(N-1)}\Big]=
 E\sigma=t^2X+\frac{l(N-l)V_0}{N(N-1)}=t^2X+(1-t)\frac{l^2}{N(l+1)}\,\xi V\ \le\ t^2V\Big(kb+\frac{1-t}t\,\xi\Big)=p^2\,V\,\Phi(\xi) .
 ```
 
-Here $`\Phi(\xi)`$ is the number $`\Phi`$ of (7.1) with $`\xi`$ in place of $`y`$. In the same way we write $`\mathcal K(\xi)`$, $`\mathcal W(\xi)`$, $`\mathcal Z(\xi)`$, $`\zeta(\xi)`$, $`\mathcal M(\xi)`$ and $`\mathcal D(\xi)`$.
+Here $`\Phi(\xi)`$ is the number $`\Phi`$ of (7.1) with $`\xi`$ in place of $`y`$. In the same way we write $`𝒦(\xi)`$, $`𝒲(\xi)`$, $`𝒵(\xi)`$, $`\zeta(\xi)`$, $`ℳ(\xi)`$ and $`𝒟(\xi)`$.
 
 Row $`i`$ has the mass $`\chi_i`$ in the columns outside $`S`$, and $`F`$ consists of $`l`$ of these $`N`$ columns. So $`E\,z_i=t\chi_i`$, and $`z_i-t\chi_i`$ is the $`i`$-th entry of $`\sum_{j'\in F}(b_{j'}-\bar b)`$. Hence
 
@@ -614,7 +614,7 @@ E\,\sigma_0=\frac{l(N-l)V_0}{N(N-1)}=(1-t)\frac{l^2}{N(l+1)}\,\xi V\ \le\ t(1-t)
 The numbers $`1-\chi_i=\sum_{j\in S}a_{ij}`$ do not depend on the order. They lie in $`[0,1]`$ and have the sum $`k`$, and $`1-\chi_i-\frac kn`$ is the $`i`$-th entry of $`\sum_{j\in S}b_j`$. So
 
 ```math
-\sum_i(1-\chi_i)^2=\frac{k^2}n+X\ \le\ \frac{k^2}n+kbV\qquad\text{and}\qquad\sum_i(1-\chi_i)^2\le k ,\qquad\text{hence}\quad\sum_i(1-\chi_i)^2\le V\mathcal X .
+\sum_i(1-\chi_i)^2=\frac{k^2}n+X\ \le\ \frac{k^2}n+kbV\qquad\text{and}\qquad\sum_i(1-\chi_i)^2\le k ,\qquad\text{hence}\quad\sum_i(1-\chi_i)^2\le V𝒳 .
 ```
 
 By (4.2)
@@ -625,26 +625,26 @@ By (4.2)
 
 Every $`\delta_j`$ is at most $`a_+^2`$. Indeed $`\sqrt{\delta_j}\le\|b_j\|+\|\frac1l\sum_{j'\in F}b_{j'}\|`$ with $`\|b_j\|\le a`$. The last norm is at most $`a`$ as well. Its square is $`\frac{\|z\|^2}{l^2}-\frac1n\le\frac1l-\frac1n`$, because $`z_i\le1`$ and $`\sum z_i=l`$.
 
-*Step 2: the bound with $`\xi`$ in place of $`y`$.* We take the mean of (6.9) over $`F`$, with $`c=a_+`$, and multiply by $`N`$. This mean runs over all sets $`F`$, also over those in the first case of step 5 in the proof of Lemma 8. For them (6.9) to (6.11) hold with $`\mathcal R=0`$. So the means of step 1, for example $`E\,z_i=t\chi_i`$, may be used everywhere. Note $`\frac Nm\le\frac Nl=\frac1t`$ and $`\frac rN=1-t`$.
+*Step 2: the bound with $`\xi`$ in place of $`y`$.* We take the mean of (6.9) over $`F`$, with $`c=a_+`$, and multiply by $`N`$. This mean runs over all sets $`F`$, also over those in the first case of step 5 in the proof of Lemma 8. For them (6.9) to (6.11) hold with $`ℛ=0`$. So the means of step 1, for example $`E\,z_i=t\chi_i`$, may be used everywhere. Note $`\frac Nm\le\frac Nl=\frac1t`$ and $`\frac rN=1-t`$.
 
 * Since $`\delta_j^2\le a_+^2\delta_j`$, the mean of $`(\delta_j+\frac1m)^2`$ times $`N`$ is at most $`(a_+^2+\frac2l)\,\xi V+\frac1{t^2N}`$.
 * The mean of $`\frac2l(\bar\delta+\frac1m)`$ times $`N`$ is at most $`\frac2l(\xi V+\frac1t)`$.
-* In Lemma 9 $`\omega=\sum_{j\in S}v_j+\frac kn\le V\Omega`$ and $`E\sqrt\sigma\le\sqrt{E\sigma}\le p\sqrt{V\Phi(\xi)}`$. So $`E\,W_S\le V\mathcal K(\xi)`$, and $`E\,W^{\ast}\le V\mathcal W(\xi)`$.
-* We have $`rE\,\bar\delta=(1-t)\,\xi V`$ and $`\frac1m\le\frac1l`$. The mean of a minimum is at most the minimum of the means, and $`E\sqrt{W^{\ast}\sigma_0}\le\sqrt{E\,W^{\ast}\cdot E\,\sigma_0}`$ by Cauchy's inequality. All coefficients in (6.8) are nonnegative and do not depend on $`F`$. So $`E\,Z^{\ast}\le V\mathcal Z(\xi)`$, and the mean of $`\frac{Z^{\ast}}{l^2}`$ times $`N`$ is at most $`\frac{V\mathcal Z(\xi)}{t^2N}`$.
-* Take the mean of (6.10) and of (6.11). By Cauchy's inequality $`E\sqrt{\frac2lZ^{\ast}\,r\bar\delta}\le\sqrt{\frac2l\,E\,Z^{\ast}\cdot rE\,\bar\delta}\le V\zeta(\xi)`$. The numbers $`\mathfrak a_1,\mathfrak a_2,\mathfrak a_3`$ are nonnegative, so the upper bounds for $`E\sigma`$, $`E\sigma_0`$ and $`\sum_i(1-\chi_i)^2`$ from step 1 may be inserted. This gives $`E\,\mathcal R\le V\mathcal M(\xi)`$. The mean of $`\frac{\mathcal R}r`$ times $`N`$ is $`\frac{E\,\mathcal R}{1-t}\le\frac{V\mathcal M(\xi)}{1-t}`$.
+* In Lemma 9 $`\omega=\sum_{j\in S}v_j+\frac kn\le V\Omega`$ and $`E\sqrt\sigma\le\sqrt{E\sigma}\le p\sqrt{V\Phi(\xi)}`$. So $`E\,W_S\le V𝒦(\xi)`$, and $`E\,W^{\ast}\le V𝒲(\xi)`$.
+* We have $`rE\,\bar\delta=(1-t)\,\xi V`$ and $`\frac1m\le\frac1l`$. The mean of a minimum is at most the minimum of the means, and $`E\sqrt{W^{\ast}\sigma_0}\le\sqrt{E\,W^{\ast}\cdot E\,\sigma_0}`$ by Cauchy's inequality. All coefficients in (6.8) are nonnegative and do not depend on $`F`$. So $`E\,Z^{\ast}\le V𝒵(\xi)`$, and the mean of $`\frac{Z^{\ast}}{l^2}`$ times $`N`$ is at most $`\frac{V𝒵(\xi)}{t^2N}`$.
+* Take the mean of (6.10) and of (6.11). By Cauchy's inequality $`E\sqrt{\frac2lZ^{\ast}\,r\bar\delta}\le\sqrt{\frac2l\,E\,Z^{\ast}\cdot rE\,\bar\delta}\le V\zeta(\xi)`$. The numbers $`𝔞_1,𝔞_2,𝔞_3`$ are nonnegative, so the upper bounds for $`E\sigma`$, $`E\sigma_0`$ and $`\sum_i(1-\chi_i)^2`$ from step 1 may be inserted. This gives $`E\,ℛ\le Vℳ(\xi)`$. The mean of $`\frac{ℛ}r`$ times $`N`$ is $`\frac{E\,ℛ}{1-t}\le\frac{Vℳ(\xi)}{1-t}`$.
 
-Together $`N\,E\,g_j\ge\frac{LV}2\big(\xi-\mathcal D(\xi)\big)=HL\big(\xi-\mathcal D(\xi)\big)`$.
+Together $`N\,E\,g_j\ge\frac{LV}2\big(\xi-𝒟(\xi)\big)=HL\big(\xi-𝒟(\xi)\big)`$.
 
-*Step 3: from $`\xi`$ to $`y`$.* For $`x\gt0`$ the quotient $`\mathcal D(x)/x`$ does not rise with $`x`$. This is clear for a nonnegative constant and for a nonnegative multiple of $`x`$. In particular $`\Phi(x)/x`$ does not rise, hence neither does $`\sqrt{\Phi(x)}/x`$. So $`\mathcal K(x)/x`$ and $`\mathcal W(x)/x`$ do not rise. The same holds for $`\sqrt{\mathcal W(x)\,x}\,/x=\sqrt{\mathcal W(x)/x}`$. A sum of such functions with nonnegative coefficients and a minimum of such functions have the same property, so $`\mathcal Z(x)/x`$ does not rise. Then $`\zeta(x)/x`$, which is a constant times $`\sqrt{\mathcal Z(x)/x}`$, does not rise, nor do the two numbers (7.2) divided by $`x`$, nor does $`\mathcal M(x)/x`$.
+*Step 3: from $`\xi`$ to $`y`$.* For $`x\gt0`$ the quotient $`𝒟(x)/x`$ does not rise with $`x`$. This is clear for a nonnegative constant and for a nonnegative multiple of $`x`$. In particular $`\Phi(x)/x`$ does not rise, hence neither does $`\sqrt{\Phi(x)}/x`$. So $`𝒦(x)/x`$ and $`𝒲(x)/x`$ do not rise. The same holds for $`\sqrt{𝒲(x)\,x}\,/x=\sqrt{𝒲(x)/x}`$. A sum of such functions with nonnegative coefficients and a minimum of such functions have the same property, so $`𝒵(x)/x`$ does not rise. Then $`\zeta(x)/x`$, which is a constant times $`\sqrt{𝒵(x)/x}`$, does not rise, nor do the two numbers (7.2) divided by $`x`$, nor does $`ℳ(x)/x`$.
 
-Now let $`y-\mathcal D(y)\gt0`$. By (7.5) $`\xi-\mathcal D(\xi)=\xi\big(1-\frac{\mathcal D(\xi)}\xi\big)\ge\xi\big(1-\frac{\mathcal D(y)}y\big)\ge y-\mathcal D(y)`$. With $`g_j\ge0`$ from Lemma 7 this proves (7.3). $`\square`$
+Now let $`y-𝒟(y)\gt0`$. By (7.5) $`\xi-𝒟(\xi)=\xi\big(1-\frac{𝒟(\xi)}\xi\big)\ge\xi\big(1-\frac{𝒟(y)}y\big)\ge y-𝒟(y)`$. With $`g_j\ge0`$ from Lemma 7 this proves (7.3). $`\square`$
 
 ## 8. All steps together
 
-**The sum of the gains.** For $`l=N`$ the matrix $`A^F`$ is the one of Lemma 5. For $`l=1`$ nothing is averaged any more, and $`A^F=A`$. So $`G(A)`$ is the score in Lemma 5 plus the gains for $`l=N-1,\dots,1`$, for every order of the columns. Take the mean over all orders and use Proposition 4. With $`\mathcal G_l=N\,E\,g_j/H\ge0`$
+**The sum of the gains.** For $`l=N`$ the matrix $`A^F`$ is the one of Lemma 5. For $`l=1`$ nothing is averaged any more, and $`A^F=A`$. So $`G(A)`$ is the score in Lemma 5 plus the gains for $`l=N-1,\dots,1`$, for every order of the columns. Take the mean over all orders and use Proposition 4. With $`𝒢_l=N\,E\,g_j/H\ge0`$
 
 ```math
-\frac{\log P(A)}H\ \ge\ \frac{G(A)}H\ \ge\ b-\frac{k^2}{4nNH}+\frac1N\sum_{l=1}^{N-1}\mathcal G_l .\qquad\text{(8.1)}
+\frac{\log P(A)}H\ \ge\ \frac{G(A)}H\ \ge\ b-\frac{k^2}{4nNH}+\frac1N\sum_{l=1}^{N-1}𝒢_l .\qquad\text{(8.1)}
 ```
 
 From now on the columns are sorted such that $`H_1\ge H_2\ge\cdots\ge H_n`$, and the first $`k`$ of them form $`S`$. Put $`\epsilon_j=H_j/H`$ and $`b_k=\epsilon_1+\dots+\epsilon_k`$. This is the share $`b`$ for the number $`k`$. By (2.2) every column outside $`S`$ has $`v_j\le2H\epsilon_{k+1}`$.
@@ -659,7 +659,7 @@ V=2H_-,\qquad a=\sqrt{2H_+e},\qquad y=\frac{1-b_-}{\kappa(a)}-\frac{k\,b_+}N,\qq
 L=\lambda(a_+),\qquad\lambda(x)=\sum_{i=0}^9\frac{2(-x)^i}{i+2}.\qquad\text{(8.2)}
 ```
 
-For $`0\le x\le1`$ the terms of the series $`2\Lambda(x)=\sum_{i\ge0}\frac{2(-x)^i}{i+2}`$ alternate and decrease. It is cut after a negative term, so $`0\lt\lambda(x)\le2\Lambda(x)`$. Divide $`[0,1)`$ into $`\nu`$ equal cells $`[t_0,t_1)`$. Let $`f`$ be the step function that is 0 on the first and on the last cell, and on every other cell has the value $`L\max(0,y-\mathcal D)`$. For every cell the constants of section 7 are chosen, with (6.6) for $`t=t_1`$, with (6.3) for $`t=t_0`$, and with $`\mathfrak w^2\gt\frac1{t_0N}`$. In (7.1), (7.2) and (7.4) $`t=t_0`$ is taken everywhere with two exceptions: the factor $`t`$ of $`t(1-t)y`$, which stands twice in $`\mathcal Z`$, is $`t_1`$, and the last term of (7.4) is $`\mathcal M/(1-t_1)`$. If $`u\ge1`$ or $`y\le0`$, put $`f=0`$ everywhere, and put $`f=0`$ on every cell with $`a_+\ge1`$. Let $`f^\uparrow`$ be the sum of all upward jumps of $`f`$. Then
+For $`0\le x\le1`$ the terms of the series $`2\Lambda(x)=\sum_{i\ge0}\frac{2(-x)^i}{i+2}`$ alternate and decrease. It is cut after a negative term, so $`0\lt\lambda(x)\le2\Lambda(x)`$. Divide $`[0,1)`$ into $`\nu`$ equal cells $`[t_0,t_1)`$. Let $`f`$ be the step function that is 0 on the first and on the last cell, and on every other cell has the value $`L\max(0,y-𝒟)`$. For every cell the constants of section 7 are chosen, with (6.6) for $`t=t_1`$, with (6.3) for $`t=t_0`$, and with $`𝔴^2\gt\frac1{t_0N}`$. In (7.1), (7.2) and (7.4) $`t=t_0`$ is taken everywhere with two exceptions: the factor $`t`$ of $`t(1-t)y`$, which stands twice in $`𝒵`$, is $`t_1`$, and the last term of (7.4) is $`ℳ/(1-t_1)`$. If $`u\ge1`$ or $`y\le0`$, put $`f=0`$ everywhere, and put $`f=0`$ on every cell with $`a_+\ge1`$. Let $`f^\uparrow`$ be the sum of all upward jumps of $`f`$. Then
 
 ```math
 R=b_-+\int_0^1f(t)\,dt-\frac{f^\uparrow}N-\frac{k^2}{4n_0NH_-} .\qquad\text{(8.3)}
@@ -670,22 +670,22 @@ R=b_-+\int_0^1f(t)\,dt-\frac{f^\uparrow}N-\frac{k^2}{4n_0NH_-} .\qquad\text{(8.3
 *Proof.* Let $`1\le l\lt n-k`$ and $`t=\frac l{n-k}`$. We claim
 
 ```math
-\mathcal G_l\ \ge\ f(t)-(b_k-b_-) .\qquad\text{(8.4)}
+𝒢_l\ \ge\ f(t)-(b_k-b_-) .\qquad\text{(8.4)}
 ```
 
 Let $`t`$ lie in the cell $`[t_0,t_1)`$, and let $`f(t)\gt0`$, since otherwise there is nothing to prove. In Lemma 10 we use the constants and the number $`L`$ that belong to this cell. They do not change with $`n`$.
 
-*The constants are allowed for $`A`$, $`n`$ and $`t`$.* The right side of (6.6) does not rise with $`t`$, so (6.6) holds for all $`t\le t_1`$. By Lemma P (6.3) holds for all $`t\ge t_0`$, and $`n`$ does not occur in it. Moreover $`\frac1l=\frac1{tN}\le\frac1{t_0(n_0-k)}\lt\mathfrak w^2`$.
+*The constants are allowed for $`A`$, $`n`$ and $`t`$.* The right side of (6.6) does not rise with $`t`$, so (6.6) holds for all $`t\le t_1`$. By Lemma P (6.3) holds for all $`t\ge t_0`$, and $`n`$ does not occur in it. Moreover $`\frac1l=\frac1{tN}\le\frac1{t_0(n_0-k)}\lt 𝔴^2`$.
 
-*The other numbers.* Compare the numbers for $`A`$, $`n`$ and $`t`$ in Lemma 10 with those in the definition of $`f`$. Every term of $`\mathcal D`$ is built from the constants, $`L`$ and the following numbers, and it does not fall if one of these numbers rises: $`\frac1V`$, $`b`$, $`y`$, $`a`$ and
+*The other numbers.* Compare the numbers for $`A`$, $`n`$ and $`t`$ in Lemma 10 with those in the definition of $`f`$. Every term of $`𝒟`$ is built from the constants, $`L`$ and the following numbers, and it does not fall if one of these numbers rises: $`\frac1V`$, $`b`$, $`y`$, $`a`$ and
 
 ```math
 \frac nN,\quad\frac1N,\quad\frac1n,\quad\frac1l=\frac1{tN},\quad\frac1t,\quad1-t,\quad\frac1p=\frac n{tN},\quad\frac1l-\frac1n=\frac{1-p}l,\quad\frac{1-p}p,\quad\frac{1-t}t,\quad t,\quad\frac1{1-t} .
 ```
 
-For $`\mathcal Z`$ this uses $`0\le\mathfrak b_0\le2`$, and that $`\frac{\mathfrak w^2}{\mathfrak w^2-1/l}`$ falls when $`l`$ rises. At fixed $`k`$ and $`t`$ none of the numbers in this list rises with $`n`$. For $`\frac1l-\frac1n=\frac1{tN}-\frac1n`$ the derivative with respect to $`n`$ is $`-\frac1{tN^2}+\frac1{n^2}\le0`$, because $`tN^2\le n^2`$. Only the last two numbers rise with $`t`$. The number $`t`$ itself stands only in $`t(1-t)y`$, and there and in $`\frac1{1-t}`$ it is replaced by $`t_1`$. So the numbers in the definition of $`f`$ are the unfavourable ones. In particular $`a_+`$ is there at least as large as for $`A`$. Since $`\Lambda`$ decreases, $`L=\lambda(a_+)\le2\Lambda(a_+)`$ is allowed for $`A`$ in Lemma 10. The number $`\kappa(a)`$ falls with $`n`$ and rises with $`a`$.
+For $`𝒵`$ this uses $`0\le 𝔟_0\le2`$, and that $`\frac{𝔴^2}{𝔴^2-1/l}`$ falls when $`l`$ rises. At fixed $`k`$ and $`t`$ none of the numbers in this list rises with $`n`$. For $`\frac1l-\frac1n=\frac1{tN}-\frac1n`$ the derivative with respect to $`n`$ is $`-\frac1{tN^2}+\frac1{n^2}\le0`$, because $`tN^2\le n^2`$. Only the last two numbers rise with $`t`$. The number $`t`$ itself stands only in $`t(1-t)y`$, and there and in $`\frac1{1-t}`$ it is replaced by $`t_1`$. So the numbers in the definition of $`f`$ are the unfavourable ones. In particular $`a_+`$ is there at least as large as for $`A`$. Since $`\Lambda`$ decreases, $`L=\lambda(a_+)\le2\Lambda(a_+)`$ is allowed for $`A`$ in Lemma 10. The number $`\kappa(a)`$ falls with $`n`$ and rises with $`a`$.
 
-*The number $`y`$.* Only $`y`$ needs care. Let $`y_0`$ and $`\kappa_0`$ be the numbers $`y`$ and $`\kappa(a)`$ in the definition of $`f`$. For $`A`$ the number $`y`$ is at least $`y_1=y_0-\frac{b_k-b_-}{\kappa_0}`$, and by step 3 of the proof of Lemma 10 every positive number below $`\xi`$ may be used in place of $`y`$. If $`y_1\le0`$, then $`f(t)\le y_0\le b_k-b_-`$, and (8.4) holds. Otherwise use $`y_1`$. As $`\mathcal D`$ does not fall when $`y`$ rises, its value for $`y_1`$ is at most the one in the definition of $`f`$. So $`\mathcal G_l\ge L(y_1-\mathcal D)\ge f(t)-\frac L{\kappa_0}(b_k-b_-)`$, and $`L\le1\le\kappa_0`$. This proves (8.4).
+*The number $`y`$.* Only $`y`$ needs care. Let $`y_0`$ and $`\kappa_0`$ be the numbers $`y`$ and $`\kappa(a)`$ in the definition of $`f`$. For $`A`$ the number $`y`$ is at least $`y_1=y_0-\frac{b_k-b_-}{\kappa_0}`$, and by step 3 of the proof of Lemma 10 every positive number below $`\xi`$ may be used in place of $`y`$. If $`y_1\le0`$, then $`f(t)\le y_0\le b_k-b_-`$, and (8.4) holds. Otherwise use $`y_1`$. As $`𝒟`$ does not fall when $`y`$ rises, its value for $`y_1`$ is at most the one in the definition of $`f`$. So $`𝒢_l\ge L(y_1-𝒟)\ge f(t)-\frac L{\kappa_0}(b_k-b_-)`$, and $`L\le1\le\kappa_0`$. This proves (8.4).
 
 Now we compare the sum with the integral. Let $`N=n-k`$. On $`[\frac lN,\frac{l+1}N)`$ the function $`f`$ is at most $`f(\frac lN)`$ plus the sum of its upward jumps inside this interval. Add this up for $`l=0,\dots,N-1`$. Since $`f(0)=0`$,
 
@@ -707,15 +707,15 @@ Insert (8.4) and this in (8.1). The terms $`b_k-b_-`$ cost at most $`b_k-b_-`$ i
 
 lies in an interval $`[b_-,b_+]`$ with $`R(k;b_-,b_+,e)\ge\vartheta`$, where $`e`$ is the smallest of the three numbers $`\tau_{k+1}-b_-`$ (only for $`k\lt K`$), $`b_+/k`$ (only for $`k\ge1`$) and $`1-b_-`$. Then $`\log P(A)\ge\vartheta H(A)`$ for every $`n\ge n_0`$ and every positive $`A`$ of order $`n`$ with $`H_-\le H(A)\le H_+`$.
 
-*Proof.* Suppose that $`\log P(A)\lt\vartheta H(A)`$ for such a matrix. We show $`b_k\ge\tau_k`$ for $`k=0,\dots,K`$ by induction. This is true for $`k=0`$. Let it be true for some $`k`$. By (8.1) and $`\mathcal G_l\ge0`$ we have $`b_k\lt\vartheta+\frac{k^2}{4n_0(n_0-k)H_-}`$. If $`k\lt K`$ and $`b_k\ge\tau_{k+1}`$, then $`b_{k+1}\ge b_k\ge\tau_{k+1}`$. Otherwise $`x=b_k`$ lies in one of the intervals $`[b_-,b_+]`$. If $`\epsilon_{k+1}\le e`$, Lemma 11 gives $`\log P(A)\ge\vartheta H(A)`$, a contradiction. So $`\epsilon_{k+1}\gt e`$. But $`\epsilon_{k+1}\le1-b_k\le1-b_-`$, and since the $`\epsilon_j`$ are sorted, $`\epsilon_{k+1}\le b_k/k\le b_+/k`$. So $`k\lt K`$ and $`e=\tau_{k+1}-b_-`$, and $`b_{k+1}=b_k+\epsilon_{k+1}\gt b_-+e=\tau_{k+1}`$. For $`k=K`$ this argument gives a contradiction. $`\square`$
+*Proof.* Suppose that $`\log P(A)\lt\vartheta H(A)`$ for such a matrix. We show $`b_k\ge\tau_k`$ for $`k=0,\dots,K`$ by induction. This is true for $`k=0`$. Let it be true for some $`k`$. By (8.1) and $`𝒢_l\ge0`$ we have $`b_k\lt\vartheta+\frac{k^2}{4n_0(n_0-k)H_-}`$. If $`k\lt K`$ and $`b_k\ge\tau_{k+1}`$, then $`b_{k+1}\ge b_k\ge\tau_{k+1}`$. Otherwise $`x=b_k`$ lies in one of the intervals $`[b_-,b_+]`$. If $`\epsilon_{k+1}\le e`$, Lemma 11 gives $`\log P(A)\ge\vartheta H(A)`$, a contradiction. So $`\epsilon_{k+1}\gt e`$. But $`\epsilon_{k+1}\le1-b_k\le1-b_-`$, and since the $`\epsilon_j`$ are sorted, $`\epsilon_{k+1}\le b_k/k\le b_+/k`$. So $`k\lt K`$ and $`e=\tau_{k+1}-b_-`$, and $`b_{k+1}=b_k+\epsilon_{k+1}\gt b_-+e=\tau_{k+1}`$. For $`k=K`$ this argument gives a contradiction. $`\square`$
 
 ## 9. The numbers
 
 It remains to choose the numbers in Lemma 12 for $`n_0=4300`$. The interval (3.1) is divided into 88 intervals $`[H_-,H_+]`$, which are cut at $`.225`$, $`.25`$ and $`.275`$. By (2.2) the first three lines of Proposition 3 may be used for $`H\le.225`$, $`.25`$ and $`.275`$. For every interval $`\vartheta`$ is the number needed in Proposition 3 plus $`.0003`$. The numbers $`\tau_k`$ and $`\nu`$ are in the file [thresholds.txt](programs/large/thresholds.txt).
 
-**The table for (6.3).** The file [price_table.txt](programs/large/price_table.txt) has 254 rows. A row consists of a number $`z\in\{0,\dots,9\}`$ and four numbers $`\mathfrak a_0,\dots,\mathfrak a_3`$ with four decimals, for which (6.3) holds at $`t=\frac z{10}`$. By Lemma P it then holds for every larger $`t`$, and the row may be used in all cells with $`t_0\ge\frac z{10}`$. The program [price_table.py](programs/large/price_table.py) proves every row. It first checks $`\mathfrak a_0\ge1`$ and $`\mathfrak a_1,\mathfrak a_2,\mathfrak a_3\ge0`$. For $`u\ge1`$ there is nothing more to do: since $`\mathfrak a_0\ge1`$, the left side of (6.3) is at most $`x-x^{2/3}\le0`$. The square $`0\le x,u\le1`$ is halved again and again, until on every part an upper bound of the left side is at most a lower bound of the right side. For all rows together this needs 19,188,478 parts.
+**The table for (6.3).** The file [price_table.txt](programs/large/price_table.txt) has 254 rows. A row consists of a number $`z\in\{0,\dots,9\}`$ and four numbers $`𝔞_0,\dots,𝔞_3`$ with four decimals, for which (6.3) holds at $`t=\frac z{10}`$. By Lemma P it then holds for every larger $`t`$, and the row may be used in all cells with $`t_0\ge\frac z{10}`$. The program [price_table.py](programs/large/price_table.py) proves every row. It first checks $`𝔞_0\ge1`$ and $`𝔞_1,𝔞_2,𝔞_3\ge0`$. For $`u\ge1`$ there is nothing more to do: since $`𝔞_0\ge1`$, the left side of (6.3) is at most $`x-x^{2/3}\le0`$. The square $`0\le x,u\le1`$ is halved again and again, until on every part an upper bound of the left side is at most a lower bound of the right side. For all rows together this needs 19,188,478 parts.
 
-**The free constants.** For every cell the program takes one row of this table or one of 17 fixed numbers $`\mathfrak q`$, and the constants (6.7) with some $`\mathfrak c,\mathfrak w,\mathfrak v`$ that have three decimals, or $`2\mathcal W`$ for $`\mathcal Z`$, which is never smaller.
+**The free constants.** For every cell the program takes one row of this table or one of 17 fixed numbers $`𝔮`$, and the constants (6.7) with some $`𝔠,𝔴,𝔳`$ that have three decimals, or $`2𝒲`$ for $`𝒵`$, which is never smaller.
 
 The numbers $`\tau_k`$, the rows and the free constants were found by a search in floating point. It does not matter how, because the programs check every condition of Lemma 12, the inequality (6.3) for every row and the limits for every constant.
 

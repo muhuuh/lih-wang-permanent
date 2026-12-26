@@ -81,13 +81,13 @@ P(1)-1\ \ge\ \alpha+\beta H(A) .
 
 **Minorants.** Let $`h(X)=\sum_{\text{cells}}(c_0X^2+c_1X^3+c_2X^4)`$, where $`c_0X^2+c_1X^3+c_2X^4\le f(a)-f(\frac19)-f'(\frac19)\frac X9`$ for $`-1\le X\le8`$ and $`a=\frac{1+X}9`$. The linear terms sum to $`0`$, so $`h\le H(A)`$, and $`P(1)-1-\alpha-\beta h\ge0`$.
 
-The condition on $`c_0,c_1,c_2`$ is proved as follows. With $`s=\frac X8`$ the right side is $`\frac89s^2\,\mathcal G(s)`$, where
+The condition on $`c_0,c_1,c_2`$ is proved as follows. With $`s=\frac X8`$ the right side is $`\frac89s^2\,𝒢(s)`$, where
 
 ```math
-\mathcal G(s)=\sum_{m\ge0}\frac{s^m}{(m+1)(m+2)},\qquad-\tfrac18\le s\le1 .
+𝒢(s)=\sum_{m\ge0}\frac{s^m}{(m+1)(m+2)},\qquad-\tfrac18\le s\le1 .
 ```
 
-So we need $`\mathcal G(s)\ge72(c_0+8c_1s+64c_2s^2)`$. A partial sum of $`\mathcal G`$ that ends at an odd power is a lower bound on $`[-\frac18,1]`$, since for $`s \lt 0`$ the terms can be paired. The remaining polynomial is positive on $`[-\frac18,1]`$ by its Bernstein coefficients on subintervals. The minorants are
+So we need $`𝒢(s)\ge72(c_0+8c_1s+64c_2s^2)`$. A partial sum of $`𝒢`$ that ends at an odd power is a lower bound on $`[-\frac18,1]`$, since for $`s \lt 0`$ the terms can be paired. The remaining polynomial is positive on $`[-\frac18,1]`$ by its Bernstein coefficients on subintervals. The minorants are
 
 - $`m_1`$: $`(\frac{43339}{6250000},\ \frac{23}{80000},\ \frac{2457}{100000000})`$,
 - $`m_2`$: $`(\frac{346201}{50000000},\ \frac{14059}{50000000},\ \frac{89}{3125000})`$,

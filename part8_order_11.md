@@ -93,7 +93,7 @@ As in [section 3.5](part3_order_10.md#35-the-lines), with $`H=H(A)`$. [Propositi
 - $`m_1`$: $`(\frac{454229}{100000000},\ \frac{7561}{50000000},\ \frac{471}{50000000})`$,
 - $`m_2`$: $`(\frac{7091}{1562500},\ \frac{14871}{100000000},\ \frac{219}{20000000})`$.
 
-With $`s=\frac X{10}\in[-\frac1{10},1]`$ the condition is $`\mathcal G(s)\ge110(c_0+10c_1s+100c_2s^2)`$ for the series $`\mathcal G`$ of [part 2](part2_order_9.md#24-the-lines). It is proved by a partial sum up to an odd power and Bernstein coefficients. Each line is used with both minorants.
+With $`s=\frac X{10}\in[-\frac1{10},1]`$ the condition is $`𝒢(s)\ge110(c_0+10c_1s+100c_2s^2)`$ for the series $`𝒢`$ of [part 2](part2_order_9.md#24-the-lines). It is proved by a partial sum up to an odd power and Bernstein coefficients. Each line is used with both minorants.
 
 | range | $`k`$ | $`Z`$ | $`\alpha`$ |
 |---|---|---|---|

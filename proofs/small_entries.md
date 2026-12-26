@@ -36,7 +36,7 @@ with $`\lambda_0`$ and $`L_0`$ of the backward step for $`\beta=\beta(S)`$ and $
 
 and it is at least $`0`$.
 
-*Proof.* Take $`\theta=\frac M\rho`$ in the definition of $`\beta_j`$. The rows of $`\mathcal G`$ give $`0`$ and the others at most $`\frac M\rho(\rho-z_i)`$. So $`\beta_j\le\beta(S)`$. With $`D=|a_j-\frac zl|^2=D_{\mathcal G}+D_{\mathcal R}`$ the step is at least $`\frac{\alpha^2}2c(S)D_{\mathcal G}\ge\frac{\alpha^2}2[c_0(D-D_{\mathcal R})-c_1SD]`$; where $`c_0-c_1S\lt0`$ the right side is not positive. We have $`E\,D=\frac ml\cdot\frac v{n-1}`$. By Jensen's inequality in each row $`D_{\mathcal R}\le\frac1l\sum_{h\in F}\sum_{i\notin\mathcal G}(a_{ij}-a_{ih})^2`$ and $`D\le\frac1l\sum_{h\in F}|a_j-a_h|^2`$. Given $`j\in T`$ and $`h\in F`$, the set $`F`$ differs from a uniform $`F'`$ by at most one exchange, as shown in [section 1 there](small_entries_score.md#1-one-level). This changes every $`z_i`$ by at most $`M`$. As the mean of $`|a_j-a_h|^2`$ over pairs is $`\frac{2v}{n-1}`$, we get $`E\,D_{\mathcal R}\le\frac{2\pi v}{n-1}`$ and $`E[SD]\le\frac{2\sigma v}{n-1}`$. ∎
+*Proof.* Take $`\theta=\frac M\rho`$ in the definition of $`\beta_j`$. The rows of $`𝒢`$ give $`0`$ and the others at most $`\frac M\rho(\rho-z_i)`$. So $`\beta_j\le\beta(S)`$. With $`D=|a_j-\frac zl|^2=D_{𝒢}+D_{ℛ}`$ the step is at least $`\frac{\alpha^2}2c(S)D_{𝒢}\ge\frac{\alpha^2}2[c_0(D-D_{ℛ})-c_1SD]`$; where $`c_0-c_1S\lt0`$ the right side is not positive. We have $`E\,D=\frac ml\cdot\frac v{n-1}`$. By Jensen's inequality in each row $`D_{ℛ}\le\frac1l\sum_{h\in F}\sum_{i\notin 𝒢}(a_{ij}-a_{ih})^2`$ and $`D\le\frac1l\sum_{h\in F}|a_j-a_h|^2`$. Given $`j\in T`$ and $`h\in F`$, the set $`F`$ differs from a uniform $`F'`$ by at most one exchange, as shown in [section 1 there](small_entries_score.md#1-one-level). This changes every $`z_i`$ by at most $`M`$. As the mean of $`|a_j-a_h|^2`$ over pairs is $`\frac{2v}{n-1}`$, we get $`E\,D_{ℛ}\le\frac{2\pi v}{n-1}`$ and $`E[SD]\le\frac{2\sigma v}{n-1}`$. ∎
 
 **The numbers $`\pi`$ and $`\sigma`$.** Let $`\rho=\frac id`$ with an integer $`i`$, $`p=\frac ln`$ and $`c=\rho+M`$. The function $`(c'-d\,z_i)_+`$ is convex in the row, and the vertices of the set of all rows with entries at most $`\frac1d`$ have $`d`$ entries $`\frac1d`$. So with the number $`X`$ of hits of $`d`$ places by a uniform $`l`$-subset
 
@@ -101,10 +101,10 @@ where only the terms with $`d-r\le n-2`$ are taken. Then in (1) one may use $`\p
 *Proof.* Let $`T`$ be uniform, $`j`$ uniform in $`T`$, $`h`$ uniform in $`F`$ and $`F''=F\setminus\lbrace h\rbrace`$. Then $`(j,h)`$ is a uniform ordered pair of different columns, and given the pair, $`F''`$ is a uniform $`(l-1)`$-subset of the other $`n-2`$ columns. In particular $`j`$ and $`h`$ may be exchanged. With $`Z_i=\sum_{F''}a_{ic}`$ and Jensen's inequality as before
 
 ```math
-E\,D_{\mathcal R}\le E\sum_i(a_{ij}-a_{ih})^2\Pr(a_{ih}+Z_i\lt \rho),\qquad E[SD]\le E\,|a_j-a_h|^2\sum_r(\rho-a_{rh}-Z_r)_+ .
+E\,D_{ℛ}\le E\sum_i(a_{ij}-a_{ih})^2\Pr(a_{ih}+Z_i\lt \rho),\qquad E[SD]\le E\,|a_j-a_h|^2\sum_r(\rho-a_{rh}-Z_r)_+ .
 ```
 
-Exchange $`j`$ and $`h`$ and take the mean of both forms. For one row $`x=d\,(a_{i1},\dots,a_{in})`$ and fixed $`j,h`$ consider $`\Phi_c(x)=\frac12E[(c-x_h-\sum_{F''}x)_++(c-x_j-\sum_{F''}x)_+]`$. It is convex, so its maximum on the set $`\lbrace 0\le x\le1,\sum x=d\rbrace`$ is attained at a vector of zeros and ones. If it has $`r`$ ones at $`j`$ and $`h`$, the value is the $`r`$-th term of $`e(c)`$. Since $`\mathbf1[y\lt \tau]\le\frac{(c-y)_+}{c-\tau}`$, the means are at most $`\frac{2\pi'v}{n-1}`$ and $`\frac{2\sigma'v}{n-1}`$. If $`\tau\le d-(n-l)`$, every row keeps free mass at least $`\rho`$. ∎
+Exchange $`j`$ and $`h`$ and take the mean of both forms. For one row $`x=d\,(a_{i1},\dots,a_{in})`$ and fixed $`j,h`$ consider $`\Phi_c(x)=\frac12E[(c-x_h-\sum_{F''}x)_++(c-x_j-\sum_{F''}x)_+]`$. It is convex, so its maximum on the set $`\lbrace 0\le x\le1,\sum x=d\rbrace`$ is attained at a vector of zeros and ones. If it has $`r`$ ones at $`j`$ and $`h`$, the value is the $`r`$-th term of $`e(c)`$. Since $`𝟏[y\lt \tau]\le\frac{(c-y)_+}{c-\tau}`$, the means are at most $`\frac{2\pi'v}{n-1}`$ and $`\frac{2\sigma'v}{n-1}`$. If $`\tau\le d-(n-l)`$, every row keeps free mass at least $`\rho`$. ∎
 
 **Lemma 7 (what is enough for this class).** Let $`0\le a_{ij}\le\frac1d`$, $`n\ge7`$, $`V=\frac nd-1\gt0`$, $`u=\frac1n`$, $`m=\frac1d-\frac1n`$, $`b=\max(u,m)`$ and $`a_k=\frac{n^k(n-k)!}{n!}`$. Then $`v\le V`$. Let $`s_3(v)=\frac vn(V-\frac vV)`$,
 
@@ -130,7 +130,7 @@ If $`\log P_A(1)\ge\log(1+F(v))`$, then (LW) holds for $`A`$ and all $`0\le t\le
 
 *Proof.* Let $`B=A-J`$, $`R_i=\sum_jb_{ij}^2`$, $`C_j=\sum_ib_{ij}^2`$, $`P_i=\sum_jb_{ij}^3`$, $`Q_j=\sum_ib_{ij}^3`$, $`S_k=\sum b_{ij}^k`$, $`G=BB^\top`$, $`K=B^\top B`$ and $`W=(b_{ij}^2)`$.
 
-*Simple facts.* $`-u\le b_{ij}\le m`$. From $`0\le\sum_j(b_{ij}+u)(m-b_{ij})=m-R_i`$ we get $`R_i\le m`$, in the same way $`C_j\le m`$, and $`v\le nm=V`$. The matrix $`\frac1d\mathbf1\mathbf1^\top-A`$ is nonnegative with line sums $`V`$, so all singular values of $`B`$ are at most $`V`$. Hence $`\mathrm{tr}\,G^2\le V^2v`$, $`\mathrm{tr}\,G^3\le V^4v`$ and $`\|BB^\top B\|_F\le V^2\sqrt v`$.
+*Simple facts.* $`-u\le b_{ij}\le m`$. From $`0\le\sum_j(b_{ij}+u)(m-b_{ij})=m-R_i`$ we get $`R_i\le m`$, in the same way $`C_j\le m`$, and $`v\le nm=V`$. The matrix $`\frac1d𝟏𝟏^\top-A`$ is nonnegative with line sums $`V`$, so all singular values of $`B`$ are at most $`V`$. Hence $`\mathrm{tr}\,G^2\le V^2v`$, $`\mathrm{tr}\,G^3\le V^4v`$ and $`\|BB^\top B\|_F\le V^2\sqrt v`$.
 
 *Formulas.* Möbius inversion over the partitions of the row indices and of the column indices gives, since only blocks of size at least $`2`$ count,
 
@@ -152,7 +152,7 @@ If $`\log P_A(1)\ge\log(1+F(v))`$, then (LW) holds for $`A`$ and all $`0\le t\le
 \end{aligned}
 ```
 
-*Bounds.* From $`0\le\sum(m-b_{ij})(b_{ij}+c)^2`$ with $`c=\frac v{Vn}`$ follows $`S_3\le s_3(v)`$. With $`\sum R_i^2\ge\frac{v^2}n`$, $`\sum R_i^2\le mv`$, $`S_4\le b^2v`$, $`|P|^2\le b^2mv`$, $`P_i\ge-uR_i`$, $`|G_{ik}|\le m`$ and the simple facts one gets $`\sigma_4\le g_4`$, $`\sigma_5\le g_5`$ and $`\sigma_6\le g_6`$ term by term. For example $`R^\top BC=(R-\frac vn\mathbf1)^\top B(C-\frac vn\mathbf1)\le V(mv-\frac{v^2}n)`$.
+*Bounds.* From $`0\le\sum(m-b_{ij})(b_{ij}+c)^2`$ with $`c=\frac v{Vn}`$ follows $`S_3\le s_3(v)`$. With $`\sum R_i^2\ge\frac{v^2}n`$, $`\sum R_i^2\le mv`$, $`S_4\le b^2v`$, $`|P|^2\le b^2mv`$, $`P_i\ge-uR_i`$, $`|G_{ik}|\le m`$ and the simple facts one gets $`\sigma_4\le g_4`$, $`\sigma_5\le g_5`$ and $`\sigma_6\le g_6`$ term by term. For example $`R^\top BC=(R-\frac vn𝟏)^\top B(C-\frac vn𝟏)\le V(mv-\frac{v^2}n)`$.
 
 *Conclusion.* For $`0\lt t\le\frac12`$ we have $`\frac{P_A(t)-1}t=\gamma_2t+\gamma_3t^2+\sum_{k\ge4}\gamma_kt^{k-1}`$ with $`\gamma_2=\frac{nv}{2(n-1)}`$ and $`\gamma_3\le U_3=\frac23a_3s_3(v)`$. The sum $`\gamma_2t+U_3t^2`$ rises on $`[0,\frac12]`$: if $`U_3\lt0`$, its derivative is at least $`\gamma_2+U_3\ge v(\frac12-\frac23\cdot\frac{a_3}n)\gt0`$, because $`s_3(v)\ge-\frac vn`$. In the other terms use $`t^{k-1}\le2^{1-k}`$ and nonnegative bounds. So $`P_A(t)-1\le tF(v)\le t(P_A(1)-1)`$. ∎
 
@@ -164,4 +164,4 @@ Proposition 3 also holds when single entries are larger.
 
 **Proposition 8.** Let $`M\gt0`$ and $`\omega\ge0`$, and suppose $`\sum_i(a_{ij}-M)_+\le\omega`$ for every column and $`\sum_j(a_{ij}-M)_+\le\omega`$ for every row. Then (1) holds with $`\beta(S)=\omega+\frac M\rho(1+S)`$, with the Bernoulli part $`(M+\omega)(1+\frac{M+\omega}\rho)^2`$, and with $`\pi`$ and $`\sigma`$ computed for the rows $`\min(a_{ij},M)`$, whose sum is at least $`1-\omega`$. If $`1-\omega=d'M`$ with an integer $`d'\le n`$, then $`X`$ has $`d'`$ marked places.
 
-*Proof.* With $`\theta=\frac M\rho`$ we have $`(a_{ij}-\theta z_i)_+\le(a_{ij}-M)_++(M-\theta z_i)_+`$. So $`\beta_j\le\omega+\frac M\rho(1+S)`$. In the definitions of $`S`$ and $`\mathcal G`$ use the smaller numbers $`\sum_F\min(a_{ij},M)`$ for $`z_i`$. All steps stay true, and one exchange changes these numbers by at most $`M`$. Lowering entries until the sum is exactly $`1-\omega`$ only increases the convex functions. ∎
+*Proof.* With $`\theta=\frac M\rho`$ we have $`(a_{ij}-\theta z_i)_+\le(a_{ij}-M)_++(M-\theta z_i)_+`$. So $`\beta_j\le\omega+\frac M\rho(1+S)`$. In the definitions of $`S`$ and $`𝒢`$ use the smaller numbers $`\sum_F\min(a_{ij},M)`$ for $`z_i`$. All steps stay true, and one exchange changes these numbers by at most $`M`$. Lowering entries until the sum is exactly $`1-\omega`$ only increases the convex functions. ∎

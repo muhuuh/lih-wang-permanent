@@ -54,10 +54,10 @@ Here the extra term bounds t. All other retained probabilities have only decreas
 
 Let Y be the m-vector of selected indicators and $`h=m-\ell`$. The unused matrix has order $`N=m+h`$. On the upper square of the h surviving labels put zero on the diagonal and $`\alpha/(h-1)`$ off it, where $`\alpha=(.5-a)/r`$. On the two cross rectangles take the surviving rows of $`U/r`$ and columns of $`V/r`$. The upper rows and left columns now sum to one. Each off-diagonal entry of the first square has the desired mean since the pair survives with conditional probability $`h(h-1)/[m(m-1)]`$. The cross entries have the desired means since every label survives with probability r.
 
-Write $`\xi=Y-a\mathbf1`$. The row and column corrections needed in the last square are respectively $`d=V\xi/r`$ and $`e=U^\top\xi/r`$. Solve
+Write $`\xi=Y-a𝟏`$. The row and column corrections needed in the last square are respectively $`d=V\xi/r`$ and $`e=U^\top\xi/r`$. Solve
 
 ```math
-\mathcal L\binom{z}{w}
+ℒ\binom{z}{w}
 =\begin{pmatrix}.5 I&C\\ C^\top&.5 I\end{pmatrix}\binom{z}{w}
 =\binom d e .
 ```
@@ -68,7 +68,7 @@ Fill the last square by $`C_{ij}(1+z_i+w_j)`$. Its row and column sums are corre
 
 ### Feasibility on every retained outcome
 
-Put $`\delta=\ell/m\le.08`$. Each of $`d-\beta\mathbf1,e-\beta\mathbf1`$ has coordinates bounded in absolute value by $`\delta/(2r)`$, since each entry of the three blocks lies between zero and $`1/m`$. The combined Euclidean norm of the centered potentials is at most $`\sqrt{2m}\delta/(2r\cdot.18)`$. Every centered row and column of C has Euclidean norm at most $`1/(2\sqrt m)`$. Substitute the potential bound back into the equations for a single coordinate. This gives
+Put $`\delta=\ell/m\le.08`$. Each of $`d-\beta 𝟏,e-\beta 𝟏`$ has coordinates bounded in absolute value by $`\delta/(2r)`$, since each entry of the three blocks lies between zero and $`1/m`$. The combined Euclidean norm of the centered potentials is at most $`\sqrt{2m}\delta/(2r\cdot.18)`$. Every centered row and column of C has Euclidean norm at most $`1/(2\sqrt m)`$. Substitute the potential bound back into the equations for a single coordinate. This gives
 
 ```math
 |z_i+w_j|\le 2|\beta|+\frac{\delta}{r}(2+\sqrt2/.18)

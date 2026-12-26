@@ -54,7 +54,7 @@ Take the maximum entropy injection of F with marginals A on F. Write X for the i
 q=(I-T)^{-1}p .
 ```
 
-Then $`q\mathbf1=\mathbf1`$, $`r^\top q=\mathbf1^\top`$. Per column, $`|(Tq)_i|\le u_i\,\mathrm{osc}(q)/N`$ by the signs. Hence $`\mathrm{osc}(q)\le\mathrm{osc}(p)/(1-2/N)`$, and $`|N(q_{ij}-p_{ij})|\le e_i`$. In particular q is positive.
+Then $`q𝟏=𝟏`$, $`r^\top q=𝟏^\top`$. Per column, $`|(Tq)_i|\le u_i\,\mathrm{osc}(q)/N`$ by the signs. Hence $`\mathrm{osc}(q)\le\mathrm{osc}(p)/(1-2/N)`$, and $`|N(q_{ij}-p_{ij})|\le e_i`$. In particular q is positive.
 
 On the N unused rows the correction is
 

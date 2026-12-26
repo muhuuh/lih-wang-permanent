@@ -6,7 +6,7 @@ Let $`A`$ be doubly stochastic of order $`n`$ with small entries. We average the
 
 ## 1. One level
 
-Take $`T`$ uniformly among k-subsets, $`F=T^c`$, $`l=n-k\ge1`$, $`m=l+1`$, $`\alpha=l/m`$, and j uniform in T. This is the k-th step of a uniform ordering. Write $`a_j`$ for column j, $`z=\sum_{h\in F}a_h`$. Let $`v=\sum\|a_j-\mathbf1/n\|^2`$. Direct sampling without replacement gives
+Take $`T`$ uniformly among k-subsets, $`F=T^c`$, $`l=n-k\ge1`$, $`m=l+1`$, $`\alpha=l/m`$, and j uniform in T. This is the k-th step of a uniform ordering. Write $`a_j`$ for column j, $`z=\sum_{h\in F}a_h`$. Let $`v=\sum\|a_j-𝟏/n\|^2`$. Direct sampling without replacement gives
 
 ```math
 E_{F,j}\|a_j-z/l\|^2=\frac{m}{l}\frac{v}{n-1}.
@@ -45,7 +45,7 @@ Here is a proof. Two separate one-row estimates are useful. First, for $`t \gt 0
 E e^{-t z_i}\le\prod_j(1-p+p e^{-t a_{ij}})\le (1-p+p e^{-t/d})^d.
 ```
 
-For the first inequality expand $`e^{-t}\prod_j[1+(e^{t a_{ij}}-1)\mathbf1_{j\notin F}]`$. Joint omission probabilities are at most the products, and the coefficients are nonnegative. For the second use the chord of the convex function $`\log(1-p+p e^{-t x})`$ on $`[0,1/d]`$ and sum. Minimization in t gives $`\Pr(z_i \lt q)\le e^{-A_*}`$.
+For the first inequality expand $`e^{-t}\prod_j[1+(e^{t a_{ij}}-1)𝟏_{j\notin F}]`$. Joint omission probabilities are at most the products, and the coefficients are nonnegative. For the second use the chord of the convex function $`\log(1-p+p e^{-t x})`$ on $`[0,1/d]`$ and sum. Minimization in t gives $`\Pr(z_i \lt q)\le e^{-A_*}`$.
 
 Second, the elementary symmetric mean of the $`e^{-t a_{ij}}`$ of order l is at most the arithmetic mean to power l. This follows by pair averaging, which increases the symmetric mean. From $`e^{-x}\le1-x+x^2/2`$ for $`x\ge0`$,
 

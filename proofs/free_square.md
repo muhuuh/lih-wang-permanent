@@ -8,8 +8,8 @@ In the classes of this page a square block of $`A`$ is arbitrary. It may contain
 
 ```math
 A_0=\begin{pmatrix}
-X & r\mathbf1_N^\top/N\\
-\mathbf1_N c^\top/N & (1-\tau/N)Y
+X & r𝟏_N^\top/N\\
+𝟏_N c^\top/N & (1-\tau/N)Y
 \end{pmatrix}.
 ```
 
@@ -41,8 +41,8 @@ Then $`E Z=\tau,\ \mathrm{Var}\,Z\le V`$ by [Lemma 3 of the general step](comple
 Conditional on the matching, fill the remaining rows and columns with an entropy-maximizing permutation of
 
 ```math
-D_Z=\begin{pmatrix}0_{Z\times Z}& \mathbf1_{Z\times N}/N\\
-\mathbf1_{N\times Z}/N &(1-Z/N)Y\end{pmatrix}.
+D_Z=\begin{pmatrix}0_{Z\times Z}& 𝟏_{Z\times N}/N\\
+𝟏_{N\times Z}/N &(1-Z/N)Y\end{pmatrix}.
 ```
 
 All indicated rectangular ones matrices have entries one. This is doubly stochastic. Its mean marginals, together with the matching, are exactly $`A_0`$. Apply Lemma 1 of the general step with E = the cells of X. Writing $`d_j=j!/j^j`$ and $`h(a)=a+(1-a)\log(1-a)`$, this gives
@@ -157,11 +157,11 @@ d=q(c-T),\qquad e=p^\top(r-R).
 They have equal sums, zero expectations and each coordinate has absolute value at most $`\delta`$. Write $`D_1,D_2`$ for the diagonal matrices of the row and column sums of C. These sums are at least $`1-\delta`$. Solve
 
 ```math
-\mathcal L\binom z y=\binom d e,\qquad
-\mathcal L=\begin{pmatrix}D_1&C\\C^\top&D_2\end{pmatrix}
+ℒ\binom z y=\binom d e,\qquad
+ℒ=\begin{pmatrix}D_1&C\\C^\top&D_2\end{pmatrix}
 ```
 
-orthogonally to $`(\mathbf1,-\mathbf1)`$. On this subspace $`\mathcal L\succeq\lambda I`$. Indeed $`M J_m-C`$ is nonnegative with all sums at most $`M-1+\delta`$, so its Euclidean operator norm is at most that number by Cauchy. The term $`2M z^\top J_m y`$ is nonnegative because the sums of z and y agree. The table ensures $`\lambda \gt 0`$.
+orthogonally to $`(𝟏,-𝟏)`$. On this subspace $`ℒ\succeq\lambda I`$. Indeed $`M J_m-C`$ is nonnegative with all sums at most $`M-1+\delta`$, so its Euclidean operator norm is at most that number by Cauchy. The term $`2M z^\top J_m y`$ is nonnegative because the sums of z and y agree. The table ensures $`\lambda \gt 0`$.
 
 Use $`C_{ab}(1+z_a+y_b)`$ in the last square. This meets the margins and has exactly the desired means since the inverse acts on a fixed space and is linear. The potential vector has norm at most $`\sqrt{2m}\delta/\lambda`$. Every row and column of C has norm at most $`\sqrt{M/m}`$. Substitute in the individual equations to obtain
 

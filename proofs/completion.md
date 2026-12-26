@@ -16,13 +16,13 @@ Let $`A`$ be doubly stochastic of order $`n`$ and $`E`$ a set of cells. Let a ra
 The *price* of the completion is
 
 ```math
-\mathcal D=E\sum_{(i,j)\ \text{unused}}D_{ij}\log\frac{D_{ij}\,r_ic_j}{a_{ij}} .
+𝒟=E\sum_{(i,j)\ \text{unused}}D_{ij}\log\frac{D_{ij}\,r_ic_j}{a_{ij}} .
 ```
 
 **Lemma 1.** If the matching has the largest entropy for its marginals, then
 
 ```math
-G(A)\ \ge\ \sum_E\phi(a_{ij})+E\log\frac{d_N}{d_n}+E\,G(D)-\mathcal D .
+G(A)\ \ge\ \sum_E\phi(a_{ij})+E\log\frac{d_N}{d_n}+E\,G(D)-𝒟 .
 ```
 
 If instead its entropy is smaller than the largest one by at most $`K`$, subtract $`K`$ on the right.
@@ -30,7 +30,7 @@ If instead its entropy is smaller than the largest one by at most $`K`$, subtrac
 *Proof.* Draw the matching and then a permutation of the unused lines from the law of largest entropy for $`D`$. The union is a random permutation with the marginals $`A`$, and it determines both parts. So the entropies add up, and with the definition of $`G`$
 
 ```math
-G(A)\ \ge\ \Bigl[\mathcal H+\sum_Ea\log a\Bigr]+\sum_{E^c}a\log a-E\sum D\log D+E\log\frac{d_N}{d_n}+E\,G(D) .
+G(A)\ \ge\ \Bigl[ℋ+\sum_Ea\log a\Bigr]+\sum_{E^c}a\log a-E\sum D\log D+E\log\frac{d_N}{d_n}+E\,G(D) .
 ```
 
 By (M) of [Random partial matchings](matching.md) the bracket is at least $`\sum_E\phi(a)-\sum r_i\log r_i-\sum c_j\log c_j`$. The rows and columns of $`D`$ have the sum $`1`$, so $`\sum_ir_i\log r_i=E\sum D_{ij}\log r_i`$, and the same for columns. Also $`\sum_{E^c}a\log a=E\sum D_{ij}\log a_{ij}`$. ∎
@@ -38,7 +38,7 @@ By (M) of [Random partial matchings](matching.md) the bracket is at least $`\sum
 **Lemma 2.** If moreover $`0\le b\le1`$ and $`G(D)\ge b\,H(D)`$ for all outcomes, then
 
 ```math
-G(A)\ \ge\ b\,H(A)+(1-b)\sum_Eh(a_{ij})+b\Bigl[E\sum_{\text{unused}}h(D_{ij})-\sum_{E^c}h(a_{ij})\Bigr]-\mathcal D-\frac{s}{2N_0}-\frac{b\,s}{6(N_0-1)(n-1)} ,\qquad\text{(1)}
+G(A)\ \ge\ b\,H(A)+(1-b)\sum_Eh(a_{ij})+b\Bigl[E\sum_{\text{unused}}h(D_{ij})-\sum_{E^c}h(a_{ij})\Bigr]-𝒟-\frac{s}{2N_0}-\frac{b\,s}{6(N_0-1)(n-1)} ,\qquad\text{(1)}
 ```
 
 where $`s=\sum_Ea_{ij}=E(n-N)`$. The bracket is at least $`0`$. If $`a_{ij}=E[X_iY_jD_{ij}]`$ and $`w_{ij}=E\,X_iY_j\gt0`$, the cell $`(i,j)`$ contributes at least $`\frac{a_{ij}^2}2\bigl(\frac1{w_{ij}}-1\bigr)`$ to it.

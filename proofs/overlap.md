@@ -45,7 +45,7 @@ For each i consider the matrix $`L_i=\mathrm{diag}(p_i)-p_i p_i^\top`$, treating
 Indeed each available row gives at least $`\min(p_{ij},p_{ih})(z_j-z_h)`$ by comparing with its own mean of z. Applying this to eigenvectors shows the eigenvalues on the zero-sum subspace are at least $`\lambda`$. For any zero-sum vector s take the zero-sum solution $`z=L_X^{-1}s`$ on this subspace and set $`R_i=L_i z`$ on available rows. Then
 
 ```math
-\sum_i X_i R_i=s,\quad \mathbf1^\top R_i=0,\quad
+\sum_i X_i R_i=s,\quad 𝟏^\top R_i=0,\quad
 |R_{ij}|\le p_{ij}\mathrm{osc}(s)/\lambda,\quad
 \sum_i X_i\sum_{j:p_{ij} \gt 0} R_{ij}^2/p_{ij}
 = z^\top L_Xz\le\|s\|^2/\lambda .\qquad\text{(1)}
@@ -55,7 +55,7 @@ The equality follows from the variance formula for each $`L_i`$. In particular n
 
 ## 2. Correct the means before using the projection
 
-Consider adjustments e supported on p, zero on unavailable deterministic rows, with zero row sums and $`\sum_i r_i e_i=0`$. Use the norm $`\max_{p_{ij} \gt 0}|e_{ij}|/p_{ij}`$. Set $`q_i=p_i+e_i`$ and $`s=\sum_i X_i q_i-\mathbf1`$. This has zero coordinate sum and expectation zero. Compute R from (1), and map e to $`e'_i=E[R_i\mid X_i=1]`$ for $`r_i \gt 0`$ and zero otherwise. This map preserves the indicated space since $`E s=0`$.
+Consider adjustments e supported on p, zero on unavailable deterministic rows, with zero row sums and $`\sum_i r_i e_i=0`$. Use the norm $`\max_{p_{ij} \gt 0}|e_{ij}|/p_{ij}`$. Set $`q_i=p_i+e_i`$ and $`s=\sum_i X_i q_i-𝟏`$. This has zero coordinate sum and expectation zero. Compute R from (1), and map e to $`e'_i=E[R_i\mid X_i=1]`$ for $`r_i \gt 0`$ and zero otherwise. This map preserves the indicated space since $`E s=0`$.
 
 At zero adjustment, $`|s_j|\le a`$ since $`\sum u_i p_{ij}`$ and the sum over omitted rows both belong to $`[0,a]`$. Changing e by norm t changes each coordinate of s by at most $`2at`$, using $`\sum r_i e_i=0`$ and $`X_i-r_i=u_i-(1-X_i)`$. Thus by (1) the map has Lipschitz constant $`4a/\lambda \lt 1`$ and its value at zero has norm at most $`2a/\lambda`$. Its unique fixed point has norm at most $`\eta`$. At that point (1) bounds R by $`\eta p`$ as well.
 
@@ -91,7 +91,7 @@ For the last inequality use Cauchy with coefficients $`\sqrt{\lambda-2a},\sqrt{2
 Also
 
 ```math
-V\le\min\left(\sum_i r_i u_i \|p_i\|^2,\ 2\sum_i r_i u_i\|p_i-\mathbf1/N\|^2\right)
+V\le\min\left(\sum_i r_i u_i \|p_i\|^2,\ 2\sum_i r_i u_i\|p_i-𝟏/N\|^2\right)
 \le \min(M,2(M-1)) w.
 ```
 
@@ -121,7 +121,7 @@ The proof of Theorem 1 gives a test for a single matrix. Keep F, N, X, p, r and 
 ```math
 \begin{split}
 \lambda_\infty &\le \inf_X\min_{j\ne h}\sum_i X_i\min(p_{ij},p_{ih}),\\
-\lambda_2 &\le \inf_X\lambda_{\min}(L_X|_{\mathbf1^\perp}),\\
+\lambda_2 &\le \inf_X\lambda_{\min}(L_X|_{𝟏^\perp}),\\
 A &\ge\sup_X\mathrm{osc}\left(\sum_i(X_i-r_i)p_i\right),\\
 B &\ge\sup_X\max_{j\ne h}\sum_i|X_i-r_i|(p_{ij}+p_{ih}),\\
 U &\ge\max_{ij}u_i p_{ij}.

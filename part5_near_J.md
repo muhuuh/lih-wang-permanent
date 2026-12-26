@@ -116,9 +116,9 @@ K_j(b)=\max_m\,[x^j]\sum_{k\ge9}b^{k-j}\gamma_k(Q+xu_mu_m^\top) .
 R_j=\sum_{k\ge9}a_{n,k}\binom kj^2b^{k-j}E\,\bigl|\varepsilon_k(Y^j,Y_Q^{k-j})\bigr|^2 .
 ```
 
-The maps $`(x^1,\dots,x^j)\mapsto\sqrt{a_{n,k}}\binom kjb^{(k-j)/2}\varepsilon_k(x^1,\dots,x^j,Y_Q,\dots,Y_Q)`$ for all $`k\ge9`$ form one symmetric $`j`$-linear map $`\mathcal L_j`$ from the real space of vectors with sum $`0`$ into a Hilbert space. Expand $`Y`$ in the $`W_l`$. With multi-indices $`\beta`$, $`|\beta|=j`$, this gives $`E\|\mathcal L_j(Y^j)\|^2=\sum_\beta(\frac{j!}{\beta!})^2\beta!\,\alpha^\beta\|\mathcal L_j(v^\beta)\|^2`$. By Banach's theorem [Ba] a symmetric multilinear map on a real Hilbert space takes its norm on equal arguments. So this is at most $`j!\,\tau^j\sup_u\|\mathcal L_j(u,\dots,u)\|^2`$ over unit vectors $`u`$ with sum $`0`$, and $`j!\|\mathcal L_j(u^j)\|^2=[x^j]\sum_{k\ge9}b^{k-j}\gamma_k(Q+xuu^\top)`$.
+The maps $`(x^1,\dots,x^j)\mapsto\sqrt{a_{n,k}}\binom kjb^{(k-j)/2}\varepsilon_k(x^1,\dots,x^j,Y_Q,\dots,Y_Q)`$ for all $`k\ge9`$ form one symmetric $`j`$-linear map $`ℒ_j`$ from the real space of vectors with sum $`0`$ into a Hilbert space. Expand $`Y`$ in the $`W_l`$. With multi-indices $`\beta`$, $`|\beta|=j`$, this gives $`E\|ℒ_j(Y^j)\|^2=\sum_\beta(\frac{j!}{\beta!})^2\beta!\,\alpha^\beta\|ℒ_j(v^\beta)\|^2`$. By Banach's theorem [Ba] a symmetric multilinear map on a real Hilbert space takes its norm on equal arguments. So this is at most $`j!\,\tau^j\sup_u\|ℒ_j(u,\dots,u)\|^2`$ over unit vectors $`u`$ with sum $`0`$, and $`j!\|ℒ_j(u^j)\|^2=[x^j]\sum_{k\ge9}b^{k-j}\gamma_k(Q+xuu^\top)`$.
 
-It remains to see that the supremum is attained at some $`u_m`$. The function $`\Phi(u)=\|\mathcal L_j(u^j)\|^2`$ is symmetric, has degree at most $`2`$ in each coordinate, and the coefficient of $`u_1^2u_2^2u_3^2`$ is a mean of absolute squares. Fix all but three coordinates, and the sum and the sum of squares of these three. Then $`\Phi=A_0+A_1p+A_2p^2`$ with the product $`p`$ of the three coordinates and $`A_2\ge0`$. Among all maximizers take one with the largest $`\sum u_i^3`$. If it had three different coordinates, $`p`$ would be an interior point of its interval. A convex function with an interior maximum is constant, so all these points are maximizers, and one of them has a larger $`p`$ and a larger $`\sum u_i^3`$. This is a contradiction. So the maximizer has two values. ∎
+It remains to see that the supremum is attained at some $`u_m`$. The function $`\Phi(u)=\|ℒ_j(u^j)\|^2`$ is symmetric, has degree at most $`2`$ in each coordinate, and the coefficient of $`u_1^2u_2^2u_3^2`$ is a mean of absolute squares. Fix all but three coordinates, and the sum and the sum of squares of these three. Then $`\Phi=A_0+A_1p+A_2p^2`$ with the product $`p`$ of the three coordinates and $`A_2\ge0`$. Among all maximizers take one with the largest $`\sum u_i^3`$. If it had three different coordinates, $`p`$ would be an interior point of its interval. A convex function with an interior maximum is constant, so all these points are maximizers, and one of them has a larger $`p`$ and a larger $`\sum u_i^3`$. This is a contradiction. So the maximizer has two values. ∎
 
 **The complex bound.** For $`0\le j\le n`$ put
 
@@ -195,7 +195,7 @@ Here a simpler bound for each single degree is enough.
 |\gamma_k(B)|\ \le\ a_{n,k}\,L_{n,k}\,D_k\,v^{k/2},
 ```
 
-where $`L_{n,k}=\max|e_k(u)|`$ over real unit vectors $`u\in\mathbb R^n`$ with sum $`0`$, and
+where $`L_{n,k}=\max|e_k(u)|`$ over real unit vectors $`u\in ℝ^n`$ with sum $`0`$, and
 
 ```math
 D_k=\sup_{r\ge0,\ \sum r_i^2=1}k!\,[z^k]\prod_i\bigl[2+(zr_i-1)e^{zr_i}\bigr] .
@@ -215,10 +215,10 @@ U_k(\omega)\ \le\ \sup_{\rho\le\omega}\Bigl[w^{k/2}U_k(\omega')+\sum_{j=2}^kc_j\
 
 Bounds for all $`U_k`$ can be put in on the right side again and again. Each round gives new upper bounds, because the right side rises in every $`U`$. With $`12\,000`$ cells for $`\rho`$ and upward rounding one gets, for example, $`D_9\le800.74`$, $`D_{10}\le2897.68`$, $`D_{12}\le44125.2`$ and $`D_{20}\le1.02708\cdot10^{10}`$. For all $`k`$ also $`D_k\le k!\,(\frac{1.4e}k)^{k/2}`$, because $`2+(x-1)e^x\le e^{.7x^2}`$ for $`x\ge0`$. Evaluate at $`z=\sqrt{k/1.4}`$.
 
-**The inner factor.** As in the proof of Proposition 5.6 the maximum of $`|e_k|`$ is attained at a vector with two values. With $`m\le\frac n2`$ coordinates of one kind and $`\mathcal S_k=[z^k](1+(n-m)z)^m(1-mz)^{n-m}`$
+**The inner factor.** As in the proof of Proposition 5.6 the maximum of $`|e_k|`$ is attained at a vector with two values. With $`m\le\frac n2`$ coordinates of one kind and $`𝒮_k=[z^k](1+(n-m)z)^m(1-mz)^{n-m}`$
 
 ```math
-e_k(u_m)=\frac{\mathcal S_k}{(nm(n-m))^{k/2}},\qquad k\mathcal S_k=-(k-1)(n-2m)\mathcal S_{k-1}-m(n-m)(n-k+2)\mathcal S_{k-2} .
+e_k(u_m)=\frac{𝒮_k}{(nm(n-m))^{k/2}},\qquad k𝒮_k=-(k-1)(n-2m)𝒮_{k-1}-m(n-m)(n-k+2)𝒮_{k-2} .
 ```
 
 For one order $`n`$ this is computed with integers for all $`m`$. For all $`n\ge N`$ at once let $`q=\frac mn`$. For fixed $`m \lt 144`$ the number $`k!\,e_k(u_m)\,(m(1-q))^{k/2}`$ is a polynomial in $`q`$ whose coefficients do not contain $`n`$. It is bounded on $`0\le q\le\min(\frac mN,\frac12)`$ by its Bernstein coefficients on $`12`$ subintervals. For $`m\ge144`$ use $`ke_k=-(k-1)d\,e_{k-1}-(1-\frac{k-2}n)e_{k-2}`$ with $`0\le d\le\frac1{12}`$ and absolute values.
@@ -229,7 +229,7 @@ For one order $`n`$ this is computed with integers for all $`m`$. For all $`n\ge
 |\gamma_k(B)|\ \le\ \Bigl(\frac{n^n}{k^k(n-k)^{n-k}}\Bigr)^{1/2}v^{k/2} .\qquad\text{(4)}
 ```
 
-*Proof of (4).* $`\mathrm{per}(B+s\mathbf1\mathbf1^\top)=\sum_ks^{n-k}(n-k)!\,\sigma_k(B)`$ for complex $`s`$. The $`i`$-th row has square length $`\|b_i\|^2+n|s|^2`$, since its cross term vanishes. The inequality of Carlen, Lieb and Loss [CLL] and the inequality of the means bound the absolute value by $`\frac{n!}{n^n}(v+n^2|s|^2)^{n/2}`$. Use Cauchy's estimate on $`|s|=\frac{\sqrt v}n\sqrt{\frac{n-k}k}`$. ∎ The right side of (4) rises in $`n`$, and at $`n=1.4k`$ it is at most $`(1.5203)^kv^{k/2}`$.
+*Proof of (4).* $`\mathrm{per}(B+s𝟏𝟏^\top)=\sum_ks^{n-k}(n-k)!\,\sigma_k(B)`$ for complex $`s`$. The $`i`$-th row has square length $`\|b_i\|^2+n|s|^2`$, since its cross term vanishes. The inequality of Carlen, Lieb and Loss [CLL] and the inequality of the means bound the absolute value by $`\frac{n!}{n^n}(v+n^2|s|^2)^{n/2}`$. Use Cauchy's estimate on $`|s|=\frac{\sqrt v}n\sqrt{\frac{n-k}k}`$. ∎ The right side of (4) rises in $`n`$, and at $`n=1.4k`$ it is at most $`(1.5203)^kv^{k/2}`$.
 
 **Result.** Let $`M_k`$ be the smallest of these bounds for $`\frac{|\gamma_k|}{v^{k/2}}`$, for one order $`n`$ or for all $`n\ge N`$. So
 

@@ -8,21 +8,21 @@ Let $`A`$ be doubly stochastic of order $`n`$. Choose $`k\ge1`$ first columns F,
 
 ## 1. Data
 
-Choose **any** array $`0\le w_{ij}\le p_{ij}`$. Put $`t_i=\sum_j w_{ij}`$, $`q_i=w_i/t_i`$ for nonzero rows of w and $`q_i=\mathbf1/N`$ for the others. Define
+Choose **any** array $`0\le w_{ij}\le p_{ij}`$. Put $`t_i=\sum_j w_{ij}`$, $`q_i=w_i/t_i`$ for nonzero rows of w and $`q_i=𝟏/N`$ for the others. Define
 
 ```math
 L_i=\mathrm{diag}(w_i)-t_i q_i q_i^\top,\qquad
-L_X=\sum_i X_i L_i,\quad s_X=\sum_i X_i p_i-\mathbf1 .
+L_X=\sum_i X_i L_i,\quad s_X=\sum_i X_i p_i-𝟏 .
 ```
 
-Treat rows as column vectors in these formulas. Put $`a=\max w_{ij}`$, $`a_0=\max_{r_i \gt 0,j} w_{ij}/r_i`$, $`M=\max p_{ij}`$, $`\rho=\max_i\|q_i-\mathbf1/N\|_2`$. Assume
+Treat rows as column vectors in these formulas. Put $`a=\max w_{ij}`$, $`a_0=\max_{r_i \gt 0,j} w_{ij}/r_i`$, $`M=\max p_{ij}`$, $`\rho=\max_i\|q_i-𝟏/N\|_2`$. Assume
 
 ```math
-L_X|_{\mathbf1^\perp}\succeq \lambda I,\quad \lambda \gt a,\qquad
+L_X|_{𝟏^\perp}\succeq \lambda I,\quad \lambda \gt a,\qquad
 0 \lt d\le d_{Xj}=\sum_i X_i w_{ij}\le D.
 ```
 
-Use any upper bounds $`S\ge\sup_X\|s_X\|_2,\ V\ge E\|s_X\|_2^2`$. The following choices suffice, with P,Q the matrices of rows p,q and $`\Pi=I-\mathbf1\mathbf1^\top/N`$.
+Use any upper bounds $`S\ge\sup_X\|s_X\|_2,\ V\ge E\|s_X\|_2^2`$. The following choices suffice, with P,Q the matrices of rows p,q and $`\Pi=I-𝟏𝟏^\top/N`$.
 
 ```math
 \begin{split}
@@ -63,7 +63,7 @@ Here $`c_\theta=[\theta+(1-\theta)\log(1-\theta)]/\theta^2`$, with $`c_0=1/2`$. 
 
 ## 2. Solve the mean constraints exactly in a finite linear space
 
-On centered random vectors $`z_X`$ taking values in $`\mathbf1^\perp`$, with inner product $`E z^\top y`$, put $`b_i=E[z_X\mid X_i=1]`$ when $`r_i \gt 0`$ and zero otherwise. Define
+On centered random vectors $`z_X`$ taking values in $`𝟏^\perp`$, with inner product $`E z^\top y`$, put $`b_i=E[z_X\mid X_i=1]`$ when $`r_i \gt 0`$ and zero otherwise. Define
 
 ```math
 ({\cal L}z)_X=\sum_i X_i L_i(z_X-b_i).
@@ -112,7 +112,7 @@ Take two independent injections. On $`X_i=1,Y_i=0`$ swap the alternating path en
 
 ```math
 r_i b_i=E[(X_i-Y_i)z_X]
-=E[\mathbf1_{\lbrace X_i=1,Y_i=0\rbrace }(z_X-z_{\widetilde X})].
+=E[𝟏_{\lbrace X_i=1,Y_i=0\rbrace }(z_X-z_{\widetilde X})].
 ```
 
 Consequently $`\mathrm{osc}(b_i)\le u_i B`$. This is where the estimate avoids k successive exchanges.

@@ -73,11 +73,11 @@ For order $`8`$ and $`F=\varphi`$, for example, $`394`$ functions occur. Before 
 
 ## 1.3 A second way to decide the identities
 
-Both sides of Identity 1.1 are polynomials in $`X`$ that do not change under permutations of rows, permutations of columns and transposition. So they lie in the space $`\mathcal V`$ of all such polynomials up to the given degree on the matrices with zero line sums. By Lemmas 1.2 and 1.3 the functions $`T_M`$ with all degrees at least $`2`$ span $`\mathcal V`$, after averaging over the transposition.
+Both sides of Identity 1.1 are polynomials in $`X`$ that do not change under permutations of rows, permutations of columns and transposition. So they lie in the space $`𝒱`$ of all such polynomials up to the given degree on the matrices with zero line sums. By Lemmas 1.2 and 1.3 the functions $`T_M`$ with all degrees at least $`2`$ span $`𝒱`$, after averaging over the transposition.
 
-**Lemma 1.4.** For $`n=6`$ and degree at most $`7`$ the dimension of $`\mathcal V`$ is $`57`$, and an element of $`\mathcal V`$ that vanishes at the $`100`$ integer matrices used by the program [order6_points.py](programs/orders6to8/order6_points.py) is $`0`$.
+**Lemma 1.4.** For $`n=6`$ and degree at most $`7`$ the dimension of $`𝒱`$ is $`57`$, and an element of $`𝒱`$ that vanishes at the $`100`$ integer matrices used by the program [order6_points.py](programs/orders6to8/order6_points.py) is $`0`$.
 
-*Proof with a computer.* There are $`61`$ graphs with at most $`7`$ edges and all degrees at least $`2`$, namely $`1,0,1,1,4,5,18,31`$ for $`0,\dots,7`$ edges. The four relations above are independent, so $`\dim\mathcal V\le57`$. The matrix of the $`61`$ functions at the $`100`$ points has rank at least $`57`$, computed modulo the prime $`2^{61}-1`$. So the combinations that vanish at all points form a space of dimension at most $`4`$, which is the space of the relations. ∎
+*Proof with a computer.* There are $`61`$ graphs with at most $`7`$ edges and all degrees at least $`2`$, namely $`1,0,1,1,4,5,18,31`$ for $`0,\dots,7`$ edges. The four relations above are independent, so $`\dim 𝒱\le57`$. The matrix of the $`61`$ functions at the $`100`$ points has rank at least $`57`$, computed modulo the prime $`2^{61}-1`$. So the combinations that vanish at all points form a space of dimension at most $`4`$, which is the space of the relations. ∎
 
 Molien's formula gives separately $`1,0,1,1,4,5,18,27`$ invariants of degree $`0,\dots,7`$, with the sum $`57`$. So exact equality at the $`100`$ points proves both identities for $`n=6`$. In the same way $`75`$ points decide the identity for $`P''(\frac12)`$ at $`n=7`$ (dimension $`61`$), $`170`$ points the one for $`\varphi`$ at $`n=7`$ ($`162`$ graphs, $`7`$ relations, dimension $`155`$), and $`180`$ points the one for $`P''(\frac12)`$ at $`n=8`$ ($`162`$ graphs, no relation).
 
@@ -102,10 +102,10 @@ h(X)=\sum_{\text{cells}}X^2(c_0+c_1X+c_2X^2),\qquad(c_0,c_1,c_2)=\Bigl(\frac{111
 *Step 1: $`0\le h\le H`$.* With $`s=\frac X7\in[-\frac17,1]`$ and $`a=\frac{1+X}8`$
 
 ```math
-f(a)-f(\tfrac18)-f'(\tfrac18)\tfrac X8=\tfrac78s^2\,\mathcal G(s),\qquad\mathcal G(s)=\sum_{k\ge0}\frac{s^k}{(k+1)(k+2)} .
+f(a)-f(\tfrac18)-f'(\tfrac18)\tfrac X8=\tfrac78s^2\,𝒢(s),\qquad 𝒢(s)=\sum_{k\ge0}\frac{s^k}{(k+1)(k+2)} .
 ```
 
-The linear terms cancel in the sum over all cells. So $`h\le H`$ follows from $`\mathcal G(s)\ge56(c_0+7c_1s+49c_2s^2)`$ on $`[-\frac17,1]`$. A partial sum of $`\mathcal G`$ that ends at an odd power is a lower bound there, because for $`s \lt 0`$ the terms can be paired. The difference has only positive Bernstein coefficients, the smallest being $`7.79\cdot10^{-5}`$. Also $`c_0+c_1X+c_2X^2\ge.0085`$ on $`[-1,7]`$, so $`h\ge0`$.
+The linear terms cancel in the sum over all cells. So $`h\le H`$ follows from $`𝒢(s)\ge56(c_0+7c_1s+49c_2s^2)`$ on $`[-\frac17,1]`$. A partial sum of $`𝒢`$ that ends at an odd power is a lower bound there, because for $`s \lt 0`$ the terms can be paired. The difference has only positive Bernstein coefficients, the smallest being $`7.79\cdot10^{-5}`$. Also $`c_0+c_1X+c_2X^2\ge.0085`$ on $`[-1,7]`$, so $`h\ge0`$.
 
 *Step 2.* [Proposition 0.3](part0_intro.md#05-a-lower-bound-for-the-permanent-of-a) for $`n=8`$ reads $`P(1)\ge\max_kR_ke^{kH/8}`$ with the rational numbers $`R_k=\frac{d_{8-k}}{d_8}(\frac78)^{7k}`$, and $`R_1=1`$. We show
 

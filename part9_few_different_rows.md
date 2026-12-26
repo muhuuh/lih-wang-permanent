@@ -105,7 +105,7 @@ Let $`a_i,b_i`$ be the masses of row $`i`$ in the two new blocks, $`z_i^*=a_i+b_
 An *assignment* for a partition gives every row one block, such that every block $`B`$ is used $`|B|`$ times. Let $`\mu_p`$ and $`\mu_c`$ be the laws of largest entropy among the random assignments for $`p`$ and $`c`$ in which row $`i`$ gets the block $`B`$ with probability $`x_{iB}`$. Given the blocks, the columns inside a block can be distributed uniformly. So
 
 ```math
-G(A_p)=\mathcal H(\mu_p)+\sum_{i,B}x_{iB}\log x_{iB}-\log C_p,\qquad C_p=\frac{n!}{\prod_B|B|!}\prod_B\Bigl(\frac{|B|}n\Bigr)^{|B|} .\qquad\text{(9.5)}
+G(A_p)=ℋ(\mu_p)+\sum_{i,B}x_{iB}\log x_{iB}-\log C_p,\qquad C_p=\frac{n!}{\prod_B|B|!}\prod_B\Bigl(\frac{|B|}n\Bigr)^{|B|} .\qquad\text{(9.5)}
 ```
 
 The law $`\mu_c`$ has product weights: the probability of an assignment is proportional to $`\prod_iw_{iB(i)}`$ with $`w_{iB}\gt0`$. To see this, subtract a small multiple of $`J`$ from $`A`$ and use Birkhoff's theorem. This gives a feasible law with full support, so the maximizer has full support, and Lagrange multipliers give the weights.
@@ -118,10 +118,10 @@ The law $`\mu_c`$ has product weights: the probability of an assignment is propo
 G(A_c)-G(A_p)=D(\mu_p\Vert\nu)+\sum_iz_i^*D(\theta_i^*\Vert\theta_i)+\log\frac{\Pr(Y=l)}{\Pr(\mathrm{Bin}(M,q)=l)} .\qquad\text{(9.6)}
 ```
 
-*Proof.* The probability of an assignment under $`\mu_c`$ is the probability of its parent under $`\nu`$, times $`\theta_i`$ for the marked and $`1-\theta_i`$ for the unmarked rows of $`U`$, divided by $`\Pr(Y=l)`$. The logarithm of the probability under $`\nu`$ is a sum over the rows plus a constant, so its mean depends only on the marginals and is the same under $`\mu_c`$ and $`\mu_p`$, namely $`-\mathcal H(\mu_p)-D(\mu_p\Vert\nu)`$. Therefore
+*Proof.* The probability of an assignment under $`\mu_c`$ is the probability of its parent under $`\nu`$, times $`\theta_i`$ for the marked and $`1-\theta_i`$ for the unmarked rows of $`U`$, divided by $`\Pr(Y=l)`$. The logarithm of the probability under $`\nu`$ is a sum over the rows plus a constant, so its mean depends only on the marginals and is the same under $`\mu_c`$ and $`\mu_p`$, namely $`-ℋ(\mu_p)-D(\mu_p\Vert\nu)`$. Therefore
 
 ```math
--\mathcal H(\mu_c)=-\mathcal H(\mu_p)-D(\mu_p\Vert\nu)+\sum_i\bigl[a_i\log\theta_i+b_i\log(1-\theta_i)\bigr]-\log\Pr(Y=l) .
+-ℋ(\mu_c)=-ℋ(\mu_p)-D(\mu_p\Vert\nu)+\sum_i\bigl[a_i\log\theta_i+b_i\log(1-\theta_i)\bigr]-\log\Pr(Y=l) .
 ```
 
 Insert this in (9.5), and use $`C_c/C_p=\Pr(\mathrm{Bin}(M,q)=l)`$. ∎
@@ -134,7 +134,7 @@ Insert this in (9.5), and use $`C_c/C_p=\Pr(\mathrm{Bin}(M,q)=l)`$. ∎
 F(r)\ \le\ \Bigl(\frac1N\sum_i\pi_ir_i\Bigr)^N .\qquad\text{(9.7)}
 ```
 
-Indeed for positive $`r_i`$ the polynomial $`t\mapsto F(r+t\mathbf1)`$ has only negative zeros, its leading coefficient is $`1`$, and the coefficient of $`t^{N-1}`$ is $`\sum\pi_ir_i`$. Now use the inequality of the means.
+Indeed for positive $`r_i`$ the polynomial $`t\mapsto F(r+t𝟏)`$ has only negative zeros, its leading coefficient is $`1`$, and the coefficient of $`t^{N-1}`$ is $`\sum\pi_ir_i`$. Now use the inequality of the means.
 
 **Lemma 9.6.** Let $`\varepsilon_{iB}`$ be the difference of the probabilities that row $`i`$ gets the block $`B\in p`$ under $`\mu_p`$ and under $`\nu`$. Let $`0\le\omega\lt1`$ and $`v_i=z_i(\theta_i-q)`$, $`v_i^*=a_i-qz_i^*`$.
 
@@ -226,13 +226,13 @@ It remains to bound $`X`$ from above.
 \binom ax\binom b{\frac{a+b}2-x}\binom c{\frac c2+x-\frac a2} .
 ```
 
-Given $`x`$, the orders in the sets are uniform with these numbers. Let $`\varrho`$ be the mean of $`(2x-a)^2`$, and $`\bar u_a,\bar u_b`$ the means of $`u_i`$ on the first two sets. The variance of $`\sum\xi_iu_i`$ is half the mean of $`(\sum(\xi_i-\xi_i')u_i)^2`$, and the diagonal terms are half the mean of $`\sum u_i^2`$ over the first two sets. With the formula for sampling without replacement we get $`X=E\,\mathcal J`$ with
+Given $`x`$, the orders in the sets are uniform with these numbers. Let $`\varrho`$ be the mean of $`(2x-a)^2`$, and $`\bar u_a,\bar u_b`$ the means of $`u_i`$ on the first two sets. The variance of $`\sum\xi_iu_i`$ is half the mean of $`(\sum(\xi_i-\xi_i')u_i)^2`$, and the diagonal terms are half the mean of $`\sum u_i^2`$ over the first two sets. With the formula for sampling without replacement we get $`X=E\,𝒥`$ with
 
 ```math
-\mathcal J=\frac12\Bigl[\varrho(\bar u_a-\bar u_b)^2+\sum_{\text{sets }a,b\text{ of size }t\ge2}\frac t{t-1}\Bigl(1-\frac\varrho{t^2}\Bigr)\sum(u_i-\bar u)^2-\sum u_i^2\Bigr] .\qquad\text{(9.13)}
+𝒥=\frac12\Bigl[\varrho(\bar u_a-\bar u_b)^2+\sum_{\text{sets }a,b\text{ of size }t\ge2}\frac t{t-1}\Bigl(1-\frac\varrho{t^2}\Bigr)\sum(u_i-\bar u)^2-\sum u_i^2\Bigr] .\qquad\text{(9.13)}
 ```
 
-If one of the first two sets is empty, $`\varrho=0`$. The number $`\mathcal J`$ depends only on the *configuration* $`(p_a,a,p_b,b,p_c,c)`$. The numbers $`a,b,c`$ are all even or all odd. For $`g=1`$ only the first set exists, and $`a`$ is even.
+If one of the first two sets is empty, $`\varrho=0`$. The number $`𝒥`$ depends only on the *configuration* $`(p_a,a,p_b,b,p_c,c)`$. The numbers $`a,b,c`$ are all even or all odd. For $`g=1`$ only the first set exists, and $`a`$ is even.
 
 **Lemma 9.8.** (a) For every order $`X\le\Delta`$ with
 
@@ -240,52 +240,52 @@ If one of the first two sets is empty, $`\varrho=0`$. The number $`\mathcal J`$ 
 \Delta=\tfrac12\Bigl(qw+.586\,q-\frac{q^2}2\Bigr)\ \text{ for }g=1,\qquad\Delta=2qw\ \text{ for }g=2 .
 ```
 
-(b) Let $`\mathbf M^+,\mathbf M^-`$ be positive semidefinite matrices with diagonal $`1`$, whose rows and columns belong to the blocks of $`p`$. For two assignments put $`\mathcal K(B,B')=\prod_{u_i=w}\mathbf M^+_{B(i)B'(i)}\prod_{u_i=-q}\mathbf M^-_{B(i)B'(i)}`$. Let $`\gamma_j\ge0`$ be numbers and $`\mathcal K_j`$ such kernels. If $`\mathcal J+\sum_j\gamma_j\mathcal K_j\le\Delta`$ for all configurations with $`a+b+c\le n`$, then $`X\le\Delta`$.
+(b) Let $`𝐌^+,𝐌^-`$ be positive semidefinite matrices with diagonal $`1`$, whose rows and columns belong to the blocks of $`p`$. For two assignments put $`𝒦(B,B')=\prod_{u_i=w}𝐌^+_{B(i)B'(i)}\prod_{u_i=-q}𝐌^-_{B(i)B'(i)}`$. Let $`\gamma_j\ge0`$ be numbers and $`𝒦_j`$ such kernels. If $`𝒥+\sum_j\gamma_j𝒦_j\le\Delta`$ for all configurations with $`a+b+c\le n`$, then $`X\le\Delta`$.
 
-(c) Let $`\delta_{iB}`$ be the probability that row $`i`$ gets the block $`B\in p`$ under $`\nu`$, minus $`\frac{|B|}n`$, and $`\mathcal S=\sum_i\sum_{B\in p}\delta_{iB}^2/|B|`$. Let $`X\le\Delta`$ be known. Let $`\gamma_j,\vartheta_j\ge0`$, $`\tau_j\ge0`$, and let $`t_j`$, $`N_j`$, $`m_j`$ belong together as in one column of this table:
+(c) Let $`\delta_{iB}`$ be the probability that row $`i`$ gets the block $`B\in p`$ under $`\nu`$, minus $`\frac{|B|}n`$, and $`𝒮=\sum_i\sum_{B\in p}\delta_{iB}^2/|B|`$. Let $`X\le\Delta`$ be known. Let $`\gamma_j,\vartheta_j\ge0`$, $`\tau_j\ge0`$, and let $`t_j`$, $`N_j`$, $`m_j`$ belong together as in one column of this table:
 
 | set size $`t_j`$ | $`a`$ | $`b`$ | $`c`$ | $`a+b`$ | $`a+c`$ | $`b+c`$ |
 |---|---|---|---|---|---|---|
 | $`N_j`$ | $`\min(M,k_1)`$ | $`\min(M,k_2)`$ | $`\min(k_1,k_2)`$ | $`\min(M,n-M)`$ | $`\min(k_1,n-k_1)`$ | $`\min(k_2,n-k_2)`$ |
 | $`m_j`$ | $`\sum\pi_{i0}\pi_{i1}`$ | $`\sum\pi_{i0}\pi_{i2}`$ | $`\sum\pi_{i1}\pi_{i2}`$ | $`\sum\pi_{i0}(1-\pi_{i0})`$ | $`\sum\pi_{i1}(1-\pi_{i1})`$ | $`\sum\pi_{i2}(1-\pi_{i2})`$ |
 
-where $`\pi_{iB}`$ are the probabilities under $`\nu`$. Suppose that $`\mathcal J+\sum_j\gamma_j\mathcal K_j-\sum_j\vartheta_j\tau_j^{t_j}\le\mathcal D`$ for all configurations with $`a\le2\min(M,k_1)`$, $`b\le2\min(M,k_2)`$, $`c\le2\min(k_1,k_2)`$ and $`a+b+c\le n`$. Then
+where $`\pi_{iB}`$ are the probabilities under $`\nu`$. Suppose that $`𝒥+\sum_j\gamma_j𝒦_j-\sum_j\vartheta_j\tau_j^{t_j}\le 𝒟`$ for all configurations with $`a\le2\min(M,k_1)`$, $`b\le2\min(M,k_2)`$, $`c\le2\min(k_1,k_2)`$ and $`a+b+c\le n`$. Then
 
 ```math
-X\ \le\ \mathcal D+\sum_j\vartheta_j\Bigl(1-\frac{m_j(1-\tau_j^2)}{N_j}\Bigr)_+^{N_j} .\qquad\text{(9.14)}
+X\ \le\ 𝒟+\sum_j\vartheta_j\Bigl(1-\frac{m_j(1-\tau_j^2)}{N_j}\Bigr)_+^{N_j} .\qquad\text{(9.14)}
 ```
 
-The right side is a convex function $`\Phi`$ of the matrix $`\Gamma=(\sum_i\delta_{iB}\delta_{iB'})`$, $`B,B'`$ in the other blocks, and $`\mathcal S`$ is linear in $`\Gamma`$. Let $`\eta\ge0`$ and $`r\gt0`$, and let the convex hull of $`0`$ and points $`\Gamma_1,\Gamma_2,\dots`$ with $`\mathcal S\ge r`$ contain all positive semidefinite $`\Gamma`$ with $`\mathcal S\le r`$. Then
+The right side is a convex function $`\Phi`$ of the matrix $`\Gamma=(\sum_i\delta_{iB}\delta_{iB'})`$, $`B,B'`$ in the other blocks, and $`𝒮`$ is linear in $`\Gamma`$. Let $`\eta\ge0`$ and $`r\gt0`$, and let the convex hull of $`0`$ and points $`\Gamma_1,\Gamma_2,\dots`$ with $`𝒮\ge r`$ contain all positive semidefinite $`\Gamma`$ with $`𝒮\le r`$. Then
 
 ```math
-X\le\zeta+\eta\,\mathcal S,\qquad\zeta=\max\bigl(\Phi(0),\ \max_j\Phi(\Gamma_j)-\eta r,\ \Delta-\eta r\bigr) .\qquad\text{(9.15)}
+X\le\zeta+\eta\,𝒮,\qquad\zeta=\max\bigl(\Phi(0),\ \max_j\Phi(\Gamma_j)-\eta r,\ \Delta-\eta r\bigr) .\qquad\text{(9.15)}
 ```
 
 *Proof of (a).* For one set of size $`t`$ with $`p`$ rows with $`u_i=w`$ and $`\varrho=0`$ the number (9.13) is
 
 ```math
-\mathcal J(t,p)=pq-\frac{tq^2}2-\frac{p(p-1)}{2(t-1)}\qquad(t\ge2) ,
+𝒥(t,p)=pq-\frac{tq^2}2-\frac{p(p-1)}{2(t-1)}\qquad(t\ge2) ,
 ```
 
-and it is not positive for $`t=1`$. For $`p=0`$ this is not positive, for $`p=1`$ it is at most $`q-q^2=qw`$. For $`p\ge2`$ the inequality of the means for $`\frac{(t-1)q^2}2`$ and $`\frac{p(p-1)}{2(t-1)}`$ gives $`\mathcal J(t,p)\le q(p-\sqrt{p(p-1)})-\frac{q^2}2\le.586\,q-\frac{q^2}2\le qw`$.
+and it is not positive for $`t=1`$. For $`p=0`$ this is not positive, for $`p=1`$ it is at most $`q-q^2=qw`$. For $`p\ge2`$ the inequality of the means for $`\frac{(t-1)q^2}2`$ and $`\frac{p(p-1)}{2(t-1)}`$ gives $`𝒥(t,p)\le q(p-\sqrt{p(p-1)})-\frac{q^2}2\le.586\,q-\frac{q^2}2\le qw`$.
 
-Let $`g=1`$. The parity of $`p_a`$ is that of the difference of two independent numbers with the same law, the numbers of rows of $`U`$ with $`u_i=w`$ for $`B`$ and for $`B'`$. So $`p_a`$ is odd with probability at most $`\frac12`$. For odd $`p_a`$ we have $`\mathcal J\le qw`$ and for even $`p_a`$ $`\mathcal J\le.586\,q-\frac{q^2}2`$.
+Let $`g=1`$. The parity of $`p_a`$ is that of the difference of two independent numbers with the same law, the numbers of rows of $`U`$ with $`u_i=w`$ for $`B`$ and for $`B'`$. So $`p_a`$ is odd with probability at most $`\frac12`$. For odd $`p_a`$ we have $`𝒥\le qw`$ and for even $`p_a`$ $`𝒥\le.586\,q-\frac{q^2}2`$.
 
-Let $`g=2`$. If one of the first two sets is empty, $`\mathcal J\le qw`$. Otherwise the third binomial coefficient falls in $`|x-\frac a2|`$, so it does not raise the mean of $`(2x-a)^2`$. Hence $`0\le\varrho\le\frac{ab}{a+b-1}`$, the value without that factor. The number $`\mathcal J`$ is affine in $`\varrho`$. At the upper end it is the value for one set of size $`a+b`$ with $`\varrho=0`$, at most $`qw`$. At $`\varrho=0`$ it is the sum of the values for the two sets, at most $`2qw`$.
+Let $`g=2`$. If one of the first two sets is empty, $`𝒥\le qw`$. Otherwise the third binomial coefficient falls in $`|x-\frac a2|`$, so it does not raise the mean of $`(2x-a)^2`$. Hence $`0\le\varrho\le\frac{ab}{a+b-1}`$, the value without that factor. The number $`𝒥`$ is affine in $`\varrho`$. At the upper end it is the value for one set of size $`a+b`$ with $`\varrho=0`$, at most $`qw`$. At $`\varrho=0`$ it is the sum of the values for the two sets, at most $`2qw`$.
 
-*Proof of (b).* A tensor product of positive semidefinite matrices is positive semidefinite. So $`\mathcal K(B,B')`$ is a scalar product of a vector of $`B`$ with the same vector of $`B'`$. For independent $`B,B'`$ with one law the mean is a squared length, and $`E\mathcal K\ge0`$. Rows in which $`B`$ and $`B'`$ agree give the factor $`1`$. So $`\mathcal K`$ depends only on the configuration, and $`X=E\mathcal J\le\Delta-\sum\gamma_jE\mathcal K_j\le\Delta`$.
+*Proof of (b).* A tensor product of positive semidefinite matrices is positive semidefinite. So $`𝒦(B,B')`$ is a scalar product of a vector of $`B`$ with the same vector of $`B'`$. For independent $`B,B'`$ with one law the mean is a squared length, and $`E𝒦\ge0`$. Rows in which $`B`$ and $`B'`$ agree give the factor $`1`$. So $`𝒦`$ depends only on the configuration, and $`X=E𝒥\le\Delta-\sum\gamma_jE𝒦_j\le\Delta`$.
 
-*Proof of (c).* We need $`E\tau^{t_j}\le(1-m_j(1-\tau^2)/N_j)_+^{N_j}`$ for every $`\tau\ge0`$. Each of the six sizes is $`T_1+T_2`$, where $`T_1`$ counts the rows with $`B(i)\in\mathcal R`$ and $`B'(i)\in\mathcal R'`$, and $`T_2`$ is the same with $`B`$ and $`B'`$ exchanged. Here $`\mathcal R`$ is one block, and $`\mathcal R'`$ is another block or the set of all other blocks. By Cauchy's inequality $`E\tau^{T_1+T_2}\le E\tau^{2T_1}`$. Fix $`B'`$ first. The events $`B(i)\in\mathcal R`$ are negatively associated, because their generating polynomial is real stable (Borcea, Brändén and Liggett [BBL]). The factors $`1+(\tau^2-1)\mathbf1(B(i)\in\mathcal R)`$ are all falling or all rising in these events, so
+*Proof of (c).* We need $`E\tau^{t_j}\le(1-m_j(1-\tau^2)/N_j)_+^{N_j}`$ for every $`\tau\ge0`$. Each of the six sizes is $`T_1+T_2`$, where $`T_1`$ counts the rows with $`B(i)\in ℛ`$ and $`B'(i)\in ℛ'`$, and $`T_2`$ is the same with $`B`$ and $`B'`$ exchanged. Here $`ℛ`$ is one block, and $`ℛ'`$ is another block or the set of all other blocks. By Cauchy's inequality $`E\tau^{T_1+T_2}\le E\tau^{2T_1}`$. Fix $`B'`$ first. The events $`B(i)\in ℛ`$ are negatively associated, because their generating polynomial is real stable (Borcea, Brändén and Liggett [BBL]). The factors $`1+(\tau^2-1)𝟏(B(i)\in ℛ)`$ are all falling or all rising in these events, so
 
 ```math
-E\bigl[\tau^{2T_1}\,|\,B'\bigr]\ \le\ \prod_{i:\,B'(i)\in\mathcal R'}x_i,\qquad x_i=1+(\tau^2-1)\Pr(B(i)\in\mathcal R)\ge0 .
+E\bigl[\tau^{2T_1}\,|\,B'\bigr]\ \le\ \prod_{i:\,B'(i)\in ℛ'}x_i,\qquad x_i=1+(\tau^2-1)\Pr(B(i)\in ℛ)\ge0 .
 ```
 
-The number of factors is fixed, namely the number $`N'`$ of columns in $`\mathcal R'`$. By (9.7) for $`B'`$ and $`\mathcal R'`$ the mean over $`B'`$ is at most $`(\frac1{N'}\sum_i\Pr(B'(i)\in\mathcal R')x_i)^{N'}=(1-m_j(1-\tau^2)/N')^{N'}`$. In the other order one gets the number of columns in $`\mathcal R`$. Take the smaller one. As in (b) this gives (9.14).
+The number of factors is fixed, namely the number $`N'`$ of columns in $`ℛ'`$. By (9.7) for $`B'`$ and $`ℛ'`$ the mean over $`B'`$ is at most $`(\frac1{N'}\sum_i\Pr(B'(i)\in ℛ')x_i)^{N'}=(1-m_j(1-\tau^2)/N')^{N'}`$. In the other order one gets the number of columns in $`ℛ`$. Take the smaller one. As in (b) this gives (9.14).
 
-The numbers $`m_j`$ are affine in $`\Gamma`$, because $`\sum_i\delta_{iB}=0`$ and $`\delta_{i0}=-\delta_{i1}-\delta_{i2}`$. The function $`m\mapsto(1-m(1-\tau^2)/N)_+^N`$ is convex, so $`\Phi`$ is convex, and so is $`\Phi-\eta\mathcal S`$. For $`\mathcal S\le r`$ it is at most its largest value at $`0`$ and the points $`\Gamma_j`$, where $`\eta\mathcal S\ge\eta r`$. For $`\mathcal S\ge r`$ we have $`X\le\Delta\le\zeta+\eta r`$. ∎
+The numbers $`m_j`$ are affine in $`\Gamma`$, because $`\sum_i\delta_{iB}=0`$ and $`\delta_{i0}=-\delta_{i1}-\delta_{i2}`$. The function $`m\mapsto(1-m(1-\tau^2)/N)_+^N`$ is convex, so $`\Phi`$ is convex, and so is $`\Phi-\eta 𝒮`$. For $`𝒮\le r`$ it is at most its largest value at $`0`$ and the points $`\Gamma_j`$, where $`\eta 𝒮\ge\eta r`$. For $`𝒮\ge r`$ we have $`X\le\Delta\le\zeta+\eta r`$. ∎
 
-For two other blocks the positive semidefinite $`\Gamma`$ with $`\mathcal S=r`$ form a disk in suitable coordinates, and we take the corners of a polygon with 16 sides around it. For one other block $`\Gamma`$ is a number.
+For two other blocks the positive semidefinite $`\Gamma`$ with $`𝒮=r`$ form a disk in suitable coordinates, and we take the corners of a polygon with 16 sides around it. For one other block $`\Gamma`$ is a number.
 
 ## 9.7 One split, in the form that is used
 
@@ -305,7 +305,7 @@ Moreover $`C\le1+\frac w{l-1}`$.
 G(A_c)-G(A_p)\ \ge\ \sum_i\frac{T\,v_i^{*2}}{1+2TR_i}-E_0(s)-T\Delta .\qquad\text{(9.17)}
 ```
 
-(c) Let $`X\le\zeta+\eta\mathcal S`$ as in (9.15), let $`\Lambda`$ be the largest eigenvalue of the quadratic form $`\sum_{B\in p}\delta_B^2/|B|`$ in the deviations $`\delta_B`$ of the other blocks, $`c_1=\frac2{u^2}(-u-\log(1-u))`$, and suppose $`\omega'\gt T\eta\Lambda`$. Then
+(c) Let $`X\le\zeta+\eta 𝒮`$ as in (9.15), let $`\Lambda`$ be the largest eigenvalue of the quadratic form $`\sum_{B\in p}\delta_B^2/|B|`$ in the deviations $`\delta_B`$ of the other blocks, $`c_1=\frac2{u^2}(-u-\log(1-u))`$, and suppose $`\omega'\gt T\eta\Lambda`$. Then
 
 ```math
 G(A_c)-G(A_p)\ \ge\ \sum_i\frac{T\,v_i^{*2}}{1+2TR_i}-\sigma H(A_p)-E_0(s)-T\zeta,\qquad\sigma=\frac{2T\eta}{c_1}\cdot\frac{\omega'}{\omega'-T\eta\Lambda} .\qquad\text{(9.18)}
@@ -319,7 +319,7 @@ H(A_c)-H(A_p)=\sum_i\Bigl[l\,h\Bigl(\frac{a_i}l\Bigr)+m\,h\Bigl(\frac{b_i}m\Bigr
 
 To prove the last inequality move from $`(qz^*,wz^*)`$ to $`(a,b)`$ in the direction $`(1,-1)`$. The first derivative vanishes at the start, so the bracket is $`v^{*2}\int_0^1(1-t)\bigl[\frac1{l-x(t)}+\frac1{m-y(t)}\bigr]dt`$ with $`x(t)=z^*((1-t)q+t\theta^*)`$ and $`y(t)=z^*((1-t)w+t(1-\theta^*))`$. The integral increases in $`z^*`$ and is convex in $`\theta^*`$. So it is largest at $`z^*=1`$ and $`\theta^*\in\{0,1\}`$, which gives $`C`$. The integrand is at most $`(1-t)(\frac1{l-1}+\frac1m)`$, and $`V_0(\frac1{l-1}+\frac1m)=1+\frac w{l-1}`$.
 
-(c) Let $`\delta^*`$ be the deviations under $`\mu_p`$, that is $`\delta^*_{iB}=x_{iB}-\frac{|B|}n`$, and $`\mathcal S^*`$ the sum for them. In $`\varphi_B=\frac{\delta_B^{*2}}{|B|}\int_0^1(1-t)h''(u+t(\frac{x_B}{|B|}-u))dt`$ the integral is smallest for $`x_B=0`$, and there it is $`\frac{c_1}2`$. So $`\mathcal S^*\le\frac2{c_1}H(A_p)`$. The triangle inequality for $`\delta=\delta^*-\varepsilon`$ gives $`\mathcal S\le(\sqrt{\mathcal S^*}+\sqrt\Lambda e)^2\le(1+\alpha)\mathcal S^*+(1+\frac1\alpha)\Lambda e^2`$ for every $`\alpha\gt0`$. Choose $`\alpha`$ with $`T\eta\Lambda(1+\frac1\alpha)=\omega'`$. Then the terms with $`e^2`$ in (9.12) cancel, and $`1+\alpha=\frac{\omega'}{\omega'-T\eta\Lambda}`$.
+(c) Let $`\delta^*`$ be the deviations under $`\mu_p`$, that is $`\delta^*_{iB}=x_{iB}-\frac{|B|}n`$, and $`𝒮^*`$ the sum for them. In $`\varphi_B=\frac{\delta_B^{*2}}{|B|}\int_0^1(1-t)h''(u+t(\frac{x_B}{|B|}-u))dt`$ the integral is smallest for $`x_B=0`$, and there it is $`\frac{c_1}2`$. So $`𝒮^*\le\frac2{c_1}H(A_p)`$. The triangle inequality for $`\delta=\delta^*-\varepsilon`$ gives $`𝒮\le(\sqrt{𝒮^*}+\sqrt\Lambda e)^2\le(1+\alpha)𝒮^*+(1+\frac1\alpha)\Lambda e^2`$ for every $`\alpha\gt0`$. Choose $`\alpha`$ with $`T\eta\Lambda(1+\frac1\alpha)=\omega'`$. Then the terms with $`e^2`$ in (9.12) cancel, and $`1+\alpha=\frac{\omega'}{\omega'-T\eta\Lambda}`$.
 
 If $`A`$ has zeros, take $`(1-\epsilon)A+\epsilon J`$ and let $`\epsilon\to0`$. The right sides are continuous, if for $`R_i`$ the bounds from Lemma 9.6(d) are used. For $`G(A_p)`$ and $`G(A_c)`$ note that $`G`$ is upper semicontinuous by compactness, and that mixing a law for $`A`$ with the uniform law gives $`\liminf G\ge G(A)`$. ∎
 
@@ -386,7 +386,7 @@ Then $`G(A)\ge\mu H(A)-K`$, where $`K`$ is the sum of the constants times their 
 | together | 176 405 | 21 985 | 154 284 | 136 | .000034 |
 
 - *Large group:* (9.4) for the partition into single groups, where $`S`$ is the largest group.
-- *Chain:* (9.19), with ten values of $`s`$ between $`1`$ and $`1.22`$ in every split, with all orders of splitting that begin with (9.2), and with those that begin with (9.4) for three blocks, where $`S`$ is a merged block of two groups. For $`n\ge42`$ the constants $`\Delta`$ are those of Lemma 9.8(a). For $`n\le41`$ they come from Lemma 9.8(b), with kernels for each of the 225 proportions $`q=\frac l{l+m}`$ with $`l+m\le40`$. The matrices $`\mathbf M^\pm`$ are those of the scalar products of unit vectors in the plane at angles that are multiples of $`15`$ degrees. The program goes through all configurations with $`a+b+c\le41`$.
+- *Chain:* (9.19), with ten values of $`s`$ between $`1`$ and $`1.22`$ in every split, with all orders of splitting that begin with (9.2), and with those that begin with (9.4) for three blocks, where $`S`$ is a merged block of two groups. For $`n\ge42`$ the constants $`\Delta`$ are those of Lemma 9.8(a). For $`n\le41`$ they come from Lemma 9.8(b), with kernels for each of the 225 proportions $`q=\frac l{l+m}`$ with $`l+m\le40`$. The matrices $`𝐌^\pm`$ are those of the scalar products of unit vectors in the plane at angles that are multiples of $`15`$ degrees. The program goes through all configurations with $`a+b+c\le41`$.
 - *Certificate:* Proposition 9.10. The [weights](programs/few_rows/certificates) are part of the repository. Every certificate gives one line $`\mu H-K`$, which is compared with $`L_n(H)`$ and $`c(n)H`$ on all cells. The certificates for 16 lists of sizes with $`22\le n\le25`$ also use the linear bound of Lemma 9.8(c), for example the one for $`5,5,6,6`$. The others use only the constants $`\Delta`$.
 
 **The arithmetic.** This check is not exact arithmetic. The numbers are computed in double precision, the rounding of single terms is covered by small additions in the unfavourable direction, and every final comparison needs a margin of at least $`10^{-6}`$. The smallest room in all comparisons is $`.000034`$, at the order 41. The weights in the certificates are decimal numbers. The program adds the error in the two conditions of Proposition 9.10, at most $`10^{-5}`$, with the factor $`3`$ to $`K`$. This is allowed, because we may assume $`G(A)\le3`$: for $`G(A)\gt3`$ we have $`\log P(A)\gt3\gt c(n)H_1(n)\gt c(n)H(A)`$, and Lemma 9.2 applies. The programs that found the weights and the kernels are not needed for the proof.

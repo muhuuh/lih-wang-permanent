@@ -64,7 +64,7 @@ D_v\le\frac{(1+L)^2}{(1-L)^2}(1+1/800)\sum_{j\in J}\mathrm{Var}\,Z_j
 Indeed $`\sum_j\mathrm{Var}\,Z_j\le\sum_{ij}s_i t_{ij}^2\le T^2/800`$. For each unused row its squared residual change is bounded by the visible relative square sum by Cauchy, using $`\sum_J b_{ij}\le1`$. Taylor's inequality for $`x\log x`$ on $`x\ge.95`$, with linear terms canceling, now gives
 
 ```math
-\mathcal D=E\sum_{i\in U}\left(\sum_{j\in J}p_{ij}\log(p_{ij}/b_{ij})+
+𝒟=E\sum_{i\in U}\left(\sum_{j\in J}p_{ij}\log(p_{ij}/b_{ij})+
 R_i\log(R_i/z_i)\right)
 \le \frac{1+1/.06}{2\cdot.95}D_v \lt .012 .
 ```
@@ -74,18 +74,18 @@ R_i\log(R_i/z_i)\right)
 Write $`\bar A_S`$ for A with columns outside S averaged. By [Proposition 2 on the score](score.md) and a feasible law drawing the injection of C first and then an entropy-maximizing permutation of D,
 
 ```math
-G(A)\ge G(\bar A_{C\cup J})\ge G(\bar A_C)+E G(D)-\mathcal D.
+G(A)\ge G(\bar A_{C\cup J})\ge G(\bar A_C)+E G(D)-𝒟.
 ```
 
-To see the last step, both scores contain the entropy of $`\nu`$, the C edge terms and the factor $`\log(d_N/d_n)`$. The free-row contribution to $`G(\bar A_C)`$ is $`\sum r_i\log r_i`$. The new terms replace this by $`\sum_J a_{ij}\log a_{ij}+\sum_i r_i z_i\log(r_i z_i)-E[\sum_{U,J}p_{ij}\log p_{ij}+\sum_U R_i\log R_i]`$. The difference is $`-\mathcal D`$ by the prescribed means. The extra $`E G(D)`$ is retained. The bound $`G(\bar A_C)\ge H_C-k^2/[4n(n-k)]`$ follows by applying (M) of [Random partial matchings](matching.md) to the injection of $`C`$, canceling the factors of the unused rows, and [Proposition 2 on a few columns](few_lines.md).
+To see the last step, both scores contain the entropy of $`\nu`$, the C edge terms and the factor $`\log(d_N/d_n)`$. The free-row contribution to $`G(\bar A_C)`$ is $`\sum r_i\log r_i`$. The new terms replace this by $`\sum_J a_{ij}\log a_{ij}+\sum_i r_i z_i\log(r_i z_i)-E[\sum_{U,J}p_{ij}\log p_{ij}+\sum_U R_i\log R_i]`$. The difference is $`-𝒟`$ by the prescribed means. The extra $`E G(D)`$ is retained. The bound $`G(\bar A_C)\ge H_C-k^2/[4n(n-k)]`$ follows by applying (M) of [Random partial matchings](matching.md) to the injection of $`C`$, canceling the factors of the unused rows, and [Proposition 2 on a few columns](few_lines.md).
 
 Jensen gives $`E v(D)\ge v_J-k/n`$ where $`v_J=\sum_{i,j:\,j\in J}(a_{ij}-1/n)^2`$. In fact $`E\sum_{U,J}p^2\ge\sum_J a^2`$, the free columns contribute at least $`f/N`$, and $`|J|/N-|J|/n\le k/n`$. Taylor gives $`v_J\ge2(1-1/800)H_J`$. Consequently
 
 ```math
 \log P(A)\ge G(A)\ge .867(1-1/800)(.875)H
--\mathcal D-1/(4\cdot999\cdot1000)-.867/2000 .
+-𝒟-1/(4\cdot999\cdot1000)-.867/2000 .
 ```
 
-The coefficient is greater than .75767 and the total loss is below .01220 using the unrounded estimate for $`\mathcal D`$. For $`v\le.60`$ this exceeds $`.637H`$ since $`H \gt .1575`$. For larger v it exceeds $`.704H`$ since $`H \gt .30`$. This is [enough](enough.md#3-a-table-of-sufficient-constants) for $`v\le.60`$ and for $`v\le.80`$. For larger $`v`$ we have $`H\gt .40`$, and $`\mathrm{need}(n,H)\le.704H`$ by the criterion of [section 4.8](../part4_far_from_J.md#48-a-criterion-for-every-h). For $`H\ge1.80`$ use Theorem 3.
+The coefficient is greater than .75767 and the total loss is below .01220 using the unrounded estimate for $`𝒟`$. For $`v\le.60`$ this exceeds $`.637H`$ since $`H \gt .1575`$. For larger v it exceeds $`.704H`$ since $`H \gt .30`$. This is [enough](enough.md#3-a-table-of-sufficient-constants) for $`v\le.60`$ and for $`v\le.80`$. For larger $`v`$ we have $`H\gt .40`$, and $`\mathrm{need}(n,H)\le.704H`$ by the criterion of [section 4.8](../part4_far_from_J.md#48-a-criterion-for-every-h). For $`H\ge1.80`$ use Theorem 3.
 
 The program [spread_rest.py](../programs/classes/spread_rest.py) checks all numbers of this page with fractions. The two margins in the last step are at least $`.0068`$ and $`.0039`$. ∎

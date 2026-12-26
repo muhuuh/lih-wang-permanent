@@ -62,7 +62,7 @@ Let first $`A\gt0`$. The columns are split into $`K_1`$, $`K_2`$ and the set $`\
 The set $`F'`$ of $`l'`$ light columns is still free, $`L=\Lambda\setminus F'`$ is active, $`T=K_1\cup L`$, $`F=K_2\cup F'`$, $`l=k_2+l'\ge1`$, $`m=l+1`$, $`u=\frac1m`$, $`\alpha=\frac lm`$. Let $`z_i`$ be the mass of $`F`$ in the row $`i`$ and $`\zeta_i=\frac{z_i}{r_i}`$. For $`M\lt \rho\le\frac l{N+k_2}`$ put
 
 ```math
-\mathcal G=\lbrace i:\zeta_i\ge\rho\rbrace ,\qquad S=\sum_i(\rho-\zeta_i)_+ .
+𝒢=\lbrace i:\zeta_i\ge\rho\rbrace ,\qquad S=\sum_i(\rho-\zeta_i)_+ .
 ```
 
 The rest of the notation is that of the [backward step](backward_step_general.md).
@@ -81,7 +81,7 @@ g_b^{I,c}=1-\frac{z^I_b}{s^{I,c}_b}=\frac{(C_{p_{I,c}}t)_b}{s_b},\qquad\theta=\m
 2. $`(1-\theta)z^I_b\le z^{I\cup i}_b\le z^I_b`$,
 3. $`R^I_{bc}:=\frac{p^I_{bc}}{z^I_b}`$ satisfies $`R^I_{bc}\le R^{I\cup i}_{bc}\le\frac{R^I_{bc}}{1-\theta}`$.
 
-*Proof.* (1) By the theorem of Helton and Vinnikov there are symmetric matrices $`X,Y`$ with $`p(v\mathbf1-at-be_b)=\det(v-aX-bY)`$. Then $`C_p(t,e_b)=\mathrm{tr}\,XY`$, $`Y\succeq0`$, $`\mathrm{tr}\,Y=s_b`$ and $`0\preceq X\preceq\lambda_{\max}(t)`$. (2) On the right: different unused indicators have covariance at most $`0`$. On the left look at the row $`i`$ under $`p_I`$. With probability $`z^I_i`$ it is free, and the rest has the law $`p_{I\cup i}`$. With probability $`p^I_{ic'}`$ it is used by $`c'\in L`$, and the rest has the law $`p_{I\cup i,c'}`$, whose free marginal at $`b`$ is at most $`\frac{z^{I\cup i}_b}{1-\theta}`$ by (1). Add. (3) We have $`R^I_{bc}=\frac{w_{bc}}{N^I}`$, where $`N^I`$ is the sum over the rows $`b'\notin I\cup b`$ of $`w_{b'c}\Pr(b'\text{ free for }L\setminus c\text{ on the rows outside }I\cup b)`$. Making the row $`i`$ free and removing it multiplies $`N^I`$ by $`1-g`$, where $`g`$ is the number of (1) for the law $`p_{I\cup b,c}`$. ∎
+*Proof.* (1) By the theorem of Helton and Vinnikov there are symmetric matrices $`X,Y`$ with $`p(v𝟏-at-be_b)=\det(v-aX-bY)`$. Then $`C_p(t,e_b)=\mathrm{tr}\,XY`$, $`Y\succeq0`$, $`\mathrm{tr}\,Y=s_b`$ and $`0\preceq X\preceq\lambda_{\max}(t)`$. (2) On the right: different unused indicators have covariance at most $`0`$. On the left look at the row $`i`$ under $`p_I`$. With probability $`z^I_i`$ it is free, and the rest has the law $`p_{I\cup i}`$. With probability $`p^I_{ic'}`$ it is used by $`c'\in L`$, and the rest has the law $`p_{I\cup i,c'}`$, whose free marginal at $`b`$ is at most $`\frac{z^{I\cup i}_b}{1-\theta}`$ by (1). Add. (3) We have $`R^I_{bc}=\frac{w_{bc}}{N^I}`$, where $`N^I`$ is the sum over the rows $`b'\notin I\cup b`$ of $`w_{b'c}\Pr(b'\text{ free for }L\setminus c\text{ on the rows outside }I\cup b)`$. Making the row $`i`$ free and removing it multiplies $`N^I`$ by $`1-g`$, where $`g`$ is the number of (1) for the law $`p_{I\cup b,c}`$. ∎
 
 Let $`U`$ be the set of the rows not used by $`K_1`$ under the child law and $`\kappa`$ its law, and $`I`$ the complement of $`U`$. Then $`z_b`$ is the sum of $`\kappa(U)z^I_b`$, and $`a_{bc}`$ the sum of $`\kappa(U)p^I_{bc}`$, over the $`U`$ that contain $`b`$, and $`\Pr(b\in U)=r_b`$. So $`\zeta_b`$ is a mean of the $`z^I_b`$, and $`\frac{x_{bc}}{\zeta_b}`$ is a mean of the $`R^I_{bc}`$. With Lemma A, for all $`|I|\le k_1`$ and $`b\notin I`$
 
@@ -106,7 +106,7 @@ K'=\frac{2(1-\rho'+S')}{\rho'(1-\frac72\theta)},\qquad g=2\theta\sqrt{\frac{(1-\
 The proof of Theorem 1 of the backward step works for $`p_I`$ with $`\theta`$ in place of $`\beta`$. So for $`|I|=k_1`$ and all $`x`$
 
 ```math
-C_{p_I}[x]\ \ge\ \lambda_0\sum_{b\in U\cap\mathcal G}(z^I_b)^2x_b^2 .\qquad\text{(2)}
+C_{p_I}[x]\ \ge\ \lambda_0\sum_{b\in U\cap 𝒢}(z^I_b)^2x_b^2 .\qquad\text{(2)}
 ```
 
 **Lemma C.** Let $`I`$ be a set of $`r-1`$ rows, $`1\le r\le k_1+1`$, and $`K_r`$ a set of at most $`k_1-r+1`$ columns of $`K_1`$. Let $`f`$ be the normalized polynomial for the injections of $`K_r\cup L`$ into the rows outside $`I`$ with the weights $`w`$, and $`g_b^c`$ the numbers as above for $`c\in L`$. Then $`\lambda_{\max}(t^c)\le\theta`$, $`0\le g_b^c\le\theta`$ and $`\sum_{c\in L}g_b^c\le\frac{K'}2`$ for every row $`b\notin I`$.
@@ -115,15 +115,15 @@ C_{p_I}[x]\ \ge\ \lambda_0\sum_{b\in U\cap\mathcal G}(z^I_b)^2x_b^2 .\qquad\text
 
 ## 4. The step of a light column
 
-Let $`j\in L`$ and $`f,f_j,s,t,C_j`$, $`b=t-u\mathbf1`$, $`Q_j=C_j[b]`$ as in the backward step for the full law of $`T`$. Let $`\kappa_j`$ be the law of the set $`U`$ of rows not used by $`K_1`$ under $`f_j`$, and $`\tau_U=t\cdot s^{I,j}`$. Then $`\sum_U\kappa_j(U)\tau_U=1`$ and $`\kappa(U)=\kappa_j(U)\tau_U`$.
+Let $`j\in L`$ and $`f,f_j,s,t,C_j`$, $`b=t-u𝟏`$, $`Q_j=C_j[b]`$ as in the backward step for the full law of $`T`$. Let $`\kappa_j`$ be the law of the set $`U`$ of rows not used by $`K_1`$ under $`f_j`$, and $`\tau_U=t\cdot s^{I,j}`$. Then $`\sum_U\kappa_j(U)\tau_U=1`$ and $`\kappa(U)=\kappa_j(U)\tau_U`$.
 
 **Lemma D.** Let $`V_j=\mathrm{Var}_{\kappa_j}(\tau_U)`$. Then $`Q_j=\sum_U\kappa_j(U)C_{p_{I,j}}[b]-V_j`$ and
 
 ```math
-\sum_U\kappa_j(U)C_{p_{I,j}}[b]\ \ge\ \frac{\lambda_0}{1+V_j}\sum_{i\in\mathcal G}z_i^2b_i^2 .
+\sum_U\kappa_j(U)C_{p_{I,j}}[b]\ \ge\ \frac{\lambda_0}{1+V_j}\sum_{i\in 𝒢}z_i^2b_i^2 .
 ```
 
-*Proof.* $`f_j=\sum\kappa_j(U)p_{I,j}`$. Since $`b\cdot s^{I,j}=\tau_U-1`$, the second derivative of $`p_{I,j}`$ at $`\mathbf1`$ in the direction $`b`$ is $`(\tau_U-1)^2-C_{p_{I,j}}[b]`$. Add; the mean of $`\tau_U-1`$ is $`0`$. For the second claim use $`C_{p_{I,j}}\succeq C_{p_I}`$, (2) and Cauchy's inequality $`z_i^2=\bigl(\sum\kappa_j\tau_U\mathbf1_{i\in U}z^I_i\bigr)^2\le\sum\kappa_j\tau_U^2\cdot\sum\kappa_j\mathbf1_{i\in U}(z^I_i)^2`$ with $`\sum\kappa_j\tau_U^2=1+V_j`$. ∎
+*Proof.* $`f_j=\sum\kappa_j(U)p_{I,j}`$. Since $`b\cdot s^{I,j}=\tau_U-1`$, the second derivative of $`p_{I,j}`$ at $`𝟏`$ in the direction $`b`$ is $`(\tau_U-1)^2-C_{p_{I,j}}[b]`$. Add; the mean of $`\tau_U-1`$ is $`0`$. For the second claim use $`C_{p_{I,j}}\succeq C_{p_I}`$, (2) and Cauchy's inequality $`z_i^2=\bigl(\sum\kappa_j\tau_U𝟏_{i\in U}z^I_i\bigr)^2\le\sum\kappa_j\tau_U^2\cdot\sum\kappa_j𝟏_{i\in U}(z^I_i)^2`$ with $`\sum\kappa_j\tau_U^2=1+V_j`$. ∎
 
 **Lemma E (the price of the free columns).** $`V_j\le\bar V=\frac{(1-q)^2}{4q}`$ and $`\sum_{j\in L}V_j\le|L|\,W`$ with
 
@@ -144,10 +144,10 @@ The law $`\kappa`$ does not depend on $`j`$. For $`c\le\frac\theta2`$ Lemma C gi
 **Proposition 3 (one step).** With $`b_1=\frac M\rho(1+S)`$, $`L_0=1-\frac23(b_1-u)_+`$ and $`c(S)=\Bigl(\frac{1+\bar V}{\lambda_0L_0}+M(1+\frac M\rho)^2\Bigr)^{-1}`$
 
 ```math
-G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2c(S)\sum_{i\in\mathcal G}\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2-\frac{V_j}2 .\qquad\text{(3)}
+G(B_T)-G(B_{T\setminus j})\ \ge\ \frac{\alpha^2}2c(S)\sum_{i\in 𝒢}\Bigl(a_{ij}-\frac{z_i}l\Bigr)^2-\frac{V_j}2 .\qquad\text{(3)}
 ```
 
-*Proof.* As for Theorem 2 of the backward step. With $`x=\frac M\rho`$ the largest root for $`f_j`$ is at most $`x+\sum_i(a_{ij}-xz_i)_+\le b_1`$, since $`a_{ij}-xz_i=r_i(x_{ij}-x\zeta_i)`$. So the first part of the step is at least $`\frac{L_0}2Q_j\ge\frac{L_0}2\bigl[\frac{\lambda_0}{1+\bar V}\sum_{\mathcal G}z_i^2b_i^2-V_j\bigr]`$. The Bernoulli part is treated row by row as before, with $`a_{ij}\le M`$ and $`\frac{a_{ij}}{z_i}\le\frac M\rho`$ in $`\mathcal G`$. ∎
+*Proof.* As for Theorem 2 of the backward step. With $`x=\frac M\rho`$ the largest root for $`f_j`$ is at most $`x+\sum_i(a_{ij}-xz_i)_+\le b_1`$, since $`a_{ij}-xz_i=r_i(x_{ij}-x\zeta_i)`$. So the first part of the step is at least $`\frac{L_0}2Q_j\ge\frac{L_0}2\bigl[\frac{\lambda_0}{1+\bar V}\sum_{𝒢}z_i^2b_i^2-V_j\bigr]`$. The Bernoulli part is treated row by row as before, with $`a_{ij}\le M`$ and $`\frac{a_{ij}}{z_i}\le\frac M\rho`$ in $`𝒢`$. ∎
 
 ## 5. The sum over all levels
 
@@ -161,21 +161,21 @@ For every level put $`c(S)=W(S)=0`$ where one of the conditions fails; there the
 a_{l'}=\alpha^2\Bigl[c_0\chi-2w\Bigl(\frac{l'}l+\frac{k_2(N-1)}{2lN}\Bigr)\Bigr],\qquad e_{l'}=\frac{\alpha^2w}l,\qquad f_{l'}=\frac{W_0+W_1\sigma}2 ,
 ```
 
-or $`a_{l'}=e_{l'}=f_{l'}=0`$ for a level that is left out. Let $`\mathcal A=\frac1{N-1}\sum a_{l'}\ge0`$, $`\mathcal E=\sum e_{l'}`$, $`\mathcal F=\sum f_{l'}`$, $`k=k_1+k_2`$, and let $`H_{K_1},H_{K_2},H_\Lambda`$ be the parts of $`H(A)`$ in the three sets of columns.
+or $`a_{l'}=e_{l'}=f_{l'}=0`$ for a level that is left out. Let $`𝒜=\frac1{N-1}\sum a_{l'}\ge0`$, $`ℰ=\sum e_{l'}`$, $`ℱ=\sum f_{l'}`$, $`k=k_1+k_2`$, and let $`H_{K_1},H_{K_2},H_\Lambda`$ be the parts of $`H(A)`$ in the three sets of columns.
 
 **Theorem 4.**
 
 ```math
-\log P(A)\ \ge\ H_{K_1}\Bigl(1-\frac{k\mathcal A}N\Bigr)-\frac{k\mathcal A}NH_{K_2}+(1-M)\mathcal A\,H_\Lambda-\Bigl(H_{K_2}+\frac{k_2}N\Bigr)\mathcal E-\mathcal F-\frac{k_1(k_1-1)}{4n(n-k_1)} .\qquad\text{(4)}
+\log P(A)\ \ge\ H_{K_1}\Bigl(1-\frac{k𝒜}N\Bigr)-\frac{k𝒜}NH_{K_2}+(1-M)𝒜\,H_\Lambda-\Bigl(H_{K_2}+\frac{k_2}N\Bigr)ℰ-ℱ-\frac{k_1(k_1-1)}{4n(n-k_1)} .\qquad\text{(4)}
 ```
 
 Zero entries are allowed, and the same holds for rows.
 
 *Proof.* *Order.* Take first $`K_1`$, then $`\Lambda`$ in a uniform random order, then $`K_2`$. $`G(A)`$ is $`G(B_{K_1})`$ plus the sum of the steps, and every step is nonnegative. Leave out the steps of $`K_2`$. As in the proof of Theorem 2 $`G(B_{K_1})\ge H_{K_1}-\frac{k_1(k_1-1)}{4n(n-k_1)}`$, by [Random partial matchings](matching.md).
 
-*One level.* Let $`D=|a_j-\frac zl|^2=D_{\mathcal G}+D_{\mathcal R}`$. By (3) and Lemma E the mean step is at least $`\frac{\alpha^2}2[c_0E\,D-c_0E\,D_{\mathcal R}-c_1E(SD)]-\frac{W_0+W_1E\,S}2`$. Let $`\bar a`$ be the mean of the light columns, $`y_c=a_c-\bar a`$, $`v_\Lambda=\sum_{c\in\Lambda}|y_c|^2`$ and $`g_h=a_h-\bar a`$ for $`h\in K_2`$. Then $`a_j-\frac zl=[y_j-\frac1l\sum_{F'}y_c]-\frac1l\sum_{K_2}g_h`$. The bracket has mean $`0`$, so $`E\,D`$ is at least its mean square, which is $`\frac{\chi v_\Lambda}{N-1}`$ by sampling without replacement.
+*One level.* Let $`D=|a_j-\frac zl|^2=D_{𝒢}+D_{ℛ}`$. By (3) and Lemma E the mean step is at least $`\frac{\alpha^2}2[c_0E\,D-c_0E\,D_{ℛ}-c_1E(SD)]-\frac{W_0+W_1E\,S}2`$. Let $`\bar a`$ be the mean of the light columns, $`y_c=a_c-\bar a`$, $`v_\Lambda=\sum_{c\in\Lambda}|y_c|^2`$ and $`g_h=a_h-\bar a`$ for $`h\in K_2`$. Then $`a_j-\frac zl=[y_j-\frac1l\sum_{F'}y_c]-\frac1l\sum_{K_2}g_h`$. The bracket has mean $`0`$, so $`E\,D`$ is at least its mean square, which is $`\frac{\chi v_\Lambda}{N-1}`$ by sampling without replacement.
 
-*Rows with little free mass.* By Jensen's inequality $`(a_{ij}-\frac{z_i}l)^2\le\frac1l\sum_{c\in F}(a_{ij}-a_{ic})^2`$. For a pair $`j,c`$ of light columns the conditional law of $`F'`$ is within one exchange of $`F''`$, and an exchange changes every $`\zeta_i`$ by at most $`M`$. For $`c\in K_2`$ the only condition is $`j\in L`$, again one exchange. The mean of $`|a_j-a_c|^2`$ is $`\frac{2v_\Lambda}{N-1}`$ for light $`c`$ and $`\frac{v_\Lambda}N+|g_c|^2`$ for $`c\in K_2`$. So $`E\,D_{\mathcal R}\le\frac\pi lQ`$ and $`E(SD)\le\frac\sigma lQ`$ with $`Q=\frac{2l'v_\Lambda}{N-1}+\frac{k_2v_\Lambda}N+\sum_{K_2}|g_h|^2`$. Finally $`\sum_{K_2}|g_h|^2\le\sum_{K_2}|a_h|^2+\frac{k_2}N\le2H_{K_2}+\frac{2k_2}N`$. Together the mean step is at least $`\frac{v_\Lambda}{2(N-1)}a_{l'}-e_{l'}(H_{K_2}+\frac{k_2}N)-f_{l'}`$.
+*Rows with little free mass.* By Jensen's inequality $`(a_{ij}-\frac{z_i}l)^2\le\frac1l\sum_{c\in F}(a_{ij}-a_{ic})^2`$. For a pair $`j,c`$ of light columns the conditional law of $`F'`$ is within one exchange of $`F''`$, and an exchange changes every $`\zeta_i`$ by at most $`M`$. For $`c\in K_2`$ the only condition is $`j\in L`$, again one exchange. The mean of $`|a_j-a_c|^2`$ is $`\frac{2v_\Lambda}{N-1}`$ for light $`c`$ and $`\frac{v_\Lambda}N+|g_c|^2`$ for $`c\in K_2`$. So $`E\,D_{ℛ}\le\frac\pi lQ`$ and $`E(SD)\le\frac\sigma lQ`$ with $`Q=\frac{2l'v_\Lambda}{N-1}+\frac{k_2v_\Lambda}N+\sum_{K_2}|g_h|^2`$. Finally $`\sum_{K_2}|g_h|^2\le\sum_{K_2}|a_h|^2+\frac{k_2}N\le2H_{K_2}+\frac{2k_2}N`$. Together the mean step is at least $`\frac{v_\Lambda}{2(N-1)}a_{l'}-e_{l'}(H_{K_2}+\frac{k_2}N)-f_{l'}`$.
 
 *From $`v_\Lambda`$ to $`H_\Lambda`$.* Let $`s_i`$ be the mass of $`K_1\cup K_2`$ in the row $`i`$. Then $`\sum_i\sum_{c\in\Lambda}(a_{ic}-\frac1n)^2=v_\Lambda+\frac1N\sum_i(s_i-\frac kn)^2`$, and the last sum is at most $`2k(H_{K_1}+H_{K_2})`$ by Cauchy's inequality. As $`a_{ic}\le M`$, $`H_\Lambda\le\frac1{2(1-M)}\sum(a_{ic}-\frac1n)^2`$. So $`v_\Lambda\ge2(1-M)H_\Lambda-\frac{2k}N(H_{K_1}+H_{K_2})`$. Add all levels.
 
