@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-*Version of 26 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude and OpenAI Codex. The proofs are written proofs with computer checks. No mathematician has reviewed them yet, and they are not checked in a proof assistant.*
+*Version of 27 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude and OpenAI Codex. The proofs are written proofs with computer checks. No mathematician has reviewed them yet, and they are not checked in a proof assistant.*
 
 ## 0.1 The question
 
@@ -40,7 +40,7 @@ P(t)\ \le\ 1+t\,(P(1)-1)\qquad(0\le t\le\tfrac12).
 
 ## 0.2 Results
 
-**Theorem 1.** (LW) holds for every order $`n\ge100`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md) for $`n\ge4300`$, [part 10](part10_orders_100_to_4299.md) for $`100\le n\le4299`$)
+**Theorem 1.** (LW) holds for every order $`n\ge47`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. ([Part 6](part6_large_orders.md) for $`n\ge4300`$, [part 10](part10_orders_100_to_4299.md) for $`100\le n\le4299`$, [part 11](part11_orders_81_to_99.md) for $`81\le n\le99`$, [part 12](part12_orders_47_to_80.md) for $`47\le n\le80`$)
 
 **Theorem 2.** (LW) holds for the orders $`n=6,7,8,9,10,11`$, for all doubly stochastic $`A`$ and all $`0\le t\le\frac12`$. For $`n\le10`$, more exactly,
 
@@ -100,7 +100,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 | Large entries in many rows and columns, in separate places, under conditions on the other entries | $`n\ge300`$ |
 | An arbitrary square block of up to $`\frac n{10}`$ rows and columns, from order 1000 on up to $`\frac n5`$, with conditions on the rest | $`n\ge160`$ |
 
-**Still open** is the inequality for general matrices of the orders $`12\le n\le99`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the classes of Theorem 5.
+**Still open** is the inequality for general matrices of the orders $`12\le n\le46`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the first six classes of Theorem 5, in the ranges given there.
 
 ## 0.3 What was known
 
@@ -110,7 +110,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 - **All large orders, without a value for “large”:** C. Davis [Da], 21 November 2026. The same author states the inequality for all orders and $`0\le t\le\frac1{32}`$, 12 December 2026. We have not checked these texts.
 - **Special matrices:** positive semidefinite matrices, and more generally normal matrices with eigenvalues in a small sector (Kopotun [Ko], 1996), matrices with at most two nonzero entries in every row and column (W. Li [Li], 2026), and matrices with $`\mathrm{per}\,A\ge2^{2-n}`$ ([Ca], 2026). The abstract of [US2], 2023, says that the conjecture is proved for order 6. The theorem in the text, Theorem 2.2, has extra conditions on $`A`$ and covers only $`t\le.2164`$.
 
-New here are Theorem 1, with an explicit size from which all orders are settled, Theorem 2 with the orders 6 to 11, Theorem 3, Theorem 4 and Theorem 5. "New" means that, in our searches up to 26 December 2026, we found no earlier proof. [Dates and searches](HISTORY.md#what-can-be-credited-to-this-work). If you know of an earlier proof of a part that we mark as new, please tell us.
+New here are Theorem 1, with an explicit size from which all orders are settled, Theorem 2 with the orders 6 to 11, Theorem 3, Theorem 4 and Theorem 5. "New" means that, in our searches up to 27 December 2026, we found no earlier proof. [Dates and searches](HISTORY.md#what-can-be-credited-to-this-work). If you know of an earlier proof of a part that we mark as new, please tell us.
 
 ## 0.4 Two inequalities that give all t
 
@@ -202,7 +202,9 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 
 **The classes in between.** For each class the permanent of $`A`$ is bounded from below, and the bound is compared with a number that is [enough](proofs/enough.md) for all $`t`$. Most of these bounds use the [entropy score](proofs/score.md): the largest entropy of a random permutation whose row to column probabilities are $`A`$.
 
-**Large orders.** The zone between the two is closed for $`n\ge100`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. The columns with the largest shares of $`H(A)`$ come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. The number of first columns depends on the matrix. For $`n\ge4300`$ the losses are small enough. For $`100\le n\le4299`$ the same random order is used with a sharper bound for the gains. It holds for every set of columns and depends only on the squared lengths of the columns. What remains are inequalities in one variable for each order.
+**Large orders.** The zone between the two is closed for $`n\ge47`$. The permanent of $`A`$ is bounded below by the entropy of a random permutation whose row to column probabilities are $`A`$. The columns with the largest shares of $`H(A)`$ come first, and the others are revealed one at a time in random order. A bound for the covariance of the rows that are not used yet shows how much each step adds on average. The number of first columns depends on the matrix. For $`n\ge4300`$ the losses are small enough. For $`100\le n\le4299`$ the same random order is used with a sharper bound for the gains. It holds for every set of columns and depends only on the squared lengths of the columns. What remains are inequalities in one variable for each order.
+
+**The orders 47 to 99.** For $`81\le n\le99`$ this bound is made sharper with the exact overlap of the columns, and with the mean and the variance of its terms under the random order. For $`47\le n\le80`$ a smaller lower bound for $`\mathrm{per}\,A`$ is shown to be enough: the terms of degree 3, 4 and 5 of $`P_A(t)`$ are bounded together, and the bound for the matching polynomial has two constants instead of one.
 
 ## 0.7 What a reader has to trust
 
@@ -210,7 +212,7 @@ The bound $`\ell(n,H)`$ rises with $`n`$ for fixed $`H`$.
 - **Theorem 3.** T1 to T3, the negative dependence of balls in boxes [JP, DR], exact certificates for the matching bound, and sums evaluated in floating point with a safety margin. The convexity close to $`J`$ ([Proposition 5.11](part5_near_J.md#57-convexity-close-to-j)) also needs the inequality of Carlen, Lieb and Loss [CLL], two bounds of Y. Lavi [Lavi, Lemmas 3.1 and 3.2] and exact certificates. Beyond order 1000 also the theorem of Heilmann and Lieb [HL].
 - **Theorem 4.** Banach's theorem [Ba], the inequality of Carlen, Lieb and Loss [CLL] for permanents, and exact certificates.
 - **Theorem 5.** Theorems 3 and 4, the square Bethe bound T3, and for each class the arguments on its page. Many scalar comparisons are done with fractions or intervals, some with floating point and a safety margin. Each page says which. For three or four different rows also the negative association of real stable laws [BBL].
-- **Theorem 1.** Theorems 3 and 4 and the arguments in part 6 and part 10. For the orders 100 to 4,299 also a computation in floating point, with a bound for every rounding, by two separately written programs.
+- **Theorem 1.** Theorems 3 and 4 and the arguments in part 6, part 10, part 11 and part 12. For the orders 100 to 4,299 also a computation in floating point, with a bound for every rounding, by two separately written programs. For the orders 81 to 99 also a computation in floating point by two separately written programs, with margins that come from counting the operations ([section 11.9](part11_orders_81_to_99.md#119-the-computation)). For the orders 47 to 80 the same kind of computation, sums and integrals in floating point with a safety margin, and two more certificates that are checked with whole numbers ([section 12.10](part12_orders_47_to_80.md#1210-the-computation)).
 
 Every proof was read by a second agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. [What was recomputed, what was not, and how to repeat it](VERIFY.md)
 

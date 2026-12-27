@@ -1,0 +1,35 @@
+check.py controls (run before the orders 47 to 57 were added, with the same functions)
+
+0. the list as it is, some regions: must be certified
+order 70, part 5 of 20: CERTIFIED, 36 cells, smallest bound 0.000113, 6268 intervals, cover complete, 62 s
+1. one cell is left out: must be refused
+order 70, part 5 of 20: REFUSED, 3 cells, smallest bound 0.003728, 156 intervals, cover v [2.2, 2.93], H [0.9, 1.47], m = 3, share from 0.0658 to 1.0000, 22 s
+2. one region is left out: must be refused
+order 70, part 5 of 20: REFUSED, 3 cells, smallest bound 0.004784, 146 intervals, cover v from 0.700 to 0.770, H from 0.425, 24 s
+3. the list of order 70 for order 64: must be refused
+order 64, part 5 of 20: REFUSED (15 cells not positive, the worst: v [1.4, 1.7], H [0.9, 1.47], m [7, 8], share [0.205881, 1.0]), 36 cells, smallest bound -0.172932, 7242 intervals, cover v from 0.372 to 0.377, H from 0.186, 66 s
+4. every new line is made smaller by .001: must be refused
+order 70, part 5 of 20: REFUSED (30 cells not positive, the worst: v [0.54, 0.58], H [0.1885, 0.3], m [9, 10], share [0.443348, 1.0]), 36 cells, smallest bound -0.244045, 9970 intervals, cover complete, 66 s
+5. .02 more is needed: must be refused
+order 70, part 5 of 20: REFUSED (7 cells not positive, the worst: v [0.77, 0.85], H [0.425, 0.6], m [3, 3], share [0.151259, 1.0]), 36 cells, smallest bound -0.084645, 14970 intervals, cover complete, 65 s
+6. a negative weight: must be refused
+REFUSED: a weight is negative
+controls as expected: True
+
+second.py controls (run before the orders 47 to 57 were added, with the same functions)
+
+0. the list as it is, some regions: must be certified
+order 70, part 5 of 20: CERTIFIED, 36 cells, smallest bound 0.000372, 5286 intervals, cover complete, 50 s
+1. one cell is left out: must be refused
+order 70, part 5 of 20: REFUSED (0 cells not positive), 3 cells, smallest bound 0.006306, 263 intervals, cover NOT COMPLETE ('m', 9, [2.2, 2.93], [0.9, 1.47], 0.19746465138956606), 34 s
+2. one region is left out: must be refused
+order 70, part 5 of 20: REFUSED (0 cells not positive), 3 cells, smallest bound 0.006306, 258 intervals, cover NOT COMPLETE ('H', 0.7, 0.77, 0.425), 43 s
+3. the list of order 70 for order 64: must be refused
+order 64, part 5 of 20: REFUSED (7 cells not positive), 12 cells, smallest bound -0.095181, 3637 intervals, cover NOT COMPLETE ('H', 0.372, 0.377, 0.186), 1332 s
+4. every lambda is 3 % larger than in the gain: must be refused
+order 70, part 5 of 20: REFUSED (15 cells not positive), 18 cells, smallest bound -0.113865, 8381 intervals, cover complete, 1365 s
+5. .02 more is needed: must be refused
+order 70, part 5 of 20: REFUSED (5 cells not positive), 18 cells, smallest bound -0.055481, 7441 intervals, cover complete, 1143 s
+6. a weight is negative: must be refused
+REFUSED: a line is not allowed
+controls as expected: True

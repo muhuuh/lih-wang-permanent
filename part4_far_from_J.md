@@ -199,7 +199,7 @@ with a small slack $`\delta`$, $`\delta=10^{-5}`$ for each single order. For all
 
 The steps depend only on $`n`$ and $`K`$. The program checks the condition for every order from $`8`$ to $`1000`$, and for all $`n\ge60`$, $`n\ge100`$, $`n\ge300`$ and $`n\ge1000`$ at once, at $`K=.05,.10,\dots,2.30`$. It always holds, after at most $`12`$ steps. At every other value of $`K`$ that is used, the condition is checked there.
 
-So for matrices between the two zones one lower bound for $`\mathrm{per}\,A`$ is enough. [Which lower bound is enough](proofs/enough.md) makes this explicit and sharpens it.
+So for matrices between the two zones one lower bound for $`\mathrm{per}\,A`$ is enough. [Which lower bound is enough](proofs/enough.md) makes this explicit and sharpens it. [Section 12.5](part12_orders_47_to_80.md#125-far-from-j-with-two-constants) has a version of Theorem 4.1 with two constants, one for the squares of the entries and one for the rest of the entropy.
 
 ## 4.9 The checks
 

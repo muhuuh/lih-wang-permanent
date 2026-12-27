@@ -8,7 +8,7 @@ Let $`A`$ be doubly stochastic of order $`n`$, $`B=A-J`$, $`v=\sum b_{ij}^2`$, $
 H=H(A)=\sum_{i,j}h(a_{ij})-n^2h(\tfrac1n),\qquad h(x)=x+(1-x)\log(1-x) .
 ```
 
-This page shows for which numbers $`c`$ a bound $`\log P_A(1)\ge cH(A)`$ proves (LW) for $`A`$ and all $`0\le t\le\frac12`$. The numbers are used in [part 6](../part6_large_orders.md) and in most of the [special classes](../part7_classes.md).
+This page shows for which numbers $`c`$ a bound $`\log P_A(1)\ge cH(A)`$ proves (LW) for $`A`$ and all $`0\le t\le\frac12`$. The numbers are used in [part 6](../part6_large_orders.md), [part 10](../part10_orders_100_to_4299.md), [part 11](../part11_orders_81_to_99.md), [part 12](../part12_orders_47_to_80.md) and in most of the [special classes](../part7_classes.md).
 
 ## 1. The midpoint is enough
 
@@ -105,6 +105,8 @@ Then $`\rho(z)\le\frac H{rv}`$ and $`z\le\sqrt v`$. If $`P_A(1)-1\ge F(v,z)`$, t
 The right side increases with $`w`$, also for negative $`z`$, since $`z\ge-\frac1{n-1}`$. At $`w=1`$ it is $`F(v,z)`$. With $`w=2t`$ we get $`P_A(t)-1\le tF(v,z)\le t(P_A(1)-1)`$. ∎
 
 **As a function of H alone.** Let $`L(H)`$ be the logarithm of $`1+\max F(v,z)`$, where $`v`$ runs over all values with $`H\le rv\rho(\min(1,\sqrt v))`$ and $`v\le2H`$, and $`z=\min(\sqrt v,\rho^{-1}(\frac H{rv}))`$. If $`\log P_A(1)\ge L(H(A))`$, then (LW) holds for $`A`$ and all $`t`$. The function $`L`$ does not fall: let $`H \lt H'`$ and let $`v`$ be admissible for $`H`$. If $`v`$ is admissible for $`H'`$, then $`z`$ is at least as large there. If not, $`v`$ is smaller than the least admissible value $`v'`$ for $`H'`$, and $`F(v,\sqrt v)\le F(v',\sqrt{v'})`$. So for all $`A`$ with $`H_1\le H(A)\le H_2`$ the bound $`\log P_A(1)\ge cH(A)`$ with $`c=L(H_2)/H_1`$ is enough, and an interval of $`H`$ is covered by finitely many cells.
+
+**If** $`v`$ **is known too,** a smaller number is enough. [Section 11.7](../part11_orders_81_to_99.md#117-less-is-enough-if-v-is-known) treats the largest entry of $`B`$ separately and has a sharper bound for $`\gamma_4`$. [Section 12.4](../part12_orders_47_to_80.md#124-one-bound-for-three-orders) bounds $`\gamma_3,\gamma_4`$ and $`\gamma_5`$ together, and [section 12.8](../part12_orders_47_to_80.md#128-the-two-bounds-together) has a sharper form of the bound for the whole integral.
 
 ## 5. One constant for every order from 1000 up
 

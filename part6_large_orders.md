@@ -12,7 +12,7 @@ Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be
 
 **Theorem 1 for** $`n\ge4300`$. (LW) holds for every $`n\ge4300`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
 
-There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. The orders from 100 to 4,299 follow in [part 10](part10_orders_100_to_4299.md) with a sharper bound. This page does not use part 10.
+There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10 says which parts are computed and with which rounding. The orders from 100 to 4,299 follow in [part 10](part10_orders_100_to_4299.md) with a sharper bound, the orders 81 to 99 in [part 11](part11_orders_81_to_99.md), and the orders 47 to 80 in [part 12](part12_orders_47_to_80.md). This page does not use these parts.
 
 **Plan.** Matrices close to $`J`$ and matrices far from $`J`$ are covered by Propositions 1 and 2. In between it is enough to prove $`\log(\mathrm{per}\,A/\mathrm{per}\,J)\ge .6221\,H(A)`$, where $`H`$ is a relative entropy defined below (Proposition 3). The left side is at least the *score* $`G(A)`$, which is computed from the random permutation with the largest entropy whose probabilities are $`A`$.
 

@@ -152,6 +152,10 @@ single_orders.py 671 1000
     ALL CONSTANTS CONFIRMED
 requirement.py
     written requirement.json 903 orders
+requirement.py 81 99
+    written requirement_81_99.json 19 orders
+requirement.py 47 80
+    written requirement_47_80.json 34 orders
 
 programs/classes
 
@@ -242,6 +246,40 @@ check.py controls
     controls as expected: True
 second.py all 1/8 to 8/8
     4200 orders, 488478 cells, smallest room 0.000692 (order 105), all certified: True
+
+programs/orders81to99
+
+check.py 81 99 1/3 to 3/3
+    part 1 of 3: 19 orders, 3807 cells, all certified: True
+    part 2 of 3: 19 orders, 3803 cells, all certified: True
+    part 3 of 3: 19 orders, 3792 cells, all certified: True
+check.py controls
+    controls as expected: True
+second.py 81 99 1/3 to 3/3
+    part 1 of 3: 19 orders, 3807 cells, all certified: True
+    part 2 of 3: 19 orders, 3803 cells, all certified: True
+    part 3 of 3: 19 orders, 3792 cells, all certified: True
+second.py controls
+    controls as expected: True
+
+programs/orders47to80
+
+certificate_a.py
+    cover [1/5,13/20] gap False RESULT True
+certificate_b.py
+    cover [1/4,13/20] gap False RESULT True
+certificate_a_second.py
+    ALL OK 0 18
+certificate_b_second.py
+    ALL OK 0 16
+check.py, one order after the other (see verification/orders47to80)
+    34 orders, 26184 cells, all certified: True
+check.py controls
+    controls as expected: True
+second.py, one order after the other (see verification/orders47to80)
+    34 orders, 26184 cells, all certified: True
+second.py controls
+    controls as expected: True
 
 programs/few_rows
 

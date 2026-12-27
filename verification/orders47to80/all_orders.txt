@@ -1,0 +1,40 @@
+One line for each order: cells, start of the sha256 of parameters/order_n.json, and the smallest bound in the complete run of
+check.py and of second.py with the files as they stand in this folder. Both programs certified every cell of all 34 orders.
+The programs stop in a cell as soon as its bound is larger than .00001 (check.py) or .0001 (second.py, only one cell of the order 48 stays below), so these numbers do not show how much room is left.
+
+order  cells  sha256            check.py  second.py
+   47   2335  b714f8dbbfd6c4e1  0.000013  0.000100
+   48   1576  7378b5bc15a2cb19  0.000011  0.000065
+   49   1165  2bd0ff86a3fb3d59  0.000012  0.000104
+   50   1000  bcd2611b892fca15  0.000014  0.000102
+   51   1116  a9f52339bf1a21f5  0.000012  0.000102
+   52   1011  f9500fbe56d655da  0.000037  0.000100
+   53    938  c5117cfc961eab99  0.000012  0.000104
+   54    890  fbeca549a177a90c  0.000011  0.000102
+   55    871  9fafae96a86da5cd  0.000011  0.000103
+   56    868  74a442cc5e69fb65  0.000042  0.000106
+   57    698  4c255faed71ba043  0.000058  0.000115
+   58    686  56bcb5508b04b0c7  0.000025  0.000108
+   59    645  3a75acf39d0d759c  0.000015  0.000107
+   60    628  d4da46182f421390  0.000021  0.000104
+   61    630  17a28027b08a7619  0.000012  0.000111
+   62    746  00311a14e2bbcec8  0.000018  0.000117
+   63    701  76c05335ffcdc61e  0.000023  0.000103
+   64    643  74a57caecb7fc77d  0.000018  0.000125
+   65    620  24c0e1d23bcfb4cb  0.000069  0.000101
+   66    587  b0af995d7ee50179  0.000013  0.000104
+   67    577  d7ac9ff98c41be93  0.000011  0.000137
+   68    560  8c605b3dbe276094  0.000017  0.000101
+   69    579  1dc2fcda8af4f664  0.000013  0.000116
+   70    541  2d2630fcd88ae6ec  0.000043  0.000105
+   71    544  f0fa3344c7dd492e  0.000092  0.000195
+   72    543  a1afd642958365c6  0.000042  0.000141
+   73    546  c46d55202c5d295c  0.000077  0.000164
+   74    550  1b53ccfa06119133  0.000123  0.000134
+   75    558  868b9e07bd396189  0.000011  0.000117
+   76    558  fddb03e2726ebad7  0.000137  0.000113
+   77    558  7db7b703c4067a67  0.000067  0.000131
+   78    562  d0cbb47495aad5b3  0.000159  0.000158
+   79    562  635e6833496a9eb2  0.000020  0.000127
+   80    592  abbebb484d1cec42  0.000105  0.000171
+sum    26184

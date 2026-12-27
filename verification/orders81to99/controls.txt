@@ -1,0 +1,37 @@
+check.py controls
+
+0. the list as it is, every 40th cell: must be certified
+order 90, part 1 of 40: CERTIFIED, 15 cells, smallest bound 0.001752, 2282 intervals, cover complete, 20 s
+1. one cell is left out: must be refused
+order 90, part 1 of 40: REFUSED, 15 cells, smallest bound 0.001752, 2282 intervals, cover v [2.2, 2.93], H [0.9, 1.47], m = 3, share from 0.0512 to 1.0000, 19 s
+2. one region is left out: must be refused
+order 90, part 1 of 40: REFUSED, 15 cells, smallest bound 0.002235, 1898 intervals, cover v from 0.640 to 0.700, H from 0.425, 16 s
+3. the list of order 90 for order 82: must be refused
+order 82, part 1 of 10: REFUSED (16 cells not positive, the first bad one or the worst: v [0.42, 0.46], H [0.3, 0.425], m [5, 6], share [0.241544, 1.0]), 60 cells, smallest bound -0.911262, 9590 intervals, cover complete, 54 s
+4. every new line is made smaller by .001: must be refused
+order 90, part 1 of 10: REFUSED (25 cells not positive, the first bad one or the worst: v [0.58, 0.64], H [0.185, 0.3], m [14, 16], share [0.607637, 1.0]), 60 cells, smallest bound -1.242827, 9774 intervals, cover complete, 53 s
+5. a new line with w below 1/2: must be refused
+REFUSED: a new line is not allowed
+controls as expected: True
+
+second.py controls
+
+0. the list as it is, every 40th cell: must be certified
+order 90, part 1 of 40: CERTIFIED, 15 cells, smallest bound 0.000244, 2050 intervals, cover complete, 20 s
+1. one cell is left out: must be refused
+order 90, part 1 of 40: REFUSED (0 cells not positive), 15 cells, smallest bound 0.000244, 2050 intervals, cover NOT COMPLETE ('m', 11, [2.2, 2.93], [0.9, 1.47], 0.18771331058020477), 3 s
+2. one region is left out: must be refused
+order 90, part 1 of 40: REFUSED (0 cells not positive), 15 cells, smallest bound 0.000244, 1997 intervals, cover NOT COMPLETE ('H', 0.64, 0.7, 0.425), 7 s
+3. the list of order 90 for order 82: must be refused
+order 82, part 1 of 10: REFUSED (15 cells not positive), 60 cells, smallest bound -0.382802, 8427 intervals, cover complete, 34 s
+4. every lambda is 3 % larger in the lines, but not in the gain: must be refused
+order 90, part 1 of 10: REFUSED (20 cells not positive), 60 cells, smallest bound -0.527713, 9198 intervals, cover complete, 27 s
+5. .02 more is needed: must be refused
+order 90, part 1 of 10: REFUSED (12 cells not positive), 60 cells, smallest bound -0.293248, 14222 intervals, cover complete, 37 s
+6. a w below 1/2 with the heavy columns first: must be refused
+REFUSED: a parameter is not allowed
+7. pair 0 at the level 2: must be refused
+REFUSED: a parameter is not allowed
+8. a negative kappa: must be refused
+REFUSED: a parameter is not allowed
+controls as expected: True

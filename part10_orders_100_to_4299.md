@@ -12,7 +12,7 @@ Let $`J`$ be the $`n\times n`$ matrix with all entries $`1/n`$, and let $`A`$ be
 
 **Theorem 10.1.** (LW) holds for every order $`100\le n\le4299`$, every doubly stochastic $`A`$ of order $`n`$ and every $`0\le t\le\frac12`$.
 
-Together with [part 6](part6_large_orders.md) this proves (LW) for **every order from 100 up**. There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10.10 says what is computed and with which rounding.
+Together with [part 6](part6_large_orders.md) this proves (LW) for **every order from 100 up**. [Part 11](part11_orders_81_to_99.md) adds the orders 81 to 99 with sharper estimates, and [part 12](part12_orders_47_to_80.md) the orders 47 to 80. This page does not use these parts. There is no condition on the entries, and zeros are allowed. The proof is computer-assisted. Section 10.10 says what is computed and with which rounding.
 
 **Plan.** As in part 6 we bound $`\log(\mathrm{per}\,A/\mathrm{per}\,J)`$ from below by the entropy score. Start with $`J`$ and put in the columns of $`A`$ one after the other, in random order. The columns that are not yet put in are *free* and are replaced by their average. The score never falls, and the gain of a step grows with one number $`F_h\in[0,1]`$ for the new column $`h`$. So we need a lower bound for the sum of these numbers.
 
@@ -527,7 +527,7 @@ It also checks that $`\lambda\ge0`$, $`0\le\vartheta\lt1`$, $`0\le\pi\le1`$, $`�
 
 **The inputs.** The numbers $`V_1(n)`$ were computed with whole numbers and fractions. The numbers $`H_1(n)`$ and the functions $`\mathrm{need}`$ rest on sums in double precision with a safety margin, see [part 4](part4_far_from_J.md) and [Which lower bound is enough](proofs/enough.md).
 
-**Why the proof stops at 100.** Every step of the proof loses a little, and for smaller orders fewer steps are left to pay for it. Just above order 100 the smallest values are only just positive (0.00045 at order 105). The cells with the smallest values have about 5 to 13 heavy columns, with squared lengths above $`\frac3n`$ to $`\frac5n`$, and $`v`$ between .5 and 1.
+**Why the proof stops at 100.** Every step of the proof loses a little, and for smaller orders fewer steps are left to pay for it. Just above order 100 the smallest values are only just positive (0.00045 at order 105). The cells with the smallest values have about 5 to 13 heavy columns, with squared lengths above $`\frac3n`$ to $`\frac5n`$, and $`v`$ between .5 and 1. In [part 11](part11_orders_81_to_99.md) some of the losses become smaller, and the proof reaches the order 81. In [part 12](part12_orders_47_to_80.md) a smaller lower bound for the permanent is enough, and the proof reaches the order 47.
 
 The proof uses these published theorems: Brändén's inequality for real stable polynomials of degree at most 1 in every variable [[Br](part0_intro.md#references)], the preservation of real stability under derivatives in nonnegative directions [[Wa](part0_intro.md#references)], and the theorems that are listed at the end of [part 6](part6_large_orders.md#10-what-is-computed-and-with-which-rounding) for the inputs of section 10.2.
 

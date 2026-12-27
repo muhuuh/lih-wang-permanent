@@ -14,19 +14,36 @@
 | Repeat the part near J | [Near J](#near-j) |
 | Repeat the large orders | [Large orders](#large-orders), 27 minutes |
 | Repeat the orders 100 to 4,299 | [Orders 100 to 4,299](#orders-100-to-4299), about 14 and 7 minutes for the two programs with 8 parts side by side |
+| Repeat the orders 81 to 99 | [Orders 81 to 99](#orders-81-to-99), about 31 and 27 minutes for the two programs with 3 parts side by side |
+| Repeat the orders 47 to 80 | [Orders 47 to 80](#orders-47-to-80), for one order about 5 to 25 minutes with the first program and 9 to 50 minutes with the second one, in one process |
 | Repeat the case of four different rows | [Four different rows](#four-different-rows), 7 minutes |
 | Repeat the classes in between | [The classes](#the-classes-in-between), most of them in seconds |
 | See what comes next | [Still to do](#still-to-do) |
 
 ## What was checked
 
-**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. The proof for the large orders was read in parts, by different agents: the start (Lemma 5) with an earlier version, Lemma 6, the second bound of Lemma 9, the bound for a single step and its average (Lemmas 7 to 10), and the average again with the sum over all steps and the choice of the number of first columns (sections 7 to 9). A further agent read the whole of part 6 in the version for 10,400. Three estimates are new since then: the bound 2W and the smaller budget in Lemma 6, and the price of a row (Lemma P). Each of them, with its use in Lemmas 8 and 10, was derived again by two agents. One of them also gave the bounds (6.2) and (6.3) their present form and wrote the programs for section 9. The other one, a Claude agent too, worked independently. It proved the 254 rows of the table by a second method, computed the number R at 300 random places with a third program, and checked the step from the order 4,300 to all larger orders. It found no error. After that, another agent derived every step of part 6 again from the page as it stands here and read the programs for section 9 line by line. It found no error either. All these programs evaluate the same formulas. The proof for the orders 100 to 4,299 (part 10) was read by two agents. The first derived the bound for every set of columns from the notes of its author. The second derived every step from the page as it stands here and compared the page with the first program. It also tested the formulas on small matrices, where the permanents can be computed exactly, and found no violation. The second program was written by another agent from the page, the notes for the first program and the format of the parameter files. It did not open the first program. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
+**The texts.** Every proof was read by a second AI agent that had not written it. It derived the steps again and recomputed the main numbers with its own programs. Result 1 had several readers:
+
+| Orders | Who read what |
+|---|---|
+| From 4,300 up, [part 6](part6_large_orders.md) | Different agents read the single steps. The three newest estimates are the bound 2W and the smaller budget in Lemma 6, and the price of a row (Lemma P). Each of them, with its use in Lemmas 8 and 10, was derived again by two agents. One of the two also wrote the programs for section 9. The other one worked independently: it proved the 254 rows of the table by a second method, computed the number R at 300 random places with a third program, and checked the step from the order 4,300 to all larger orders. After that, another agent derived every step again from the finished page and read the programs for section 9 line by line. All these programs evaluate the same formulas. |
+| 100 to 4,299, [part 10](part10_orders_100_to_4299.md) | One agent derived the bound for every set of columns from the notes of its author. Another one derived every step from the finished page, compared the page with the first program and tested the formulas on small matrices, where the permanents can be computed exactly. A third agent wrote the second program from the page, the notes for the first program and the format of the parameter files. It did not open the first program. |
+| 81 to 99, [part 11](part11_orders_81_to_99.md) | Two agents derived the new steps from the notes of their author, each one a part of them. One of the two also wrote the second program from these notes. From the first program it took only the meaning of the numbers in the parameter files. The formulas were tested on small matrices by full enumeration, and on random matrices up to order 99. After that, another agent derived every step again from the finished page, read both programs line by line, repeated the order 81 with both and tested the formulas with programs of its own. |
+| 47 to 80, [part 12](part12_orders_47_to_80.md) | One agent derived the new steps from the notes of their author, checked both certificates with programs of its own and wrote the second program from the statements. Another one derived every step once more, wrote the page and the present form of the first program, and tested the statements on 400 random matrices of the orders 5 to 10 and the numbers of both programs on 73 random matrices of the orders 10 to 12, all with exact permanents. After that, a third agent derived every step again from the finished page and compared all programs with the text. It repeated the orders 47, 48 and 53 with both programs, the orders 49 and 50 with the second one and all four programs for the certificates. It also tested the statements with programs of its own, among them 600 exact permanents of the orders 47 to 80. Its remarks on the wording are taken over. |
+
+No test found a violation. The last readers of the parts 6, 11 and 12 found no error in the proofs. The last reader of part 10 asked for four small corrections in the text. They are made, and no statement and no number changed. Every reader took the earlier results that a proof uses as given, and most of the proofs of the published theorems were not read again.
 
 **What the programs check.** They check identities between polynomials, inequalities between numbers, and tables. The reasoning around them is written text.
 
 **What nobody has checked yet.** The proofs are not checked in Lean or another proof assistant, and no mathematician has reviewed them.
 
-**The arithmetic.** The certificates and all identities are checked with whole numbers and fractions. The numbers R in section 9 of part 6 and the table for the price of a row are computed with whole numbers, and every step is rounded in the safe direction. Floating point only proposes constants there, and the program checks that they are allowed. A second program repeats the comparisons in floating point, with every step rounded in the safe direction. The inequalities for the orders 100 to 4,299 are checked in floating point by two separately written programs with the same parameters. The first one rounds every step in the safe direction, the second one carries a bound for the rounding error. Four places use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), the sizes of the groups for [four different rows](#four-different-rows), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
+**The arithmetic.**
+
+- **Identities and certificates:** whole numbers and fractions. The two new certificates for the matching polynomial in part 12 have two programs each. One of these four programs also uses floating point, with a proved bound for the rounding error.
+- **From order 4,300 up:** the numbers R in section 9 of part 6 and the table for the price of a row are computed with whole numbers, and every step is rounded in the safe direction. Floating point only proposes constants there, and the program checks that they are allowed. A second program repeats the comparisons in floating point, with every step rounded in the safe direction.
+- **Orders 100 to 4,299:** floating point, two separately written programs with the same parameters. The first one rounds every step in the safe direction, the second one carries a bound for the rounding error.
+- **Orders 47 to 99:** floating point, two separately written programs with the same parameters. Here not every step is rounded in the safe direction. The first program does this for the functions of the squared length and subtracts a fixed margin in the functions of a second variable. The second program works with fixed margins only. The margins come from counting the operations, see [section 11.9](part11_orders_81_to_99.md#119-the-computation). For the orders 47 to 80 each program also computes, with its own method and a safety margin, the numbers that are enough for all t, see [section 12.10](part12_orders_47_to_80.md#1210-the-computation).
+- **Four other places** use floating point numbers with a safety margin: the sums behind H₁(n) in part 4, which order 11 uses too, the numbers that are [enough for all t](proofs/enough.md), the sizes of the groups for [four different rows](#four-different-rows), and the table of some free columns for the orders 105 to 999, whose allowance for rounding is proved. The first two were computed by two independent programs.
 
 ## What you need
 
@@ -201,6 +218,46 @@ python second.py controls
 
 `second.py` was written from the text of part 10 and shares no code with the first program. Both use the same parameters, the same tables and the formula (10.20). The two tests (10.18) and (10.19) are done by another method. The second program treats every order and every level alone, so it does not use Lemma 10.9. The minimum over $`F`$ is taken exactly. For $`\delta`$ it uses fixed points, and between two points a bound for the second derivative. Every array carries a bound for its rounding error (the rules are in the class `Num` of the program), and the logarithm is computed from its series. So the program only assumes that the four basic operations and the square root are rounded correctly (IEEE 754).
 
+## Orders 81 to 99
+
+[Part 11](part11_orders_81_to_99.md). With 3 parts side by side the first program takes about 31 minutes and the second one about 27 minutes.
+
+```
+cd programs/orders81to99
+python check.py 81 99 1/3
+python check.py controls
+python second.py 81 99 1/3
+python second.py controls
+```
+
+`check.py 81 99 1/3` checks part 1 of 3 of the cells of every order, and the parts 1/3, 2/3 and 3/3 can run side by side. Every part also checks that the cells of the order contain all matrices. The last line must end with `all certified: True`. `check.py 90` checks only the order 90. `check.py controls` makes runs that must fail, for example without a cell that is needed, and says at the end whether they do. `second.py` is used in the same way.
+
+`second.py` was not written from the code of the first program. Both programs use the same parameters and the same tables. They stop in a cell as soon as its lower bound is large enough, so the numbers that they print do not show how much room is left. [Section 11.9](part11_orders_81_to_99.md#119-the-computation) says how each of them computes and rounds.
+
+The table `programs/enough/requirement_81_99.json` was written by `python requirement.py 81 99` in `programs/enough`, in 3 minutes.
+
+## Orders 47 to 80
+
+[Part 12](part12_orders_47_to_80.md). One process needs about 5 to 25 minutes for one order with the first program and about 9 to 50 minutes with the second one. The smaller orders take longer.
+
+```
+cd programs/orders47to80
+python certificate_a.py
+python certificate_b.py
+python certificate_a_second.py
+python certificate_b_second.py
+python check.py 47 80 1/3
+python check.py controls
+python second.py 47 80 1/3
+python second.py controls
+```
+
+The first four commands check the two certificates for the matching polynomial. The last line must end with `RESULT True` for the first two and begin with `ALL OK` for the other two. They take between 10 and 45 minutes each. `check.py` and `second.py` are used like the programs for the orders 81 to 99, but the parts 1/3, 2/3 and 3/3 are parts of the regions of v and H(A), not of the cells. The last line must end with `all certified: True`.
+
+Both programs were run completely for all 34 orders with the files as they stand here, and so were the four programs for the certificates. The file [all_orders.txt](verification/orders47to80/all_orders.txt) gives the smallest bound of both programs for every order. The controls were run too. `second.py controls` takes about 65 minutes, because a refused cell goes through all steps of the program. [Output](verification/orders47to80).
+
+The table `programs/enough/requirement_47_80.json` was written by `python requirement.py 47 80` in `programs/enough`.
+
 ## Four different rows
 
 [Part 9](part9_few_different_rows.md). 7 minutes, 0.25 GB of memory, measured with 2 threads. The last line must be `ALL CHECKS PASSED`.
@@ -253,10 +310,20 @@ Every program prints a last line in capitals that says that all comparisons hold
 
 ## Automatic checks on GitHub
 
-The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs the programs for the orders 6, 7 and 9, for order 8 only the curvature and the two inequalities in one variable, then the programs for the large orders and for four different rows, both programs for a part of the orders 100 to 4,299, for the certificate of the matching bound with both programs, for a part of the checks near J, and thirteen programs for the classes. The other programs take longer and are run by hand.
+The [program check](https://github.com/muhuuh/lih-wang-permanent/actions/workflows/programs.yml) runs on a fresh Linux machine whenever the programs change. It compares the checksums and runs
+
+- the programs for the orders 6, 7 and 9, and for order 8 only the curvature and the two inequalities in one variable,
+- the programs for the orders from 4,300 up,
+- both programs for a part of the orders 100 to 4,299,
+- both programs for a part of the cells of the orders 81 to 99, 80 and 47,
+- both programs for the certificate of the matching bound in part 4, and one program for the first of the two new certificates in part 12,
+- a part of the checks near J,
+- the program for four different rows, and thirteen programs for the other classes.
+
+The other programs take longer and are run by hand.
 
 ## Still to do
 
 - A proof in Lean.
 - A review by a mathematician.
-- The orders from 12 up to 99 for general matrices.
+- The orders from 12 up to 46 for general matrices.

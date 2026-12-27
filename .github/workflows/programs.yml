@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [orders-6-to-8, order-9, far-from-J, near-J, large-orders, middle-orders, few-rows, classes]
+        part: [orders-6-to-8, order-9, far-from-J, near-J, large-orders, middle-orders, orders-81-to-99, orders-47-to-80, few-rows, classes]
     defaults:
       run:
         shell: bash
@@ -84,6 +84,23 @@ jobs:
           python check.py list | tee result.txt && grep -q "no gap: True" result.txt
           python check.py all 1/20 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
           python second.py all 1/100 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
+
+      - name: Orders 81 to 99, a part of all cells, two programs
+        if: matrix.part == 'orders-81-to-99'
+        working-directory: programs/orders81to99
+        run: |
+          python check.py 81 99 1/60 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
+          python second.py 81 99 1/60 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
+
+      - name: Orders 47 to 80, one certificate and a part of the cells of two orders, two programs
+        if: matrix.part == 'orders-47-to-80'
+        working-directory: programs/orders47to80
+        run: |
+          python certificate_a.py | tee result.txt && tail -1 result.txt | grep -q "RESULT True"
+          for n in 47 80; do
+            python check.py $n 1/25 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
+            python second.py $n 1/25 | tee result.txt && tail -1 result.txt | grep -q "all certified: True"
+          done
 
       - name: At most four different rows
         if: matrix.part == 'few-rows'
