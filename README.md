@@ -17,7 +17,7 @@ In the language of mathematics, this is an inequality for the *permanent* of a m
 
 We found all of these proofs ourselves, between 22 and 26 December 2026.
 
-[Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
+[Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md) · [DOI 10.5281/zenodo.25751838](https://doi.org/10.5281/zenodo.25751838)
 
 [![Six people choose among six chairs. With one coin for the whole group the chance that all chairs are different grows along a straight line. With one coin each it stays below that line.](figures/coins.gif)](ONE_PAGER.md)
 
@@ -190,6 +190,6 @@ The next step here is a check of our own proofs in Lean. If you find an error or
 
 [Dates, evidence and other recent texts](HISTORY.md)
 
-To cite this work, use the [citation file](CITATION.cff). For the cases above please cite the papers named there. The files are available under the [Apache License 2.0](LICENSE). [Notice](NOTICE)
+To cite this work, use [DOI 10.5281/zenodo.25751838](https://doi.org/10.5281/zenodo.25751838) or the [citation file](CITATION.cff). For the cases above please cite the papers named there. The files are available under the [Apache License 2.0](LICENSE). [Notice](NOTICE)
 
 **More proofs:** [Nikolov–Rafailov conjecture](https://github.com/muhuuh/nikolov-rafailov-lean) · [Fejes Tóth's conjecture](https://github.com/muhuuh/fejes-toth-angle-sums) · [Van de Lune–te Riele conjecture](https://github.com/muhuuh/power-sum-ratios-lean) · [Three primes in arithmetic progression](https://github.com/muhuuh/prime-progressions-lean) · [Erdős Problem 967](https://github.com/muhuuh/erdos-967-lean) · [Erdős Problem 122](https://github.com/muhuuh/erdos-122-lean) · [All results](https://github.com/muhuuh/open_math_solved)

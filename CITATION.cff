@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below. The first results were published on 24 December 2026, the results for all orders from 100 up on 26 December 2026, and the results for all orders from 47 up on 27 December 2026."
-title: "A convexity inequality for permanents of doubly stochastic matrices: the Lih-Wang conjecture for the orders 6 to 11 and for all orders from 47 up"
+title: "The Lih-Wang conjecture on permanents of doubly stochastic matrices: a proof for the orders 6 to 11 and for all orders from 47 up"
 type: software
 authors:
   - family-names: "Hornung"
@@ -8,6 +8,7 @@ authors:
     website: "https://github.com/muhuuh"
 date-released: "2026-12-27"
 version: "1.0.0"
+doi: "10.5281/zenodo.25751838"
 repository-code: "https://github.com/muhuuh/lih-wang-permanent"
 license: Apache-2.0
 abstract: >-

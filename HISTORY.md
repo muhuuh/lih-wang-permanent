@@ -104,4 +104,4 @@ We have not checked the texts from October to December 2026.
 
 ## How to cite
 
-Use the [citation file](CITATION.cff). For the conjecture, cite Lih and Wang. For the known cases, cite the papers in the table above. For all matrices of the orders 12 to 46, cite [B. Dilouya](https://github.com/bdilouya/lih-wang-lean).
+Cite version 1.0.0 using [DOI 10.5281/zenodo.25751838](https://doi.org/10.5281/zenodo.25751838) or the [citation file](CITATION.cff). For the conjecture, cite Lih and Wang. For the known cases, cite the papers in the table above. For all matrices of the orders 12 to 46, cite [B. Dilouya](https://github.com/bdilouya/lih-wang-lean).
