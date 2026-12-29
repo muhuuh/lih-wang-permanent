@@ -6,11 +6,11 @@ Six people each pick one of six chairs without talking. They win if nobody picks
 
 Say the plan gives each of three pairs two chairs of its own, and each person picks one of the two at random. With one fair coin for the whole group, they win in 7.02 % of all cases. With one coin each, it is only 2.34 %. In 1982, K.-W. Lih and E. T. H. Wang conjectured that the common coin is never worse, for any number of people and for every plan that makes all chairs equally popular, as long as the coin chooses the plan at most half of the time.
 
-In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 47 up, and for 6, 7, 8, 9, 10 and 11 people, for all plans.**
+In the language of mathematics, this is an inequality for the *permanent* of a matrix. Others have proved it for three and four people. **We prove it for every number of people from 47 up, and for 6, 7, 8, 9, 10 and 11 people, for all plans.** For these numbers of people it is the first proof that we know of.
 
 **New in this work** ([what "new" means](#the-results))
 
-- **Every order n ≥ 47**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds. From order 6 up, only the 35 orders from 12 to 46 are left.
+- **Every order n ≥ 47**, for all matrices. This is the first proof that we know of with an explicit size from which on the conjecture holds.
 - **The orders 6, 7, 8, 9, 10 and 11**, for all matrices. For the orders 6 to 10 this comes with the complete answer when the two sides are equal.
 - **All matrices far from the even one**, for every order from 8 up, and **all matrices close to it**, for every order from 11 up.
 - **Fifteen classes of matrices in between.** Six of them also settle many matrices of the orders 12 to 46, for example all matrices without small entries, all matrices of order 22 or more with at most four different rows, and nearly separate groups.
@@ -23,14 +23,14 @@ We found all of these proofs ourselves, between 22 and 26 December 2026.
 
 [Still image](figures/coins.png) · [Recreate the pictures](figures/draw.py)
 
-**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. For general matrices the orders from 12 up to 46 are still open. [What the computer checked](#what-the-computer-checked) · [What remains open](#what-remains-open)
+**Status.** The proofs are written proofs with computer checks. A second AI agent read every proof and recomputed the main numbers. They are not checked in Lean yet, and no mathematician has reviewed them. They cover every order from 6 up, except general matrices of the orders 12 to 46. For those orders they cover all matrices far from J, all matrices close to J and, in given ranges, six classes in between. A [proof in Lean for every order](https://github.com/bdilouya/lih-wang-lean), which includes this last range, was published by B. Dilouya on 27 December 2026, after ours. [What the computer checked](#what-the-computer-checked) · [Which orders are proved, and by whom](#which-orders-are-proved-and-by-whom)
 
 | Where to start | On this page | Details |
 |---|---|---|
 | A first encounter | [Six people and six chairs](#six-people-and-six-chairs) | [Illustrated guide](ONE_PAGER.md) |
 | The mathematics | [The conjecture](#the-conjecture) · [The results](#the-results) · [Why it is hard](#why-it-is-hard) · [How the proofs work](#how-the-proofs-work) | [Full proof](part0_intro.md) |
 | Verification | [What the computer checked](#what-the-computer-checked) · [Map of the files](#map-of-the-files) | [Check it yourself](VERIFY.md) |
-| Context | [What remains open](#what-remains-open) · [Earlier work and credit](#earlier-work-and-credit) | [History](HISTORY.md) |
+| Context | [Which orders are proved, and by whom](#which-orders-are-proved-and-by-whom) · [Earlier work and credit](#earlier-work-and-credit) | [History](HISTORY.md) |
 
 ## Six people and six chairs
 
@@ -89,7 +89,7 @@ Two numbers measure how far A is from J: the sum v(A) of the squares of all entr
 | **k–m** | **Large entries in many rows and columns**, on a diagonal or in small rectangles. The four quarters of the matrix must be nearly balanced and the other entries small | n ≥ 300 for (k), later for (l) and (m) |
 | **n, o** | **A completely arbitrary square block**, with conditions on the rest: (n) up to n/10 rows and columns, from order 1000 on up to n/5; (o) smaller, at most 77 rows at order 1000, but with more freedom next to the block | n ≥ 160 |
 
-The proofs of the classes do not use result 1. So they are second proofs from order 47 up, and the classes (a) to (f) also contain matrices of the open orders 12 to 46. [Exact conditions of all classes](part7_classes.md)
+The proofs of the classes do not use result 1. So they are second proofs from order 47 up, and the classes (a) to (f) also contain matrices of the orders 12 to 46. [Exact conditions of all classes](part7_classes.md)
 
 "New" means that, in our searches up to 27 December 2026, we found no earlier proof. [Dates, searches and overlaps](HISTORY.md#what-can-be-credited-to-this-work)
 
@@ -141,11 +141,27 @@ The proofs of the classes do not use result 1. So they are second proofs from or
 
 GitHub repeats a selection of the checks whenever the programs change. The badge at the top shows the latest result. [Run them yourself](VERIFY.md) · [Recorded runs on a laptop](verification/programs.txt)
 
-## What remains open
+## Which orders are proved, and by whom
 
-**The orders from 12 up to 46, for general matrices.** For these orders the conjecture is proved here far from J, near J and for the classes (a) to (f) in the ranges given above. The remaining matrices lie in a bounded middle zone.
+The table shows the first proof that we know of. It is a proof for all matrices, where nothing else is said.
 
-The next steps are a proof for all orders without a gap, and a check of the proofs in Lean. If you find an error or an earlier proof, please open an issue.
+| Orders | First proof that we know of | Public since |
+|---|---|---|
+| 3 | K.-W. Lih and E. T. H. Wang | 1982 |
+| 4 | K. Udayan and K. Somasundaram | 2024 |
+| 5 | Q. Zhu and J. Wang, and W. Zhu, in two texts that we have not checked | 29 November 2026 |
+| **6 to 11** | **This work** | **24 December 2026** |
+| **12 to 46**, for all matrices far from J, all matrices close to J and, [in given ranges](part0_intro.md#02-results), six classes in between | **This work** | **24 December 2026**, the class with at most four different rows since 25 December |
+| 12 to 46, for all matrices | [B. Dilouya](https://github.com/bdilouya/lih-wang-lean), in Lean | 27 December 2026, 19:03 UTC |
+| **47 and all larger orders** | **This work** | **27 December 2026, 07:32 UTC**, from order 100 up since 26 December, from order 28,000 up since 24 December |
+
+On 21 November 2026, C. Davis stated the conjecture for all sufficiently large orders, without saying from which order on.
+
+With the proof of B. Dilouya the conjecture is settled for every order. That proof covers every order on its own. We have not repeated its check.
+
+For the orders 6 to 10 this work proves more than the conjecture: an explicit lower bound for the difference of the two sides, and so the complete answer when they are equal for 0 < t ≤ ½.
+
+The next step here is a check of our own proofs in Lean. If you find an error or an earlier proof, please open an issue.
 
 ## Map of the files
 
@@ -168,6 +184,7 @@ The next steps are a proof for all orders without a gap, and a check of the proo
 - K.-W. Lih and E. T. H. Wang asked the question in 1982 and answered it for order 3.
 - Order 4 was settled by [K. Udayan and K. Somasundaram](https://doi.org/10.1515/spma-2024-0006) (2024) and by [Y. Lavi](https://yair-lavi.com/mincs-list/conjecture-34) (2026), with a [proof in Lean](https://github.com/KalleNikula-Gill/math-results) by K. Nikula-Gill. The abstract of [a text of 2023](https://arxiv.org/abs/2312.00464) says that order 6 is proved. The theorem in the text has extra conditions and covers only t ≤ .2164. For order 5 there are [two](https://hexagonmath.org/pdf/2611.01331v1) [texts](https://hexagonmath.org/pdf/2611.01376v1) of November 2026.
 - [K. A. Kopotun](https://doi.org/10.1016/0024-3795%2894%2900228-2) (1996) has the positive semidefinite matrices. [C. Davis](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/minc) (2026) states the conjecture for all sufficiently large orders, without a value. The idea to use a random matching far from J goes back to a public text by the same author.
+- [B. Dilouya](https://github.com/bdilouya/lih-wang-lean) published a proof for every order in Lean on 27 December 2026, more than 11 hours after our proof for every order from 47 up. It is the first proof that we know of for all matrices of the orders 12 to 46.
 - The proofs rest on theorems of S. Banach, L. Gurvits, A. Schrijver, E. Carlen, E. H. Lieb and M. Loss, O. J. Heilmann and E. H. Lieb, two lemmas of Y. Lavi, and others. [All references](part0_intro.md#references)
 - [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work. Claude agents and OpenAI Codex wrote the proofs and programs. Claude agents wrote these pages. [Contributors](HISTORY.md#contributors)
 

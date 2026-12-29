@@ -100,7 +100,7 @@ The values for all other orders up to $`1000`$ are in the [list](programs/near/l
 | Large entries in many rows and columns, in separate places, under conditions on the other entries | $`n\ge300`$ |
 | An arbitrary square block of up to $`\frac n{10}`$ rows and columns, from order 1000 on up to $`\frac n5`$, with conditions on the rest | $`n\ge160`$ |
 
-**Still open** is the inequality for general matrices of the orders $`12\le n\le46`$. For those orders the theorems above prove it far from $`J`$, near $`J`$ and for the first six classes of Theorem 5, in the ranges given there.
+Together these theorems cover every order $`n\ge6`$, **except general matrices of the orders** $`12\le n\le46`$. A proof for every order, which includes this range, was published by B. Dilouya [Di] on 27 December 2026, after ours. For the orders 12 to 46 the theorems above prove the inequality far from $`J`$, near $`J`$ and for the first six classes of Theorem 5, in the ranges given there.
 
 ## 0.3 What was known
 
@@ -224,6 +224,7 @@ Every proof was read by a second agent that had not written it. It derived the s
 - [Ca] Text on matrices with per A ≥ 2^(2−n), 7 October 2026, [Zenodo 23209046](https://zenodo.org/records/23209046).
 - [CLL] E. Carlen, E. H. Lieb and M. Loss, *An inequality of Hadamard type for permanents*, Methods Appl. Anal. 13 (2006), 1–18, [arXiv math/0508096](https://arxiv.org/abs/math/0508096).
 - [Da] C. Davis, [solved-conjectures, branch research, folder minc](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/minc), 2026.
+- [Di] B. Dilouya, *The Lih–Wang inequality for permanents of doubly stochastic matrices*, note and proof in Lean, 27 December 2026, [repository](https://github.com/bdilouya/lih-wang-lean).
 - [DJPR] E. Davies, M. Jenssen, W. Perkins and B. Roberts, *Independent sets, matchings, and occupancy fractions*, [arXiv 1508.04675](https://arxiv.org/abs/1508.04675).
 - [DR] D. Dubhashi and D. Ranjan, *Balls and bins: a study in negative dependence*, Random Structures Algorithms 13 (1998), 99–124.
 - [G] L. Gårding, *An inequality for hyperbolic polynomials*, J. Math. Mech. 8 (1959), 957–965.

@@ -324,6 +324,5 @@ The other programs take longer and are run by hand.
 
 ## Still to do
 
-- A proof in Lean.
+- A check of our own proofs in Lean.
 - A review by a mathematician.
-- The orders from 12 up to 46 for general matrices.

@@ -20,8 +20,8 @@ abstract: >-
   fifteen classes of matrices in between, for example for all A of order
   n >= 22 with at most four different rows. The proofs are written proofs with
   computer checks. They are not checked in a proof assistant, and no
-  mathematician has reviewed them yet. For general matrices the orders from 12
-  up to 46 are still open.
+  mathematician has reviewed them yet. Together they cover every order
+  from 6 up, except general matrices of the orders 12 to 46.
 keywords:
   - Lih-Wang conjecture
   - permanent

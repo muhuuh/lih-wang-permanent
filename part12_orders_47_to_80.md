@@ -379,7 +379,7 @@ The programs stop in a cell as soon as its bound is large enough. So the numbers
 
 **Controls.** Both programs refuse a list without a cell that is needed, a list without a whole region, and the list of order 70 for order 64. They also refuse a number $`𝔢`$ that is larger by .02, and a negative weight. The first program refuses new lines that are smaller by .001, and the second one lines in which every $`\lambda`$ is 3 % larger than in the gain. The second programs for the certificates refuse them if $`\mu_2`$ or $`\mu_3`$ is 7 % smaller or if one coefficient is 10 % larger.
 
-**Smaller orders.** This page contains the orders for which both programs have checked a complete list. For general matrices the orders from 12 to 46 remain open.
+**Smaller orders.** This page contains the orders for which both programs have checked a complete list. It does not treat the orders from 12 to 46.
 
 The proof uses no published theorem beyond those that are listed at the end of [section 10.10](part10_orders_100_to_4299.md#1010-the-computation) and in [part 4](part4_far_from_J.md).
 

@@ -52,6 +52,7 @@ All times are in UTC and come from our own work log. "Read" is the time when a s
 | 29 November 2026 | Two texts claim order 5, with computer certificates. | [2611.01331](https://hexagonmath.org/pdf/2611.01331v1) · [2611.01376](https://hexagonmath.org/pdf/2611.01376v1) |
 | 1 December 2026 | W. Li has the matrices with at most two nonzero entries in every row and column. | [Repository](https://github.com/VictorLiwentao/math) |
 | 12 December 2026 | C. Davis states the inequality for all orders and 0 ≤ t ≤ 1/32. | The same repository |
+| 27 December 2026, 19:03 UTC | B. Dilouya publishes a proof for every order in Lean. Our proof for every order from 47 up had been public since 07:32 UTC on the same day, and the orders 6 to 11 since 24 December. Our results for all matrices far from J, all matrices close to J and six classes at the orders 12 to 46 had been public since 24 and 25 December. The note to that proof names our results for the orders 6 to 11 and from 47 up. | [Repository](https://github.com/bdilouya/lih-wang-lean) |
 
 We have not checked the texts from October to December 2026.
 
@@ -59,9 +60,9 @@ We have not checked the texts from October to December 2026.
 
 "New" means that, in our searches up to 27 December 2026, we found no earlier proof. We searched arXiv, Zenodo, GitHub and the web. Journals behind a paywall and MathSciNet were not searched. We found all proofs ourselves. What we took from others is named below.
 
-**Result 1, every order from 47 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one.
+**Result 1, every order from 47 up.** New is the explicit size. That the conjecture holds for all sufficiently large orders was stated before by C. Davis, without a value. Our proof is a different one. It has been public since 27 December 2026, 07:32 UTC, more than 11 hours before the proof of B. Dilouya for every order.
 
-**Result 2, the orders 6 to 11.** New for each of these six orders. For the orders 6 to 10 the lower bound for the difference of the two sides is new too. It shows that for 0 < t ≤ ½ equality holds only for A = J.
+**Result 2, the orders 6 to 11.** New for each of these six orders. For the orders 6 to 10 the lower bound for the difference of the two sides is new too. It shows that for 0 < t ≤ ½ equality holds only for A = J. The proofs have been public since 24 December 2026.
 
 **Result 3, far from J.** New for every order from 8 up. The text of October 2026 has the matrices with per A ≥ 2^(2−n), which are much farther from J. The lower bound for per A in section 0.5 is known in substance and is not claimed as new. The idea to use a random matching model for this question goes back to a public text of C. Davis.
 
@@ -103,4 +104,4 @@ We have not checked the texts from October to December 2026.
 
 ## How to cite
 
-Use the [citation file](CITATION.cff). For the conjecture, cite Lih and Wang. For the known cases, cite the papers in the table above.
+Use the [citation file](CITATION.cff). For the conjecture, cite Lih and Wang. For the known cases, cite the papers in the table above. For all matrices of the orders 12 to 46, cite [B. Dilouya](https://github.com/bdilouya/lih-wang-lean).

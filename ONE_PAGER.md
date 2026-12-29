@@ -34,19 +34,19 @@ The guess was proved for three people in 1982 and for four people in 2024 and 20
 
 ## What is proved here
 
-**The guess is right for every group of 47 people or more, and for groups of 6, 7, 8, 9, 10 and 11 people, whatever the plan is.** In detail:
+**The guess is right for every group of 47 people or more, and for groups of 6, 7, 8, 9, 10 and 11 people, whatever the plan is.** For these sizes it is the first proof that we know of. In detail:
 
 1. For **every number of people from 47 up** and every plan. This is the first proof that we know of with a definite size.
 2. For **6, 7, 8, 9, 10 and 11 people** and every plan. For 6 to 10 people we also prove that the two chances are equal only if the plan is itself the random pick.
 3. For every number of people from 8 up, for all plans that are **far from the random pick**.
 4. For every number of people from 11 up, for all plans that are **close to the random pick**.
-5. For **fifteen kinds of plans in between**, with proofs of their own. Six of these kinds also occur in groups of 12 to 46 people, where the general answer is open. Examples: nobody avoids any chair too much, so everyone still gives it at least about half of the chance that it has in the random pick. Or there are at most four different types of people, in a group of 22 or more. Or the group splits almost completely into two separate groups. Or, from 34 people up, nobody has a strong preference for any chair. The other kinds need larger groups, for example 1,000 people or more.
+5. For **fifteen kinds of plans in between**, with proofs of their own. Six of these kinds also occur in groups of 12 to 46 people, which point 1 does not reach. Examples: nobody avoids any chair too much, so everyone still gives it at least about half of the chance that it has in the random pick. Or there are at most four different types of people, in a group of 22 or more. Or the group splits almost completely into two separate groups. Or, from 34 people up, nobody has a strong preference for any chair. The other kinds need larger groups, for example 1,000 people or more.
 
 We found all of these proofs ourselves, between 22 and 26 December 2026. The results are new: in our searches up to 27 December 2026 we found no earlier proof.
 
-## What remains open?
+## What about groups of 12 to 46 people?
 
-Groups of 12 up to 46 people, for plans that are neither far from the random pick nor close to it and not of one of the six kinds.
+For these sizes our proofs settle all plans that are far from the random pick, all plans close to it and the six kinds, in the [ranges given in the proof](part0_intro.md#02-results). These proofs are the first that we know of, and they have been public since 24 and 25 December 2026. The first proof that we know of for every plan at these sizes is by [Barry Dilouya](https://github.com/bdilouya/lih-wang-lean). It was published on 27 December 2026 and covers groups of every size on its own. With it the guess is settled for every size. It is written in Lean, a program that checks every logical step of a proof. We have not repeated that check.
 
 ## The ideas behind the proofs
 
@@ -66,6 +66,6 @@ It is basic research. The number behind the question is called the *permanent* o
 
 ## How sure can you be?
 
-The proofs are written texts, together with programs that check the long calculations. You can [run the programs yourself](VERIFY.md). A second AI agent, which had not written the proofs, read every one of them and recomputed the main numbers. The proofs have not been checked in Lean yet, a program that checks every logical step of a proof, and no outside mathematician has reviewed them yet.
+The proofs are written texts, together with programs that check the long calculations. You can [run the programs yourself](VERIFY.md). A second AI agent, which had not written the proofs, read every one of them and recomputed the main numbers. Our proofs have not been checked in Lean yet, and no outside mathematician has reviewed them yet.
 
 [Back to the homepage](README.md) · [Introduction and references](part0_intro.md)
